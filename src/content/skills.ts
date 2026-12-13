@@ -115,7 +115,7 @@ export const skills: Skill[] = [
       "Exploring how a product creates, delivers and captures value for each stakeholder.",
     categories: ["business-product"],
     roles: ["ba"],
-    projects: ["cosaki"],
+    projects: ["cosaki", "mai-bin-karaoke"],
   },
   {
     id: "financial-planning-roi",
@@ -206,7 +206,7 @@ export const skills: Skill[] = [
       "Turning interviews and research notes into clear patterns and insights.",
     categories: ["data-analytics", "research-ux"],
     roles: ["da"],
-    projects: ["smart-adviser"],
+    projects: ["smart-adviser", "mai-bin-karaoke"],
   },
   {
     id: "financial-modeling",
@@ -308,7 +308,7 @@ export const skills: Skill[] = [
     description: "Learning about users' needs, behaviours and pain points.",
     categories: ["research-ux"],
     roles: ["ba", "product"],
-    projects: ["cosaki", "smartprocure", "smart-adviser", "suan-thonburi-rom-park-safety"],
+    projects: ["cosaki", "smartprocure", "smart-adviser", "suan-thonburi-rom-park-safety", "mai-bin-karaoke"],
   },
   {
     id: "user-interviews",
@@ -317,7 +317,7 @@ export const skills: Skill[] = [
       "Talking directly with users to understand their experiences and problems.",
     categories: ["research-ux"],
     roles: [],
-    projects: ["cosaki", "smart-adviser", "suan-thonburi-rom-park-safety"],
+    projects: ["cosaki", "smart-adviser", "suan-thonburi-rom-park-safety", "mai-bin-karaoke"],
   },
   {
     id: "customer-journey-mapping",

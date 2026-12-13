@@ -101,6 +101,42 @@ const brownieDeck: ProjectImage[] = brownieDeckTitles.map((title, i) => ({
   caption: title,
 }));
 
+// Owner-supplied class presentation (2026-12-13). Only slides 1, 4, 6, 7, 8 are used: slide 2 lists
+// names + student IDs, 3 is a stock photo of strangers, 5 is a persona with an AI-generated face, 9 is "thank you".
+const maiBinDeckTitles = [
+  "Business idea",
+  "Product: a karaoke booth and its booking app",
+  "Data collection: interviews with 12 KMUTT students",
+  "Insight",
+  "Business Model Canvas",
+];
+
+const maiBinDeck: ProjectImage[] = maiBinDeckTitles.map((title, i) => ({
+  src: `/images/projects/mai-bin-karaoke/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${maiBinDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+// Owner-supplied individual assignment (2026-12-13). Slides 1–9; the student ID on slide 1 is
+// covered, slide 10 ("thank you") is left out.
+const opportunityDeckTitles = [
+  "Opportunity List · DSI204 Introduction to Business",
+  "News 1 (Thailand): floods in Phrae",
+  "Flood opportunities 1–4",
+  "Flood opportunities 5–8",
+  "Flood opportunities 9–10",
+  "News 2 (international): more clear-air turbulence",
+  "Turbulence opportunities 1–4",
+  "Turbulence opportunities 5–8",
+  "Turbulence opportunities 9–10",
+];
+
+const opportunityDeck: ProjectImage[] = opportunityDeckTitles.map((title, i) => ({
+  src: `/images/projects/opportunity-list/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${opportunityDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
 const cosakiDeck: ProjectImage[] = cosakiDeckTitles.map((title, i) => ({
   src: `/images/projects/cosaki/deck/${String(i + 1).padStart(2, "0")}.webp`,
   alt: `Slide ${i + 1} of ${cosakiDeckTitles.length}: ${title}`,
@@ -1015,11 +1051,11 @@ export const projects: Project[] = [
     // the most in the class over two weeks. Numbers below are from the group's own slides.
     slug: "brownie-business",
     title: "Brownie Business Challenge",
-    where: "Introduction to Business · KMUTT · 2024",
+    where: "DSI204 Introduction to Business · KMUTT · 2024",
     kind: "Academic",
     categories: ["Academic", "Business"],
     role: "Online & Direct Sales · Busking-show MC",
-    event: "Introduction to Business · KMUTT",
+    event: "DSI204 · Introduction to Business",
     period: "August – September 2024",
     achievement: "Highest revenue in the class",
     summary: "A two-week class challenge: start a business from 120 baht. Our team resold brownies and earned the most in the class.",
@@ -1052,7 +1088,7 @@ export const projects: Project[] = [
     ],
     deck: {
       title: "Presentation slides",
-      context: "Introduction to Business · KMUTT",
+      context: "DSI204 Introduction to Business · KMUTT",
       note: "The team’s class presentation (in Thai). Slides with names, student IDs and shipping labels are left out.",
       slides: brownieDeck,
     },
@@ -1098,6 +1134,169 @@ export const projects: Project[] = [
           "Run promotions, such as a lower price or a free piece for bigger orders.",
           "Open an official page and ask buyers to post reviews and tag us.",
           "Sell through local shops on a profit share to reach new customers.",
+        ],
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-13: a second project from Introduction to Business (same team). Facts from the slides.
+    // Role from the owner (2026-12-13): field interviews, insight summary, Business Model Canvas.
+    // TODO(owner): exact period.
+    slug: "mai-bin-karaoke",
+    title: "Mai Bin Karaoke",
+    where: "DSI204 Introduction to Business · KMUTT · 2024",
+    kind: "Academic",
+    categories: ["Academic", "Business Idea"],
+    role: "Field Interviews · Insights · Business Model Canvas",
+    event: "DSI204 · Introduction to Business",
+    period: "2024",
+    summary: "A business idea for a private, self-service karaoke booth near KMUTT, booked and paid for in an app.",
+    statusNote: "A class business idea. The booth and the app were not built.",
+    stats: [
+      { value: "12", label: "Student interviews" },
+      { value: "12 / 12", label: "Said they would use it" },
+      { value: "160", label: "Baht an hour for 4 people, accepted" },
+    ],
+    tags: ["User Interviews", "Business Model Canvas", "Service Design"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/mai-bin-karaoke/cover.webp",
+      alt: "Concept sketch of the Mai Bin karaoke booth beside a mock-up of its booking app.",
+      position: "50% 45%",
+    },
+    deck: {
+      title: "Presentation slides",
+      context: "DSI204 Introduction to Business · KMUTT",
+      note: "The team’s class presentation (in Thai). Slides with names and student IDs are left out.",
+      slides: maiBinDeck,
+    },
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "Students near KMUTT wanted a private place to unwind with friends, but there was no karaoke nearby.",
+      },
+      {
+        id: "research",
+        title: "Research",
+        body: "We interviewed 12 KMUTT students.",
+        items: [
+          "Most go with 4–6 friends and sing for 1–2 hours.",
+          "Most pay by QR scan, but some still pay cash.",
+          "Most prefer self-service for privacy; some want staff on call for problems.",
+          "All 12 would use a booth near campus, 1–4 times a month, at 160 baht an hour for 4 people.",
+        ],
+      },
+      {
+        id: "solution",
+        title: "Solution",
+        body: "A self-service karaoke booth with its own app.",
+        items: [
+          "Book a time and pay in the app; pay in the app or with cash at the booth.",
+          "The door opens only with the booking QR code.",
+          "Lights turn on and off by themselves, with a warning before time runs out.",
+          "Loyalty points for free hours.",
+        ],
+      },
+      {
+        id: "business",
+        title: "Business model",
+        items: [
+          "Customers: KMUTT students and young people who sing karaoke with friends.",
+          "Revenue: hourly booth fees (80%) and song ads on the booth screen (20%).",
+          "Promotion: 20 baht off each hour, up to the third hour.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Interviewed students in person, on and around campus.",
+          "Summarised the interviews into the team’s key insights.",
+          "Built the Business Model Canvas.",
+        ],
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-13: an individual assignment in the same course. Facts from her slides.
+    slug: "opportunity-list",
+    title: "Opportunity List",
+    where: "DSI204 Introduction to Business · KMUTT · 2024",
+    kind: "Academic",
+    categories: ["Academic", "Business Idea"],
+    role: "Individual assignment",
+    event: "DSI204 · Introduction to Business",
+    period: "2024",
+    summary: "An individual assignment: take two news stories, one Thai and one international, and list ten business opportunities for each problem.",
+    stats: [
+      { value: "2", label: "News stories" },
+      { value: "20", label: "Business opportunities" },
+    ],
+    tags: ["Opportunity Spotting", "Problem Analysis", "Ideation"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/opportunity-list/cover.webp",
+      alt: "Cover slide reading Opportunity List, DSI204 Introduction to Business.",
+      position: "30% 50%",
+    },
+    deck: {
+      title: "Presentation slides",
+      context: "DSI204 Introduction to Business · KMUTT",
+      note: "My slides (in Thai). The student ID on the cover is hidden.",
+      slides: opportunityDeck,
+    },
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "Each student picked two news stories and turned the problem in each one into business opportunities.",
+      },
+      {
+        id: "problem",
+        title: "The news",
+        groups: [
+          {
+            label: "Thailand: floods in Phrae",
+            items: [
+              "The Yom River overflowed into 8 districts, 42 subdistricts and 185 villages.",
+              "Some bridges were cut, so roads could not be used.",
+            ],
+          },
+          {
+            label: "International: clear-air turbulence",
+            items: [
+              "Climate change is making turbulence in clear skies more frequent and more severe.",
+              "Radar cannot detect it, so pilots have to judge it by eye.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "solution",
+        title: "Opportunities",
+        body: "Ten for each story; five of each are below, and all twenty are in the slides.",
+        groups: [
+          {
+            label: "Floods",
+            items: [
+              "Temporary shelters on safe ground.",
+              "Donation collection and delivery.",
+              "Delivering goods by boat.",
+              "Rain sensors and a flood-warning app.",
+              "Flood-resistant house design.",
+            ],
+          },
+          {
+            label: "Turbulence",
+            items: [
+              "AI software that forecasts turbulence for route planning.",
+              "Laser or LIDAR sensors that detect clear-air turbulence.",
+              "Real-time turbulence alerts for passengers.",
+              "Simulator training for pilots and cabin crew.",
+              "Turbulence insurance for airlines and passengers.",
+            ],
+          },
         ],
       },
     ],

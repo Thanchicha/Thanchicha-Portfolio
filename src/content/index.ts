@@ -60,7 +60,7 @@ const th = {
   skillsSection: { ...skillsSection, ...skillsSectionTh },
   workPage: { ...workPage, intro: pagesTh.workIntro },
   caseStudyPage: { ...caseStudyPage, inProgressText: pagesTh.inProgressText },
-  aboutPage,
+  aboutPage: { ...aboutPage, intro: pagesTh.aboutIntro },
   notFoundPage: { ...notFoundPage, text: pagesTh.notFoundText },
   opensInNewTab: pagesTh.opensInNewTab,
 };

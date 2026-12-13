@@ -23,8 +23,9 @@ export const caseStudyPage = {
 
 export const aboutPage = {
   title: "About",
-  // TODO(owner): replace with a short introduction written by the owner.
-  // Until then the page shows only the verified positioning statement + education.
+  // Owner's own words, from her previous portfolio's About section (owner-supplied, 2026-12-13).
+  intro:
+    "I work at the intersection of business, users, data, and technology. I enjoy turning complex problems into clear product direction, aligning people around practical decisions, and helping teams move from an idea to a solution that creates measurable value.",
   focusLabel: "Areas of interest",
   educationLabel: "Education",
   contactLabel: "Get in touch",

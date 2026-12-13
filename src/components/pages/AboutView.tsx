@@ -22,8 +22,7 @@ export const aboutMetadata = (locale: Locale) => {
   });
 };
 
-// Built only from verified content (positioning statement, intro, education, contact).
-// TODO(owner): a short personal introduction written by the owner — see content/pages.ts.
+// Built only from verified content (positioning statement, owner-written intro, education, contact).
 
 export function AboutView({ locale }: { locale: Locale }) {
   const { profile, roles, aboutPage: copy, opensInNewTab } = getContent(locale);
@@ -53,7 +52,7 @@ export function AboutView({ locale }: { locale: Locale }) {
             <span className="bg-gradient-to-r from-lavender to-violet bg-clip-text text-transparent">{profile.headline[1]}</span>
           </p>
           <p className="label mt-8 text-lavender">{profile.supporting}</p>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-fg/85">{profile.intro}</p>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-fg/85">{copy.intro}</p>
 
           <div className="mt-10 flex flex-col gap-3">
             <h2 className="label">{copy.focusLabel}</h2>

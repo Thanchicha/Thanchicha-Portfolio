@@ -60,7 +60,7 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
 
           {/* Tagline beside the photo (phones/tablets; lg+ has its own at 90.5vw) */}
           <div className="anim-fade-up absolute top-[34%] right-0 z-20 flex w-[27%] flex-col items-end gap-3 text-right md:top-[40%] md:w-[24%] lg:hidden" style={d(650)}>
-            <p className="font-serif text-[clamp(1rem,4.6vw,1.9rem)] leading-[1.1] text-fg italic">{profile.supporting}</p>
+            <p lang="en" className="font-serif text-[clamp(1rem,4.6vw,1.9rem)] leading-[1.1] text-fg italic">{profile.supporting}</p>
             <span aria-hidden="true" className="h-px w-10 bg-fg/70" />
           </div>
 
@@ -136,7 +136,7 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
           className="anim-fade-up relative z-20 order-7 mt-12 hidden flex-col gap-5 lg:absolute lg:flex lg:top-[46vh] lg:left-[90.5vw] lg:mt-0 lg:w-[8vw]"
           style={d(650)}
         >
-          <p className="font-serif text-[1.75rem] leading-[1.08] text-fg italic lg:text-[min(1.45vw,2.8vh)]">{profile.supporting}</p>
+          <p lang="en" className="font-serif text-[1.75rem] leading-[1.08] text-fg italic lg:text-[min(1.45vw,2.8vh)]">{profile.supporting}</p>
           <span aria-hidden="true" className="h-px w-14 bg-fg/70" />
         </div>
       </div>

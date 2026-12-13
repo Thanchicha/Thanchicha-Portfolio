@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Award, BriefcaseBusiness, FlaskConical, GraduationCap, Rocket, Trophy } from "lucide-react";
 import { Tag } from "@/components/ui/Tag";
 import { localePath, type Locale } from "@/lib/i18n";
 import type { Project } from "@/lib/types";
@@ -45,9 +45,33 @@ function CardFooter({ project }: { project: Project }) {
 }
 
 function Context({ project }: { project: Project }) {
-  const parts = [project.role, project.organization ?? project.event].filter(Boolean);
-  if (parts.length === 0) return null;
-  return <p className="text-sm text-muted">{parts.join(" · ")}</p>;
+  return project.role ? <p className="text-sm text-muted">{project.role}</p> : null;
+}
+
+const whereIcon = { Startup: Rocket, Internship: BriefcaseBusiness, Hackathon: Trophy, Academic: GraduationCap };
+
+/** Award / result: solid fill so it stays readable on top of a photo, in both themes. */
+function AchievementBadge({ text, className = "" }: { text: string; className?: string }) {
+  return (
+    <span
+      className={`inline-flex items-center gap-1.5 rounded-full bg-lavender px-3.5 py-1.5 font-mono text-xs font-semibold tracking-[0.1em] text-bg uppercase shadow-[0_6px_24px_rgba(0,0,0,0.35)] ${className}`}
+    >
+      <Award aria-hidden="true" className="size-4 shrink-0" strokeWidth={2} />
+      {text}
+    </span>
+  );
+}
+
+/** Competition / company / course, shown above the title so it is clear before opening the card. */
+function Where({ project }: { project: Project }) {
+  if (!project.where) return null;
+  const Icon = project.kind ? whereIcon[project.kind] : FlaskConical;
+  return (
+    <p className="flex items-start gap-2.5 text-base leading-snug font-semibold text-lavender sm:text-lg">
+      <Icon aria-hidden="true" className="mt-0.5 size-5 shrink-0" strokeWidth={1.75} />
+      {project.where}
+    </p>
+  );
 }
 
 function Summary({ project, className = "" }: { project: Project; className?: string }) {
@@ -85,7 +109,8 @@ function FeatureCard({ project, index, headingLevel: H = "h3", locale }: Project
             <span className="text-lavender">{pad(index + 1)}</span> — Featured · {project.categories.slice(0, 2).join(" / ")}
           </p>
         </div>
-        <H className="display text-[clamp(3rem,6vw,5.5rem)] leading-[0.85]">
+        <Where project={project} />
+        <H className="-mt-1 display text-[clamp(3rem,6vw,5.5rem)] leading-[0.85]">
           <TitleLink project={project} className="" locale={locale} />
         </H>
         <Context project={project} />
@@ -123,16 +148,15 @@ function SplitCard({ project, index, headingLevel: H = "h3", locale }: ProjectCa
       <div className="relative">
         <ProjectVisual project={project} index={index} className="aspect-[2/1]" sizes="(min-width:1024px) 34vw, 80vw" />
         {project.achievement && (
-          <Tag tone="accent" className="absolute bottom-4 left-4 bg-bg/70 backdrop-blur-md">
-            {project.achievement}
-          </Tag>
+          <AchievementBadge text={project.achievement} className="absolute bottom-4 left-4" />
         )}
       </div>
       <div className="flex flex-1 flex-col gap-4 p-6">
         <p className="label">
           <span className="text-lavender">{pad(index + 1)}</span> — {project.categories.slice(0, 2).join(" / ")}
         </p>
-        <H className="display text-[clamp(2.25rem,3.4vw,3.25rem)] leading-[0.9]">
+        <Where project={project} />
+        <H className="-mt-1 display text-[clamp(2.25rem,3.4vw,3.25rem)] leading-[0.9]">
           <TitleLink project={project} className="" locale={locale} />
         </H>
         <Context project={project} />
@@ -148,7 +172,7 @@ function SplitCard({ project, index, headingLevel: H = "h3", locale }: ProjectCa
 /* Tier 3 — other projects: compact, typographic                        */
 /* ------------------------------------------------------------------ */
 function CompactCard({ project, index, headingLevel: H = "h3", locale }: ProjectCardProps) {
-  const detail = [project.subtitle, project.event, project.achievement].filter(Boolean);
+  const detail = [project.subtitle, project.role].filter(Boolean);
   return (
     <article
       className={`${shell} flex min-h-[22rem] flex-col justify-between overflow-clip p-6`}
@@ -164,9 +188,13 @@ function CompactCard({ project, index, headingLevel: H = "h3", locale }: Project
         <p className="label text-right">{project.kind ?? "Project"}</p>
       </div>
       <div className="flex flex-col gap-3">
+        <Where project={project} />
         <H className="display text-[clamp(1.9rem,2.4vw,2.4rem)] leading-[0.92]">
           <TitleLink project={project} className="" locale={locale} />
         </H>
+        {project.achievement && (
+          <AchievementBadge text={project.achievement} className="self-start" />
+        )}
         {detail.length > 0 && <p className="text-sm text-muted">{detail.join(" · ")}</p>}
         {!project.summary && <p className="label text-muted/80">Details coming soon</p>}
         {project.summary && <Summary project={project} className="text-sm" />}

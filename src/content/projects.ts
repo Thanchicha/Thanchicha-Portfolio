@@ -53,12 +53,13 @@ export const projects: Project[] = [
   {
     slug: "cosaki",
     title: "Cosaki",
+    where: "SIT Innoventure 2026 · KMUTT",
     kind: "Startup",
     categories: ["Startup", "Product Strategy", "Business Development"],
     role: "Co-Founder & Business Lead",
     event: "SIT Innoventure",
     achievement: "Top 5 out of 18 teams",
-    // TODO(owner): period / year, team size.
+    period: "May 2026 – present", // owner's previous portfolio (2026-12-13)
     summary:
       "A cosplay costume rental platform concept focused on improving booking reliability, reducing transaction uncertainty, and creating a more trustworthy rental experience.",
     tags: [
@@ -277,6 +278,7 @@ export const projects: Project[] = [
   {
     slug: "smartprocure",
     title: "SmartProcure",
+    where: "Internship · Pakarang Supply × NIA Innovator Journey",
     kind: "Internship",
     categories: ["Internship", "Digital Product", "Business Process"],
     role: "Software Developer Intern", // official internship title
@@ -307,7 +309,7 @@ export const projects: Project[] = [
         // Owner, 2026-12-13.
         id: "approach",
         title: "Before the internship",
-        body: "Completed Innovator Journey, a 5-day training on the STEAM4INNOVATOR framework by NIA (National Innovation Agency), to prepare for working with the business owner at Pakarang Supply.",
+        body: "In April – May 2026, completed Innovator Journey, a 5-day training on the STEAM4INNOVATOR framework by NIA (National Innovation Agency), to prepare for working with the business owner at Pakarang Supply.",
       },
       // Sections below: summarised from the owner's own internship documents (user flow, system flowchart,
       // calculation logic, user manual — owner confirmed 2026-12-13 she wrote all of them). The documents
@@ -502,68 +504,364 @@ export const projects: Project[] = [
   {
     slug: "smart-adviser",
     title: "Smart Adviser",
+    where: "AXTRA MILE Hackathon 2025 · CP AXTRA",
     kind: "Hackathon",
     categories: ["Hackathon", "Digital Solution", "Business & Technology"],
-    event: "AXTRA MILE Hackathon",
+    // Everything below except the Top 10 / 113 result: from the owner's previous portfolio
+    // (owner-supplied, 2026-12-13; full text in docs/old-portfolio.md).
+    role: "Team Lead · Business Analyst", // owner, 2026-12-13
+    organization: "CP AXTRA (Makro & Lotus's)",
+    event: "AXTRA MILE Hackathon 2025",
     achievement: "Top 10 out of 113 teams",
-    // TODO(owner): one-sentence summary, role, problem, solution, team.
-    tags: ["Problem Solving", "Idea Development", "Digital Solution"],
+    period: "July – August 2025", // owner confirmed 2026-12-13
+    summary: "An AI-powered concept for Makro Pro that helps customers waste less food and gives the store new ways to sell.",
+    statusNote:
+      "A competition concept. Its roadmap and impact figures were planning assumptions, not measured results.",
+    tags: ["User Research", "Business Analysis", "Product Strategy", "Team Lead"],
     tier: 2,
     caseStudy: [
       {
+        id: "context",
+        title: "Context",
+        body: "A team of five at CP AXTRA's hackathon, exploring how AI could create new opportunities for Makro and Lotus's.",
+      },
+      {
+        id: "research",
+        title: "Research",
+        body: "12 interviews, a survey of 44 Makro and Lotus's customers, desk research and field observation at Makro Bangna.",
+      },
+      {
+        id: "problem",
+        title: "Problem",
+        items: [
+          "93.2% of the customers surveyed had thrown food away because it expired, but only 11.3% made tracking expiry dates a priority.",
+          "Near-expiry products become waste and lost sales for the store.",
+          "Any idea had to fit the store's real operations, logistics, systems, costs and brand.",
+        ],
+      },
+      {
+        id: "solution",
+        title: "Solution",
+        body: "Smart Adviser, an extension of the Makro Pro app rather than a separate product.",
+        items: [
+          "Expiry tracking with reminders before food goes to waste.",
+          "A usage log that links using food up to Makro Points.",
+          "AI menu and storage ideas for items close to expiry.",
+          "Personal promotions for products at risk of going unsold.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Led a team of five and managed internal deadlines",
+          "Framed the customer and business problem",
+          "Ran surveys, interviews and field research, and turned findings into product opportunities",
+          "Worked on the impact assumptions, implementation plan and roadmap",
+          "Brought research, product and pitch together into one story",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What I learned",
+        body: "What customers want is not enough. A workable idea also has to fit business goals, store operations, the data available and the cost of building it.",
+      },
+      {
         id: "outcomes",
-        title: "Recognition",
-        items: ["Top 10 out of 113 teams at the AXTRA MILE Hackathon."],
+        title: "Outcome",
+        items: ["Advanced from the Top 20 workshop stage to the Top 10 finalists, out of 113 teams."],
+      },
+    ],
+    // Owner-supplied event photos (2026-12-13). Alt text describes the scene, never who is who.
+    thumbnail: {
+      src: "/images/projects/smart-adviser/03.webp",
+      alt: "Four team members discussing ideas over large sheets of paper at the AXTRA MILE Hackathon 2025.",
+      position: "50% 45%",
+    },
+    photoSets: [
+      {
+        id: "event",
+        title: "Event photos",
+        context: "AXTRA MILE Hackathon 2025 · CP AXTRA",
+        note: "Workshop day with mentors from CP AXTRA.",
+        images: [
+          {
+            src: "/images/projects/smart-adviser/03.webp",
+            alt: "Four team members discussing ideas over large sheets of paper.",
+            span: "feature",
+          },
+          {
+            src: "/images/projects/smart-adviser/01.webp",
+            alt: "A team member answering a mentor’s question with a microphone.",
+            position: "50% 35%",
+          },
+          {
+            src: "/images/projects/smart-adviser/02.webp",
+            alt: "A team member sharing an idea with a mentor at the team table.",
+            position: "50% 40%",
+          },
+          {
+            src: "/images/projects/smart-adviser/04.webp",
+            alt: "The team posing with CP AXTRA, Makro and Lotus’s signs in front of the hackathon backdrop.",
+            position: "50% 40%",
+          },
+          {
+            src: "/images/projects/smart-adviser/05.webp",
+            alt: "Group photo of all participants and organizers in front of the AXTRA MILE 2025 stage.",
+            position: "50% 60%",
+          },
+        ],
       },
     ],
   },
 
   /* ---------------------------------------------------------------- */
-  /* Other projects — only names (and event/award where stated) are known.
-     TODO(owner): summary, role, year, kind, tags, images for each. */
+  /* Other projects — from the owner's previous portfolio (owner-supplied, 2026-12-13;
+     full text in docs/old-portfolio.md). Kept short on purpose. TODO(owner): images. */
   {
     slug: "paw-guardian",
     title: "Paw Guardian",
+    where: "NTU Hackathon 2026",
     kind: "Hackathon",
-    categories: ["Hackathon"],
-    event: "NTU Hackathon",
+    categories: ["Hackathon", "Interaction Design"],
+    role: "Product Concept · Interaction Design · Prototyping",
+    event: "NTU Hackathon 2026",
     achievement: "Honorable Mention",
-    tags: [],
+    period: "May 2026",
+    summary:
+      "A game concept that makes stroke-rehabilitation exercises feel purposeful, played with two physical controllers.",
+    statusNote: "A two-day hackathon prototype, not a validated medical device or treatment.",
+    tags: ["Product Concept", "Interaction Design", "Hardware Prototyping", "Pitching"],
     tier: 3,
-    caseStudy: [],
+    caseStudy: [
+      {
+        id: "problem",
+        title: "Problem",
+        body: "Design a game that supports physical rehabilitation for a stroke patient. In a short online introduction he often spoke about his family, which we used as a starting insight rather than a confirmed need.",
+      },
+      {
+        id: "solution",
+        title: "Solution",
+        body: "“Protect what you love again”: the player protects a black cat that stands for something meaningful to them.",
+        items: [
+          "A foam sword with sensors: arm movements attack monsters.",
+          "A squeezable slime controller for grip exercise.",
+          "Both controllers can switch hands to suit different movement needs.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Developed the concept and story from the user insight",
+          "Researched the rehabilitation context",
+          "Designed and built the sword and slime controllers with sensors",
+          "Helped with testing and hardware assembly",
+          "Pitched the prototype to the judges",
+        ],
+      },
+      {
+        id: "outcomes",
+        title: "Outcome",
+        items: ["Honorable Mention, one of 20 awarded teams among 50."],
+      },
+    ],
   },
   {
     slug: "hello-world-hippo",
     title: "Hello World HIPPO",
+    where: "Hello World HIPPO Hackathon 2025 · SIT, KMUTT",
     subtitle: "Classroom Booking",
-    categories: [],
-    tags: [],
+    kind: "Hackathon",
+    categories: ["Hackathon", "Web Redesign"],
+    role: "Front-end Developer",
+    organization: "School of Information Technology, KMUTT",
+    event: "Hello World HIPPO Hackathon 2025",
+    achievement: "1st Place + Popular Vote",
+    period: "January – February 2025",
+    summary: "Redesigning KMUTT SIT's classroom booking website into a clearer, more modern booking experience.",
+    tags: ["Front-end", "React", "Responsive UI", "Teamwork"],
     tier: 3,
-    caseStudy: [],
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "After a one-month bootcamp, a cross-functional team of eight had seven days to redesign the school's classroom booking website.",
+      },
+      {
+        id: "problem",
+        title: "Problem",
+        body: "The old site looked dated and its booking flow was hard to follow. The redesign had to keep sign-in, role-based access, room selection, scheduling and booking details.",
+      },
+      {
+        id: "solution",
+        title: "Solution",
+        items: [
+          "Sign-in with permissions based on each user's role.",
+          "A booking flow: choose a room, date and time, then add details.",
+          "Help & FAQ pages.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Turned Figma designs into responsive pages and reusable UI",
+          "Clarified implementation details with the designers",
+          "Worked with a second front-end developer who handled app logic and back-end calls",
+          "Worked through blockers with teammates and mentors",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What I learned",
+        body: "How front-end work fits inside a cross-functional team: turning designs into pages, talking through constraints with designers, and delivering on a short deadline.",
+      },
+      {
+        id: "outcomes",
+        title: "Outcome",
+        items: ["1st Place and the Popular Vote Award."],
+      },
+    ],
   },
   {
     slug: "sun-sola",
     title: "SUN SOLA",
-    categories: [],
-    tags: [],
+    where: "SIT Hackathon 2025 · KMUTT first-year capstone",
+    subtitle: "Solar Marketplace",
+    kind: "Academic",
+    categories: ["Academic", "Web Platform"],
+    role: "Front-end Developer",
+    event: "SIT Hackathon 2025",
+    period: "April 2025",
+    summary:
+      "A marketplace where people learn about solar energy and find, compare and review installation businesses.",
+    tags: ["React", "Tailwind CSS", "REST API", "MySQL"],
     tier: 3,
-    caseStudy: [],
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "A first-year capstone in a team of three: a four-day hackathon, then seven more days to improve it.",
+      },
+      {
+        id: "problem",
+        title: "Problem",
+        body: "People interested in solar energy struggle to find clear information and installers they can trust, and installers need an easy way to reach customers.",
+      },
+      {
+        id: "solution",
+        title: "Solution",
+        items: [
+          "Separate sign-up for customers and sellers.",
+          "Sellers create and manage their shop and products.",
+          "Solar-energy guides for customers.",
+          "Customer reviews of shops.",
+        ],
+      },
+      {
+        id: "how-it-works",
+        title: "How it works",
+        body: "React + Tailwind front end → REST API → Node / Express back end → MySQL. The data links sellers, customers, shops, products, reviews and images.",
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Turned Figma designs into React + Tailwind pages",
+          "Connected the pages to the REST API",
+          "Tested create, read, update and delete flows; fixed front-end–back-end issues",
+          "Changed back-end logic when integration blocked delivery",
+        ],
+      },
+      {
+        id: "outcomes",
+        title: "Outcome",
+        items: [
+          "At the hackathon demo the database was not ready yet, so we showed mock data instead of presenting unfinished features as done.",
+          "By the final submission, every create, read, update and delete operation worked with the database.",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What I learned",
+        body: "A working product depends on the UI, APIs, data structure and back end together, not on screens alone.",
+      },
+    ],
   },
   {
     slug: "suan-thonburi-rom-park-safety",
     title: "Suan Thonburi Rom Park Safety",
-    categories: [],
-    tags: [],
+    where: "DSI101 Design Thinking · KMUTT",
+    kind: "Academic",
+    categories: ["Academic", "Design Thinking"],
+    role: "User Research · Problem Definition · Prototyping · User Testing",
+    event: "DSI101 · Design Thinking",
+    period: "2025",
+    summary: "Using Design Thinking to help people feel safer at a public park near KMUTT after dark.",
+    statusNote: "A first-year course project. Scores are user-testing feedback, not a deployed safety system.",
+    tags: ["Design Thinking", "User Research", "Prototyping", "User Testing"],
     tier: 3,
-    caseStudy: [],
+    caseStudy: [
+      {
+        id: "problem",
+        title: "Problem",
+        body: "Field visits and interviews found safety worries after dark: poor lighting, secluded paths, theft and too few guards for a large park. We asked: how might we help park users get help quickly when security can't cover every area?",
+      },
+      {
+        id: "solution",
+        title: "Three concepts, tested with users",
+        items: [
+          "Emergency Alarm Box, a button that sends an alert and location to security: 4.53 / 5.",
+          "Guardian Robot, a patrol robot with camera and sensors: 4.00 / 5; users worried about cost, upkeep and privacy.",
+          "Suan Thon Guard, a website for safety volunteers: 3.63 / 5; 73.68% weren't interested in volunteering.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Field interviews and observation",
+          "Personas, user journey and the problem statement",
+          "Building and presenting prototypes",
+          "Collecting and reading user-testing feedback",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What I learned",
+        body: "My first hands-on Design Thinking project: separate assumptions from evidence, and use prototypes to learn rather than to finish. The best idea was the simplest one, not the most advanced.",
+      },
+    ],
   },
   {
     slug: "ai-investment-news-automation",
     title: "AI Investment News Automation",
-    categories: [],
-    tags: [],
+    where: "Personal project · 2026",
+    categories: ["Personal Project", "Automation"],
+    role: "Builder and analyst",
+    period: "2026",
+    summary: "A personal prototype that turns public market news into Thai summaries and rule-based signals for faster review.",
+    statusNote: "An exploratory prototype, not investment advice or a trading system.",
+    tags: ["APIs", "Generative AI", "Automation", "Data Analysis"],
     tier: 3,
-    caseStudy: [],
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "A small experiment: could light automation cut repetitive reading and give a consistent starting point for analysis?",
+      },
+      {
+        id: "how-it-works",
+        title: "How it works",
+        body: "Each step is separate, so it can be checked and improved on its own.",
+        items: [
+          "Collects news from RSS feeds and SEC APIs.",
+          "Summarises it in Thai with generative AI.",
+          "Applies rule-based analysis and stores the results in Supabase.",
+        ],
+      },
+    ],
   },
 ];
 

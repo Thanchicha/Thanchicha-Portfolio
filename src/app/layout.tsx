@@ -9,7 +9,7 @@ import {
 } from "next/font/google";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
-import { ColumnGuides, GrainOverlay } from "@/components/layout/Atmosphere";
+import { GrainOverlay } from "@/components/layout/Atmosphere";
 import { themeInitScript } from "@/components/layout/ThemeToggle";
 import { Providers } from "@/components/layout/Providers";
 import { pageMetadata, site } from "@/content/site";
@@ -101,7 +101,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Providers>
-          <ColumnGuides />
           <Nav />
           <main id="main" tabIndex={-1} className="flex-1 outline-none">
             {children}

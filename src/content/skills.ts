@@ -97,7 +97,7 @@ export const skills: Skill[] = [
       "Deciding a product's direction based on user problems, business goals and constraints.",
     categories: ["business-product"],
     roles: ["product"],
-    projects: ["cosaki"], // brief: "Product direction"; category "Product Strategy"
+    projects: ["cosaki", "smart-adviser"], // brief: "Product direction"; category "Product Strategy"
   },
   {
     id: "prioritization",
@@ -124,7 +124,7 @@ export const skills: Skill[] = [
       "Estimating costs, returns and feasibility to support business decisions.",
     categories: ["business-product", "data-analytics"],
     roles: [],
-    projects: [],
+    projects: ["smart-adviser"],
   },
   {
     id: "stakeholder-alignment",
@@ -160,7 +160,7 @@ export const skills: Skill[] = [
       "Breaking a problem down to its root causes before jumping to solutions.",
     categories: ["business-product"],
     roles: ["ba"],
-    projects: [],
+    projects: ["smart-adviser", "suan-thonburi-rom-park-safety"],
   },
   {
     id: "product-validation",
@@ -179,7 +179,7 @@ export const skills: Skill[] = [
     description: "Exploring and summarising data to answer business questions.",
     categories: ["data-analytics"],
     roles: ["da"],
-    projects: [],
+    projects: ["smart-adviser"],
   },
   {
     id: "data-interpretation",
@@ -206,7 +206,7 @@ export const skills: Skill[] = [
       "Turning interviews and research notes into clear patterns and insights.",
     categories: ["data-analytics", "research-ux"],
     roles: ["da"],
-    projects: [],
+    projects: ["smart-adviser"],
   },
   {
     id: "financial-modeling",
@@ -235,7 +235,7 @@ export const skills: Skill[] = [
       "Understanding how data is structured, stored and related in a database.",
     categories: ["technical-systems"],
     roles: ["sa"],
-    projects: ["smartprocure"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
+    projects: ["smartprocure", "sun-sola"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
   },
   {
     id: "erd",
@@ -253,7 +253,7 @@ export const skills: Skill[] = [
       "Understanding how systems exchange data through requests and responses.",
     categories: ["technical-systems"],
     roles: ["sa"],
-    projects: [],
+    projects: ["sun-sola", "ai-investment-news-automation"],
   },
   {
     id: "data-flow",
@@ -289,7 +289,7 @@ export const skills: Skill[] = [
       "Checking that a product behaves as the requirements describe.",
     categories: ["technical-systems"],
     roles: ["sa"],
-    projects: ["smartprocure"],
+    projects: ["smartprocure", "sun-sola", "suan-thonburi-rom-park-safety"],
   },
   {
     id: "technical-documentation",
@@ -308,7 +308,7 @@ export const skills: Skill[] = [
     description: "Learning about users' needs, behaviours and pain points.",
     categories: ["research-ux"],
     roles: ["ba", "product"],
-    projects: ["cosaki", "smartprocure"],
+    projects: ["cosaki", "smartprocure", "smart-adviser", "suan-thonburi-rom-park-safety"],
   },
   {
     id: "user-interviews",
@@ -317,7 +317,7 @@ export const skills: Skill[] = [
       "Talking directly with users to understand their experiences and problems.",
     categories: ["research-ux"],
     roles: [],
-    projects: ["cosaki"],
+    projects: ["cosaki", "smart-adviser", "suan-thonburi-rom-park-safety"],
   },
   {
     id: "customer-journey-mapping",
@@ -326,7 +326,7 @@ export const skills: Skill[] = [
       "Visualising each step a customer goes through, including pain points along the way.",
     categories: ["research-ux"],
     roles: ["product"],
-    projects: [],
+    projects: ["suan-thonburi-rom-park-safety"],
   },
   {
     id: "problem-discovery",
@@ -352,7 +352,7 @@ export const skills: Skill[] = [
       "Building clickable or rough versions of a product to explore and test ideas.",
     categories: ["research-ux"],
     roles: ["product"],
-    projects: ["smartprocure"],
+    projects: ["smartprocure", "paw-guardian", "suan-thonburi-rom-park-safety"],
   },
 
   /* ---------------- 05 — Delivery & Collaboration ---------------- */
@@ -362,7 +362,7 @@ export const skills: Skill[] = [
     description: "Organising scope, tasks and timelines so a team can deliver.",
     categories: ["delivery-collab"],
     roles: ["product"],
-    projects: [],
+    projects: ["smart-adviser"],
   },
   {
     id: "documentation",
@@ -388,7 +388,7 @@ export const skills: Skill[] = [
       "Working across business and development roles toward a shared goal.",
     categories: ["delivery-collab"],
     roles: [],
-    projects: ["cosaki", "smartprocure"], // brief: "Coordination with the development team"; SmartProcure: owner 2026-12-13
+    projects: ["cosaki", "smartprocure", "smart-adviser", "hello-world-hippo", "sun-sola", "suan-thonburi-rom-park-safety"], // brief: "Coordination with the development team"; SmartProcure: owner 2026-12-13
   },
   {
     id: "communication",
@@ -397,7 +397,7 @@ export const skills: Skill[] = [
       "Explaining ideas and requirements clearly to different audiences.",
     categories: ["delivery-collab"],
     roles: ["ba"],
-    projects: ["smartprocure"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
+    projects: ["smartprocure", "smart-adviser", "suan-thonburi-rom-park-safety"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
   },
   {
     id: "presentation",
@@ -405,7 +405,7 @@ export const skills: Skill[] = [
     description: "Presenting ideas and findings in a clear, structured story.",
     categories: ["delivery-collab"],
     roles: [],
-    projects: [],
+    projects: ["smart-adviser", "paw-guardian"],
   },
 
   /* ---------------- 06 — Tools & Technology ---------------- */
@@ -450,7 +450,7 @@ export const skills: Skill[] = [
       "Query language for retrieving and organising data in relational databases.",
     categories: ["tools-tech", "data-analytics"],
     roles: ["da"],
-    projects: [],
+    projects: ["sun-sola"],
   },
   {
     id: "postman",
@@ -466,7 +466,7 @@ export const skills: Skill[] = [
     description: "Programming language of the web.",
     categories: ["tools-tech", "technical-systems"],
     roles: [],
-    projects: ["smartprocure"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
+    projects: ["smartprocure", "hello-world-hippo"], // owner, 2026-12-13 (SmartProcure documents / previous portfolio)
   },
   {
     id: "react",
@@ -474,6 +474,6 @@ export const skills: Skill[] = [
     description: "JavaScript library for building user interfaces.",
     categories: ["tools-tech", "technical-systems"],
     roles: [],
-    projects: [],
+    projects: ["hello-world-hippo", "sun-sola"],
   },
 ];

@@ -224,6 +224,7 @@ body {
    Unlayered on purpose so it wins over leading-* utilities. Display type
    and mono labels stay English and keep their own leading.
    ------------------------------------------------------------------ */
-:lang(th) :is(p, li, dd):not(.display, .label) {
+/* Elements marked lang="en" (e.g. the hero tagline) are English text and keep their own leading. */
+:lang(th) :is(p, li, dd):not(.display, .label, :lang(en)) {
   line-height: 1.75;
 }

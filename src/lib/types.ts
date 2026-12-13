@@ -179,6 +179,11 @@ export interface Project {
   /** Official role/title. Undefined until the owner confirms it. */
   role?: string;
   organization?: string;
+  /**
+   * Where the project happened, shown above the title on cards so a visitor sees the competition /
+   * company / course before opening it, e.g. "AXTRA MILE Hackathon 2025 · CP AXTRA". Proper names: stays English.
+   */
+  where?: string;
   event?: string;
   achievement?: string;
   period?: string;

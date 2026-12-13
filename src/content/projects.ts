@@ -987,35 +987,6 @@ export const projects: Project[] = [
       },
     ],
   },
-  {
-    slug: "ai-investment-news-automation",
-    title: "AI Investment News Automation",
-    where: "Personal project · 2026",
-    categories: ["Personal Project", "Automation"],
-    role: "Builder and analyst",
-    period: "2026",
-    summary: "A personal prototype that turns public market news into Thai summaries and rule-based signals for faster review.",
-    statusNote: "An exploratory prototype, not investment advice or a trading system.",
-    tags: ["APIs", "Generative AI", "Automation", "Data Analysis"],
-    tier: 3,
-    caseStudy: [
-      {
-        id: "context",
-        title: "Context",
-        body: "A small experiment: could light automation cut repetitive reading and give a consistent starting point for analysis?",
-      },
-      {
-        id: "how-it-works",
-        title: "How it works",
-        body: "Each step is separate, so it can be checked and improved on its own.",
-        items: [
-          "Collects news from RSS feeds and SEC APIs.",
-          "Summarises it in Thai with generative AI.",
-          "Applies rule-based analysis and stores the results in Supabase.",
-        ],
-      },
-    ],
-  },
 ];
 
 export function getProject(slug: string): Project | undefined {

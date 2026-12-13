@@ -253,7 +253,7 @@ export const skills: Skill[] = [
       "Understanding how systems exchange data through requests and responses.",
     categories: ["technical-systems"],
     roles: ["sa"],
-    projects: ["sun-sola", "ai-investment-news-automation"],
+    projects: ["sun-sola"],
   },
   {
     id: "data-flow",

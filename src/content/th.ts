@@ -558,21 +558,6 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
       },
     },
   },
-  "ai-investment-news-automation": {
-    summary: "prototype ส่วนตัวที่เปลี่ยนข่าวตลาดหุ้นจากแหล่งสาธารณะให้เป็นสรุปภาษาไทยและสัญญาณตาม rule เพื่ออ่านได้เร็วขึ้น",
-    statusNote: "เป็น prototype ทดลอง ไม่ใช่คำแนะนำการลงทุนหรือระบบเทรด",
-    sections: {
-      context: { body: "การทดลองเล็กๆ ว่า automation แบบง่ายๆ จะช่วยลดการอ่านซ้ำๆ และเป็นจุดเริ่มต้นการวิเคราะห์ที่สม่ำเสมอได้ไหม" },
-      "how-it-works": {
-        body: "แต่ละขั้นแยกจากกัน จึงตรวจสอบและปรับปรุงทีละส่วนได้",
-        items: [
-          "ดึงข่าวจาก RSS feed และ SEC API",
-          "สรุปเป็นภาษาไทยด้วย generative AI",
-          "วิเคราะห์ตาม rule แล้วเก็บผลไว้ใน Supabase",
-        ],
-      },
-    },
-  },
 };
 
 export const skillsSectionTh = {

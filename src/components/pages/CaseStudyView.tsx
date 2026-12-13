@@ -31,6 +31,17 @@ export function caseStudyMetadata(slug: string, locale: Locale): Metadata {
   });
 }
 
+/** Characters in the longer line when the title is split into the most even two lines. */
+function twoLineLength(title: string): number {
+  const words = title.split(/\s+/);
+  let best = title.length;
+  for (let i = 1; i < words.length; i++) {
+    const longer = Math.max(words.slice(0, i).join(" ").length, words.slice(i).join(" ").length);
+    best = Math.min(best, longer);
+  }
+  return best;
+}
+
 const pad = (n: number) => String(n).padStart(2, "0");
 const hasContent = (s: CaseStudySection) =>
   Boolean(s.body?.trim()) ||
@@ -94,16 +105,12 @@ export function CaseStudyView({
               <> · {project.categories.join(" / ")}</>
             )}
           </p>
-          {/* Shrinks so the longest word always fits on one line (owner: SmartProcure must not break mid-word). 0.6em ≈ Anton cap width. */}
+          {/* Owner (2026-12-13): the title fits in at most 2 lines, with looser line spacing, on every
+              case study. --line = characters in the longer line of the best 2-line split, so the font
+              shrinks until that line fits (0.6em ≈ Anton cap width); words never break mid-word. */}
           <h1
-            className="display text-[min(clamp(3.25rem,11vw,10rem),calc(100cqw/(var(--longest)*0.6)))] leading-[0.85]"
-            style={
-              {
-                "--longest": Math.max(
-                  ...project.title.split(/\s+/).map((w) => w.length),
-                ),
-              } as CSSProperties
-            }
+            className="display text-[min(clamp(3.25rem,9vw,8rem),calc(100cqw/(var(--line)*0.6)))] leading-[1.02] text-balance"
+            style={{ "--line": twoLineLength(project.title) } as CSSProperties}
           >
             {project.title}
           </h1>

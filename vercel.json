@@ -8,5 +8,6 @@
     "env": {
       "NEXT_PUBLIC_SITE_URL": "https://thanchicha-portfolio.vercel.app"
     }
-  }
+  },
+  "cleanUrls": true
 }

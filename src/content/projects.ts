@@ -624,7 +624,7 @@ export const projects: Project[] = [
     where: "NTU Hackathon 2026",
     kind: "Hackathon",
     categories: ["Hackathon", "Interaction Design"],
-    role: "Product Concept · Interaction Design · Prototyping",
+    role: "Product & Interaction Designer", // owner, 2026-12-13
     event: "NTU Hackathon 2026",
     achievement: "Honorable Mention",
     period: "May 2026",
@@ -632,7 +632,49 @@ export const projects: Project[] = [
       "A game concept that makes stroke-rehabilitation exercises feel purposeful, played with two physical controllers.",
     statusNote: "A two-day hackathon prototype, not a validated medical device or treatment.",
     tags: ["Product Concept", "Interaction Design", "Hardware Prototyping", "Pitching"],
-    tier: 3,
+    // Tier 2 (card with a picture) since the owner supplied event photos (2026-12-13).
+    tier: 2,
+    // Owner-supplied event photos. Alt text describes the scene, never who is who.
+    thumbnail: {
+      src: "/images/projects/paw-guardian/01.webp",
+      alt: "Two team members presenting the Paw Guardian game on a laptop at NTU Hackathon 2026.",
+      position: "50% 45%",
+    },
+    photoSets: [
+      {
+        id: "event",
+        title: "Event photos",
+        context: "NTU Hackathon 2026 · Innovating Functional Recovery",
+        note: "Building, testing and presenting the prototype.",
+        images: [
+          {
+            src: "/images/projects/paw-guardian/01.webp",
+            alt: "Two team members presenting the game on a laptop, with the controller on the table.",
+            span: "feature",
+          },
+          {
+            src: "/images/projects/paw-guardian/02.webp",
+            alt: "Testing a button controller connected to a laptop during the build.",
+            position: "50% 40%",
+          },
+          {
+            src: "/images/projects/paw-guardian/03.webp",
+            alt: "Two team members receiving the Honorable Mention award.",
+            position: "50% 35%",
+          },
+          {
+            src: "/images/projects/paw-guardian/04.webp",
+            alt: "Four participants giving a thumbs-up after the event.",
+            position: "50% 40%",
+          },
+          {
+            src: "/images/projects/paw-guardian/05.webp",
+            alt: "Group photo of participants in front of the NTU Hackathon screen.",
+            position: "50% 50%",
+          },
+        ],
+      },
+    ],
     caseStudy: [
       {
         id: "problem",

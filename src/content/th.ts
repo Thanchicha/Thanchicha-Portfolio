@@ -380,6 +380,19 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
       },
       outcomes: { items: ["ได้รางวัล Honorable Mention เป็น 1 ใน 20 ทีมที่ได้รางวัล จาก 50 ทีม"] },
     },
+    thumbnailAlt: "สมาชิกทีม 2 คนนำเสนอเกม Paw Guardian บนแล็ปท็อป ในงาน NTU Hackathon 2026",
+    photoSets: {
+      event: {
+        note: "ระหว่างสร้าง ทดสอบ และนำเสนอ prototype",
+        images: [
+          { alt: "สมาชิกทีม 2 คนนำเสนอเกมบนแล็ปท็อป โดยมี controller วางอยู่บนโต๊ะ" },
+          { alt: "ทดสอบ controller แบบปุ่มที่ต่อกับแล็ปท็อประหว่างการสร้าง" },
+          { alt: "สมาชิกทีม 2 คนรับรางวัล Honorable Mention" },
+          { alt: "ผู้เข้าร่วม 4 คนชูนิ้วโป้งหลังจบงาน" },
+          { alt: "ภาพหมู่ผู้เข้าร่วมหน้าจอ NTU Hackathon" },
+        ],
+      },
+    },
   },
   "hello-world-hippo": {
     summary: "ออกแบบเว็บจองห้องเรียนของ SIT KMUTT ใหม่ ให้ใช้งานง่ายและทันสมัยขึ้น",

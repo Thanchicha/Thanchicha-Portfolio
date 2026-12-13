@@ -893,8 +893,8 @@ export const projects: Project[] = [
     title: "SUN SOLA",
     where: "SIT Hackathon 2025 · KMUTT first-year capstone",
     subtitle: "Solar Marketplace",
-    kind: "Academic",
-    categories: ["Academic", "Web Platform"],
+    kind: "Hackathon", // owner, 2026-12-13 (was Academic)
+    categories: ["Hackathon", "Web Platform"],
     role: "Front-end Developer",
     event: "SIT Hackathon 2025",
     period: "April 2025",
@@ -1297,6 +1297,97 @@ export const projects: Project[] = [
               "Turbulence insurance for airlines and passengers.",
             ],
           },
+        ],
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-13: Digital Marketing class project. The owner asked for a written case study
+    // instead of the class slides (not published); facts below are from those slides.
+    // TODO(owner): her role, team or individual, period, course code.
+    slug: "kepa-karaoke",
+    title: "Kepa Karaoke",
+    where: "Digital Marketing · KMUTT",
+    kind: "Academic",
+    categories: ["Academic", "Digital Marketing"],
+    event: "Digital Marketing · KMUTT",
+    summary: "A digital marketing plan for a made-up karaoke shop near Siam, built for teens and students who love to sing, dance and film it.",
+    statusNote: "A class marketing plan. Kepa Karaoke is not a real shop, and the shop and room pictures are AI-generated concept images.",
+    tags: ["Digital Marketing", "Customer Persona", "Value Proposition", "Pricing", "Content Strategy"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/kepa-karaoke/brand.webp",
+      alt: "The Kepa Karaoke logo and its mascot, a pink character in a blue beanie holding a microphone.",
+    },
+    photoSets: [
+      {
+        id: "concept",
+        title: "Brand and concept",
+        context: "Logo, mascot and AI-generated concept images",
+        note: "The shop does not exist; these pictures show the idea.",
+        // feature + wide + 2 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        images: [
+          { src: "/images/projects/kepa-karaoke/storefront.webp", alt: "Concept image of the Kepa Karaoke shop front, with the mascot waving at the door.", span: "feature" },
+          { src: "/images/projects/kepa-karaoke/brand.webp", alt: "The Kepa Karaoke logo and its mascot.", span: "wide", position: "50% 50%" },
+          { src: "/images/projects/kepa-karaoke/battle-room.webp", alt: "Concept image of a neon battle room where friends sing and dance against each other." },
+          { src: "/images/projects/kepa-karaoke/princess-room.webp", alt: "Concept image of a princess-themed room with costumes and a castle backdrop." },
+        ],
+      },
+    ],
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "The class brief: build a digital marketing plan for a business in four parts, from market research to a campaign. Ours was Kepa Karaoke. The name comes from “ไปเกะปะ?”, how Thai teens ask friends to go and sing.",
+      },
+      {
+        id: "research",
+        title: "Customers",
+        items: [
+          "Students and young workers aged 15–25 around Siam, on their phones 6–14 hours a day.",
+          "They find places on TikTok and Facebook, read reviews, then book on their phone.",
+          "They come after exams, after work and on birthdays, and want a fair price.",
+          "Pain points: dirty rooms, missing songs, glass rooms with no privacy, and promotions that never reach them.",
+        ],
+      },
+      {
+        id: "insights",
+        title: "Competitors",
+        body: "We compared three karaoke shops around Siam: Sound Check, Blu-O and Manekineko. None of them is built for making content.",
+        items: [
+          "Our difference: sing-and-dance battles with scores, even against other rooms.",
+          "Themed rooms, props and photo and video gear for TikTok and Instagram.",
+        ],
+      },
+      {
+        id: "solution",
+        title: "The shop",
+        items: [
+          "Themed rooms, such as a princess room and a neon battle room.",
+          "Search for a song that isn’t there, and the shop gets the request.",
+          "Book online, and control the songs and microphones from your phone.",
+          "Food and drinks, room props, and a free ice cream on the first visit.",
+        ],
+      },
+      {
+        id: "business",
+        title: "Price and channels",
+        items: [
+          "Rooms priced by size and hours, from S (2–3 people) to XL (10–15), so bigger groups pay less each.",
+          "A 79-baht yearly membership: 5% off, 10% for students, birthday games.",
+          "Members-only deals and flash coupons in LINE OA for quiet hours.",
+          "Digital tools: online booking, automatic payment, song control on the web, food ordering.",
+        ],
+      },
+      {
+        id: "go-to-market",
+        title: "Campaign",
+        items: [
+          "TikTok first, with Instagram Reels for reach and highlights for prices and booking.",
+          "Content: dance challenges, room tours, behind the scenes and customer duets.",
+          "Search keywords such as “karaoke near Siam” and “secret karaoke spot in Bangkok”.",
+          "A planned influencer: the boy band BUS, to show that it’s more fun, and cheaper, as a group.",
+          "Success = people stop on the video, visit the profile, then message to ask or book.",
         ],
       },
     ],

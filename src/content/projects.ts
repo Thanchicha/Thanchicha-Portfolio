@@ -78,6 +78,29 @@ const suanThonburiDeck: ProjectImage[] = suanThonburiDeckTitles.map((title, i) =
   ...(i === 1 && { video: "/videos/suan-thonburi-user-video.mp4" }),
 }));
 
+// Owner-supplied class presentation (2026-12-13). Slides 1 (names + student IDs), 14 (full names),
+// 15 (photo collage with shipping labels) and 16 (thank you) are left out; these are slides 2–13.
+const brownieDeckTitles = [
+  "Timeline: choose a product, cost it, take orders, find backup funds, deliver",
+  "The product: brownies",
+  "Price, cost and profit per piece",
+  "Value: an affordable chocolate-almond treat",
+  "Customers: anyone who likes sweets",
+  "Strategy 1: test demand with social-media pre-orders",
+  "Strategy 2–3: post when people are online, and sell face to face",
+  "Strategy 4: a low price that feels easy to pay",
+  "Strategy 5: ask buyers to tell their friends",
+  "Orders, 29 Aug – 11 Sep: 118 boxes in 12 days",
+  "Sales 14,160 baht · cost 7,080 · profit 7,080",
+  "Total income, including the busking show",
+];
+
+const brownieDeck: ProjectImage[] = brownieDeckTitles.map((title, i) => ({
+  src: `/images/projects/brownie-business/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${brownieDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
 const cosakiDeck: ProjectImage[] = cosakiDeckTitles.map((title, i) => ({
   src: `/images/projects/cosaki/deck/${String(i + 1).padStart(2, "0")}.webp`,
   alt: `Slide ${i + 1} of ${cosakiDeckTitles.length}: ${title}`,
@@ -984,6 +1007,98 @@ export const projects: Project[] = [
         id: "learnings",
         title: "What I learned",
         body: "My first hands-on Design Thinking project: separate assumptions from evidence, and use prototypes to learn rather than to finish. The best idea was the simplest one, not the most advanced.",
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-13: Introduction to Business, start a business from 120 baht; the group earned
+    // the most in the class over two weeks. Numbers below are from the group's own slides.
+    slug: "brownie-business",
+    title: "Brownie Business Challenge",
+    where: "Introduction to Business · KMUTT · 2024",
+    kind: "Academic",
+    categories: ["Academic", "Business"],
+    role: "Online & Direct Sales · Busking-show MC",
+    event: "Introduction to Business · KMUTT",
+    period: "August – September 2024",
+    achievement: "Highest revenue in the class",
+    summary: "A two-week class challenge: start a business from 120 baht. Our team resold brownies and earned the most in the class.",
+    stats: [
+      { value: "118", label: "Boxes sold in 12 days" },
+      { value: "14,160", label: "Baht in sales" },
+      { value: "7,080", label: "Baht profit" },
+      { value: "#1", label: "Revenue in the class" },
+    ],
+    tags: ["Sales", "Pricing", "Social Media", "Teamwork"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/brownie-business/01.webp",
+      alt: "The team taking a selfie on selling day, one holding a cardboard collection box.",
+      position: "50% 30%",
+    },
+    photoSets: [
+      {
+        id: "selling",
+        title: "Selling days",
+        context: "August – September 2024",
+        note: "The brownies we sold, and the busking show that added to our income.",
+        // feature + 2 tall = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        images: [
+          { src: "/images/projects/brownie-business/01.webp", alt: "The team taking a selfie on selling day, one holding a cardboard collection box.", span: "feature", position: "50% 35%" },
+          { src: "/images/projects/brownie-business/02.webp", alt: "Two wrapped chocolate-almond brownies held up in front of a box of stock.", span: "tall" },
+          { src: "/images/projects/brownie-business/03.webp", alt: "The busking show: performers with microphones in front of an outdoor stage, two donation boxes on chairs.", span: "tall" },
+        ],
+      },
+    ],
+    deck: {
+      title: "Presentation slides",
+      context: "Introduction to Business · KMUTT",
+      note: "The team’s class presentation (in Thai). Slides with names, student IDs and shipping labels are left out.",
+      slides: brownieDeck,
+    },
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "The Introduction to Business brief: start a real business from 120 baht and run it for two weeks. Our team of six bought brownies from a factory and resold them.",
+      },
+      {
+        id: "approach",
+        title: "Approach",
+        items: [
+          "Tested demand with pre-orders on social media before buying stock.",
+          "Posted at the times people are most active online.",
+          "Kept the price low: 10 baht a piece, 120 baht for a box of 12 (cost: half of that).",
+          "Sold online and face to face, with pick-up points and delivery.",
+          "Asked buyers to tell their friends.",
+        ],
+      },
+      {
+        id: "contribution",
+        title: "My role",
+        items: [
+          "Sold online and face to face.",
+          "Hosted the team’s busking show, which added 1,757.95 baht to our income.",
+        ],
+      },
+      {
+        id: "outcomes",
+        title: "Outcome",
+        items: [
+          "118 boxes sold in 12 days (29 August – 11 September 2024).",
+          "14,160 baht in sales and 7,080 baht profit; 8,957.95 baht with the busking show.",
+          "The highest revenue in the class.",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What we would improve",
+        items: [
+          "Some buyers found the brownies too sweet, so taste matters for repeat orders.",
+          "Run promotions, such as a lower price or a free piece for bigger orders.",
+          "Open an official page and ask buyers to post reviews and tag us.",
+          "Sell through local shops on a profit share to reach new customers.",
+        ],
       },
     ],
   },

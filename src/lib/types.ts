@@ -71,7 +71,8 @@ export type ProjectSlug =
   | "hello-world-hippo"
   | "paw-guardian"
   | "sun-sola"
-  | "suan-thonburi-rom-park-safety";
+  | "suan-thonburi-rom-park-safety"
+  | "brownie-business";
 // "ai-investment-news-automation" removed from the site by the owner (2026-12-13); its content is in git history (commit 3d10f2a).
 
 /** Used for the category filter on /work. Unknown → leave undefined (shown as "Other"). */

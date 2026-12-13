@@ -1156,7 +1156,7 @@ const projectList: Project[] = [
     title: "Mai Bin Karaoke",
     where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
-    academicRank: 4,
+    academicRank: 5,
     categories: ["Academic", "Business Idea"],
     role: "Field Interviews · Insights · Business Model Canvas",
     event: "DSI204 · Introduction to Business",
@@ -1236,7 +1236,7 @@ const projectList: Project[] = [
     title: "Opportunity List",
     where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
-    academicRank: 5,
+    academicRank: 6,
     categories: ["Academic", "Business Idea"],
     role: "Individual assignment",
     event: "DSI204 · Introduction to Business",
@@ -1323,7 +1323,7 @@ const projectList: Project[] = [
     title: "Kepa Karaoke",
     where: "Digital Marketing · KMUTT",
     kind: "Academic",
-    academicRank: 3,
+    academicRank: 4,
     categories: ["Academic", "Digital Marketing"],
     event: "Digital Marketing · KMUTT",
     summary: "A digital marketing plan for a made-up karaoke shop near Siam, built for teens and students who love to sing, dance and film it.",
@@ -1403,6 +1403,110 @@ const projectList: Project[] = [
           "Search keywords such as “karaoke near Siam” and “secret karaoke spot in Bangkok”.",
           "A planned influencer: the boy band BUS, to show that it’s more fun, and cheaper, as a group.",
           "Success = people stop on the video, visit the profile, then message to ask or book.",
+        ],
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-13: Personnel Management group report (group of 7). Facts from the report only;
+    // teammates' names, student IDs, e-mails, ID photos and the lecturer's name are left out, and so are
+    // the report's "Office" photos that show employees. Visit photos supplied by the owner (2026-12-13). TODO(owner): her part in the study, exact period.
+    slug: "humanica-gen-z-hr",
+    title: "HR Strategy for Gen Z at Humanica",
+    where: "Personnel Management · KMUTT",
+    kind: "Academic",
+    academicRank: 3,
+    categories: ["Academic", "HR Strategy"],
+    event: "Personnel Management · KMUTT",
+    organization: "Humanica Public Company Limited",
+    period: "2025",
+    date: "2025",
+    summary: "A group field study of how Humanica, a Thai HR-tech company, attracts, develops and pays Gen Z employees, with ideas to keep new graduates longer.",
+    tags: ["Field Research", "In-depth Interview", "Observation", "HR Strategy"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/humanica/visit-group.webp",
+      alt: "Our group with two Humanica hosts in front of the Humanica logo wall.",
+      position: "50% 45%",
+    },
+    photoSets: [
+      {
+        id: "visit",
+        title: "The visit",
+        context: "Humanica office, Bangkok",
+        // feature + 2 wide = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        images: [
+          { src: "/images/projects/humanica/visit-group.webp", alt: "Our group with two Humanica hosts in front of the Humanica logo wall.", span: "feature", position: "50% 45%" },
+          { src: "/images/projects/humanica/visit-interview.webp", alt: "The interview: students and Humanica staff around a white meeting table.", span: "wide" },
+          { src: "/images/projects/humanica/visit-lobby.webp", alt: "Humanica hosts talking with the students in the lobby.", span: "wide", position: "50% 40%" },
+        ],
+      },
+      {
+        id: "office",
+        title: "Human Space",
+        context: "Staff areas photographed during the visit, with permission",
+        // feature + 4 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        images: [
+          { src: "/images/projects/humanica/sign.webp", alt: "The Human Space sign above a long counter with bar stools.", span: "feature" },
+          { src: "/images/projects/humanica/lounge.webp", alt: "A lounge with a grey corner sofa beside a staircase." },
+          { src: "/images/projects/humanica/foosball.webp", alt: "A foosball table in front of a shelf of plants and a screen." },
+          { src: "/images/projects/humanica/gym.webp", alt: "The staff gym with treadmills, weights and a punching bag." },
+          { src: "/images/projects/humanica/massage.webp", alt: "A quiet rest room with massage chairs and armchairs." },
+        ],
+      },
+    ],
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "A Personnel Management field study, done as a group of seven: how does a tech company attract, keep and grow Gen Z staff? We studied Humanica, a Thai HR-tech company that still hires many new graduates.",
+      },
+      {
+        id: "research",
+        title: "Research",
+        items: [
+          "An in-depth interview with Humanica's HR management, with open questions in four parts: attraction, retention and growth, pay and benefits, and the future of work.",
+          "Observation of the office: layout, how people work together, and how the shared areas are used.",
+          "Photos of the workspace, taken with permission.",
+        ],
+      },
+      {
+        id: "insights",
+        title: "Findings",
+        groups: [
+          {
+            label: "Strengths",
+            items: [
+              "Still hires new graduates, and sees them as the people who bring new ideas to HR tech.",
+              "Hiring looks at attitude, adaptability and teamwork more than grades, with a refer-a-friend programme.",
+              "Same starting salary from every university; raises and bonuses after year one follow real results.",
+            ],
+          },
+          {
+            label: "Challenges",
+            items: [
+              "New graduates work at the office five days a week, which goes against what most Gen Z want.",
+              "The HR team told us many new graduates leave within 1–1.5 years, after about six months of training.",
+              "Plenty of online courses, but few people take them.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "solution",
+        title: "Recommendations",
+        items: [
+          "Office every day only for the first six months, then hybrid work, such as two days from home a week.",
+          "A career path review with each person's manager after one year.",
+          "Count key online courses towards KPIs, raises or bonuses.",
+        ],
+      },
+      {
+        id: "learnings",
+        title: "What I learned",
+        items: [
+          "Attitude and culture fit can matter more than grades.",
+          "Flexibility is a tool, not a trend to copy: strict office rules help new people learn fast, but can cost the company its people.",
         ],
       },
     ],

@@ -75,7 +75,8 @@ export type ProjectSlug =
   | "brownie-business"
   | "mai-bin-karaoke"
   | "opportunity-list"
-  | "kepa-karaoke";
+  | "kepa-karaoke"
+  | "humanica-gen-z-hr";
 // "ai-investment-news-automation" removed from the site by the owner (2026-12-13); its content is in git history (commit 3d10f2a).
 
 /** Used for the category filter on /work. Unknown → leave undefined (shown as "Other"). */

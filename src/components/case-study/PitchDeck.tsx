@@ -34,10 +34,14 @@ export function PitchDeck({
   });
   const [current, setCurrent] = useState(start);
 
-  const sync = useCallback(
-    (api: EmblaCarouselType) => setCurrent(api.selectedScrollSnap()),
-    [],
-  );
+  const sync = useCallback((api: EmblaCarouselType) => {
+    setCurrent(api.selectedScrollSnap());
+    // A video keeps playing off-screen otherwise.
+    api
+      .rootNode()
+      .querySelectorAll("video")
+      .forEach((v) => v.pause());
+  }, []);
 
   useEffect(() => {
     if (!emblaApi) return;
@@ -91,15 +95,28 @@ export function PitchDeck({
               style={{ aspectRatio: aspect }}
               className="relative min-w-0 shrink-0 grow-0 basis-full"
             >
-              <Image
-                src={slide.src}
-                alt={slide.alt}
-                fill
-                sizes="(min-width: 1440px) 1344px, 100vw"
-                priority={i === start}
-                className="object-contain"
-                draggable={false}
-              />
+              {slide.video ? (
+                <video
+                  controls
+                  playsInline
+                  preload="none"
+                  poster={slide.src}
+                  aria-label={slide.alt}
+                  className="absolute inset-0 size-full bg-bg object-contain"
+                >
+                  <source src={slide.video} type="video/mp4" />
+                </video>
+              ) : (
+                <Image
+                  src={slide.src}
+                  alt={slide.alt}
+                  fill
+                  sizes="(min-width: 1440px) 1344px, 100vw"
+                  priority={i === start}
+                  className="object-contain"
+                  draggable={false}
+                />
+              )}
             </div>
           ))}
         </div>

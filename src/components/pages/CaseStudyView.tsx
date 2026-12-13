@@ -393,7 +393,7 @@ export function CaseStudyView({
                   id="cs-deck"
                   className="display mt-3 text-[clamp(1.75rem,3vw,2.75rem)] leading-[0.95]"
                 >
-                  {copy.deckTitle}
+                  {project.deck.title ?? copy.deckTitle}
                 </h2>
               </div>
               {project.deck.note && (
@@ -406,7 +406,7 @@ export function CaseStudyView({
           <Reveal delay={0.05}>
             <PitchDeck
               slides={project.deck.slides}
-              label={`${project.title} ${copy.deckTitle}`}
+              label={`${project.title} ${project.deck.title ?? copy.deckTitle}`}
               start={Math.min(
                 Math.max((project.deck.startSlide ?? 1) - 1, 0),
                 project.deck.slides.length - 1,

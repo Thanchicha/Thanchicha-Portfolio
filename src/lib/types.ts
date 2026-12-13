@@ -122,10 +122,14 @@ export interface ProjectImage {
   /** Intrinsic size — required by the "print" layout, which never crops. */
   width?: number;
   height?: number;
+  /** Slide viewers only: play this MP4 (under /public) in the slide; `src` becomes its poster. */
+  video?: string;
 }
 
 /** A presentation shown as a slide viewer on the case-study page (owner-supplied). */
 export interface ProjectDeck {
+  /** Section heading; default "Pitch deck". */
+  title?: string;
   /** Where / when it was presented, e.g. "Final pitch · SIT Innoventure 2026". */
   context: string;
   /** One line about the deck. */

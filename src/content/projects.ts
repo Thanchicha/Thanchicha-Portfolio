@@ -42,6 +42,42 @@ const cosakiDeckTitles = [
   "Backup: use of funds in detail",
 ];
 
+// Owner-supplied class presentation (2026-12-13), rendered from the PDF. Cover: names + student IDs covered.
+const suanThonburiDeckTitles = [
+  "Cover: Group 8 · Design Thinking · SDG 11: Sustainable Cities and Communities",
+  "Video (2:00): what park users go through",
+  "What problems did the user face?",
+  "Problem statements: theft and unsafe, poorly lit paths at night",
+  "The Design Thinking process: Empathize, Define, Ideate, Prototype, Test",
+  "How might we solve this?",
+  "Three prototype solutions",
+  "Suan Thon Guard website: features and benefits",
+  "Suan Thon Guard website: technology",
+  "Guardian Robot: features and benefits",
+  "Guardian Robot: technology",
+  "Emergency Alarm Box: features, benefits, challenges and uses",
+  "Emergency Alarm Box: technology",
+  "Emergency Alarm Box: 3D model",
+  "3D model and the security-guard app",
+  "Security-guard app screens",
+  "Security-guard app: incident report and history",
+  "Hypotheses",
+  "Test results: Alarm Box 4.53/5, Guardian Robot 4.00/5, website 3.63/5",
+  "Analysis overview",
+  "Analysis by dimension (1)",
+  "Analysis by dimension (2)",
+  "Summary",
+  "Thank you"
+];
+
+const suanThonburiDeck: ProjectImage[] = suanThonburiDeckTitles.map((title, i) => ({
+  src: `/images/projects/suan-thonburi-rom-park-safety/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${suanThonburiDeckTitles.length}: ${title}`,
+  caption: title,
+  // Owner: the team video plays in place of slide 2 (720p, 13 MB, loads only on play).
+  ...(i === 1 && { video: "/videos/suan-thonburi-user-video.mp4" }),
+}));
+
 const cosakiDeck: ProjectImage[] = cosakiDeckTitles.map((title, i) => ({
   src: `/images/projects/cosaki/deck/${String(i + 1).padStart(2, "0")}.webp`,
   alt: `Slide ${i + 1} of ${cosakiDeckTitles.length}: ${title}`,
@@ -903,11 +939,22 @@ export const projects: Project[] = [
     categories: ["Academic", "Design Thinking"],
     role: "User Research · Problem Definition · Prototyping · User Testing",
     event: "DSI101 · Design Thinking",
-    period: "2025",
+    period: "2024", // owner, 2026-12-13 (slides dated November 2024)
     summary: "Using Design Thinking to help people feel safer at a public park near KMUTT after dark.",
     statusNote: "A first-year course project. Scores are user-testing feedback, not a deployed safety system.",
     tags: ["Design Thinking", "User Research", "Prototyping", "User Testing"],
-    tier: 3,
+    // Tier 2 (card with a picture). Cover = the 3D model from slide 14 (owner, 2026-12-13).
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/suan-thonburi-rom-park-safety/cover.webp",
+      alt: "3D model of the Emergency Alarm Box, labelled siren, transmitter, camera, waterproof window and push button.",
+    },
+    deck: {
+      title: "Presentation slides",
+      context: "Group 8 · DSI101 Design Thinking",
+      note: "The team’s class presentation. Names and student IDs on the cover are hidden.",
+      slides: suanThonburiDeck,
+    },
     caseStudy: [
       {
         id: "problem",

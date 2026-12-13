@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import { Mail } from "lucide-react";
+import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
 import { ButtonLink } from "@/components/ui/Button";
 import { sectionIds } from "@/content/navigation";
 import { getContent } from "@/content";
@@ -141,7 +142,7 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
         </div>
       </div>
 
-      {/* Contact icons bottom-right (LinkedIn / GitHub join once real URLs exist) */}
+      {/* Contact icons bottom-right: email + socials that have a real URL */}
       <ul className="absolute right-[4vw] bottom-[6vh] z-30 hidden gap-3 lg:flex">
         <li>
           <a
@@ -152,6 +153,24 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
             <Mail aria-hidden="true" className="size-4" strokeWidth={1.6} />
           </a>
         </li>
+        {[
+          { s: profile.socials.linkedin, Icon: LinkedInIcon },
+          { s: profile.socials.github, Icon: GitHubIcon },
+        ].map(({ s, Icon }) =>
+          s.href ? (
+            <li key={s.label}>
+              <a
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${s.label} (opens in a new tab)`}
+                className="flex size-9 items-center justify-center rounded-full border border-fg/35 text-fg transition-colors hover:border-lavender hover:text-lavender"
+              >
+                <Icon aria-hidden="true" className="size-3.5" />
+              </a>
+            </li>
+          ) : null,
+        )}
       </ul>
     </section>
   );

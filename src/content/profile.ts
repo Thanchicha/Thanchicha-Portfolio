@@ -18,10 +18,12 @@ export const profile: Profile = {
   email: "thanchicha.hemp@gmail.com",
 
   socials: {
-    // TODO(owner): real LinkedIn URL. Hidden while null.
-    linkedin: { label: "LinkedIn", href: null },
-    // TODO(owner): real GitHub URL. Hidden while null.
-    github: { label: "GitHub", href: null },
+    // Owner-supplied (2026-12-13).
+    linkedin: {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/thanchicha-hempichit-6bba1233b/",
+    },
+    github: { label: "GitHub", href: "https://github.com/Thanchicha" },
   },
 
   contact: {

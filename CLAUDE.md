@@ -467,10 +467,10 @@ Work phase by phase. After each phase: run the dev server, check in the browser 
 - **Reduced motion:** checked by code review, not by emulating the OS setting. CSS animations are neutralised in `globals.css`; motion components follow `MotionConfig reducedMotion="user"`; Embla and the role-tab strip use shorter or instant scrolling.
 - **Content:** no lorem; every button has a handler; no empty `href`s. The 19 `TODO(owner)` / `DRAFT(owner-review)` markers remain for owner input (§8).
 
-### Phase 10 — SEO & deploy (deploy pending owner)
+### Phase 10 — SEO & deploy ✅ (deployed 2026-12-13)
 - [x] Metadata, OG image, favicon/monogram, sitemap, robots
 - [x] `npm run build` clean, static export works
-- [ ] Deploy (after owner confirms host/domain)
+- [x] Deploy — live at https://thanchicha-portfolio.vercel.app (GitHub `Thanchicha/Thanchicha-Portfolio`, branch `main`; every push to main auto-deploys; old Vite site kept on branch `old-portfolio-backup`)
 
 **SEO decisions (built in Phase 10):**
 - `src/content/site.ts`:
@@ -487,7 +487,9 @@ Work phase by phase. After each phase: run the dev server, check in the browser 
 - `viewport` export: `themeColor #09090d`, `colorScheme dark`.
 - Verified in `out/`: canonical, og:* and twitter:* on every page (tested with `NEXT_PUBLIC_SITE_URL=https://example.com`), icons linked, sitemap and robots correct.
 
-**Deploy notes (when the owner picks a host):**
+**Vercel setup (`vercel.json`, learned the hard way):** the Vercel project predates this site (it was the old Vite portfolio), so `vercel.json` overrides it: `framework: null` (the Next.js preset looks for `.next/routes-manifest.json` and fails on a static export), `outputDirectory: "out"`, `installCommand: npm ci`, `buildCommand: npm run build`, `cleanUrls: true` (without it `/about`, `/th`, `/work/cosaki` return 404 because Next exports `about.html` etc.), and `NEXT_PUBLIC_SITE_URL` via `build.env`. If a custom domain is added, change that URL. Verified live: all pages 200 (EN + TH), `/nope` → branded 404, images/video/sitemap/robots/OG/icons 200, hreflang + canonical correct.
+
+**Deploy notes (general):**
 - Any static host works: build command `npm run build`, output folder `out`, env var `NEXT_PUBLIC_SITE_URL=https://<domain>`.
 - Vercel, Netlify and Cloudflare Pages serve `/about` → `about.html` and `404.html` automatically. For nginx, see `node_modules/next/dist/docs/app/guides/static-exports.md`.
 - Keep the `postbuild` flatten script (see Phase 9).

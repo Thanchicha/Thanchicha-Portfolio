@@ -206,6 +206,16 @@ export interface Project {
   event?: string;
   achievement?: string;
   period?: string;
+  /**
+   * Sort key, "YYYY-MM" (or "YYYY" when only the year is known): the project's start. Lists show each type
+   * (Startup → Internship → Hackathon → Academic) newest first. Undefined → last in its type.
+   */
+  date?: string;
+  /**
+   * Academic projects only (owner, 2026-12-13): sorted by how big the project is, not by date.
+   * 1 = biggest, shown first.
+   */
+  academicRank?: number;
   /** One sentence. Undefined → card shows "Details coming soon". */
   summary?: string;
   tags: string[];

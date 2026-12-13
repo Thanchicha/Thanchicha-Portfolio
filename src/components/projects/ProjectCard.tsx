@@ -69,7 +69,15 @@ function Where({ project }: { project: Project }) {
   return (
     <p className="flex items-start gap-2.5 text-base leading-snug font-semibold text-lavender sm:text-lg">
       <Icon aria-hidden="true" className="mt-0.5 size-5 shrink-0" strokeWidth={1.75} />
-      {project.where}
+      <span>
+        {project.where}
+        {/* Owner (2026-12-13): every card shows when the project happened. */}
+        {project.period && (
+          <span className="mt-1 block font-mono text-xs font-normal tracking-[0.12em] text-muted uppercase">
+            {project.period}
+          </span>
+        )}
+      </span>
     </p>
   );
 }

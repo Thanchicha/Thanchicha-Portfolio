@@ -143,7 +143,7 @@ const cosakiDeck: ProjectImage[] = cosakiDeckTitles.map((title, i) => ({
   caption: title,
 }));
 
-export const projects: Project[] = [
+const projectList: Project[] = [
   /* ---------------------------------------------------------------- */
   {
     slug: "cosaki",
@@ -155,6 +155,7 @@ export const projects: Project[] = [
     event: "SIT Innoventure",
     achievement: "Top 5 out of 18 teams",
     period: "May 2026 – present", // owner's previous portfolio (2026-12-13)
+    date: "2026-05",
     summary:
       "A cosplay costume rental platform concept focused on improving booking reliability, reducing transaction uncertainty, and creating a more trustworthy rental experience.",
     tags: [
@@ -381,6 +382,7 @@ export const projects: Project[] = [
     // Facts below from the owner's previous portfolio (owner-supplied, 2026-12-13).
     event: "NIA Innovator Journey",
     period: "June – August 2026",
+    date: "2026-06",
     summary:
       "Helping hotels plan fresh-food procurement with less manual work and clearer demand visibility.",
     statusNote:
@@ -609,6 +611,7 @@ export const projects: Project[] = [
     event: "AXTRA MILE Hackathon 2025",
     achievement: "Top 10 out of 113 teams",
     period: "July – August 2025", // owner confirmed 2026-12-13
+    date: "2025-07",
     summary: "An AI-powered concept for Makro Pro that helps customers waste less food and gives the store new ways to sell.",
     statusNote:
       "A competition concept. Its roadmap and impact figures were planning assumptions, not measured results.",
@@ -723,6 +726,7 @@ export const projects: Project[] = [
     event: "NTU Hackathon 2026",
     achievement: "Honorable Mention",
     period: "May 2026",
+    date: "2026-05",
     summary:
       "A game concept that makes stroke-rehabilitation exercises feel purposeful, played with two physical controllers.",
     statusNote: "A two-day hackathon prototype, not a validated medical device or treatment.",
@@ -816,6 +820,7 @@ export const projects: Project[] = [
     event: "Hello World HIPPO Hackathon 2025",
     achievement: "1st Place (Best Website) + Popular Vote", // owner, 2026-12-13
     period: "January – February 2025",
+    date: "2025-01",
     summary: "Redesigning KMUTT SIT's classroom booking website into a clearer, more modern booking experience.",
     tags: ["Front-end", "React", "Responsive UI", "Teamwork"],
     // Tier 2 (card with a picture) since the owner supplied event photos (2026-12-13).
@@ -898,6 +903,7 @@ export const projects: Project[] = [
     role: "Front-end Developer",
     event: "SIT Hackathon 2025",
     period: "April 2025",
+    date: "2025-04",
     summary:
       "A marketplace where people learn about solar energy and find, compare and review installation businesses.",
     tags: ["React", "Tailwind CSS", "REST API", "MySQL"],
@@ -995,10 +1001,12 @@ export const projects: Project[] = [
     title: "Suan Thonburi Rom Park Safety",
     where: "DSI101 Design Thinking · KMUTT",
     kind: "Academic",
+    academicRank: 2,
     categories: ["Academic", "Design Thinking"],
     role: "User Research · Problem Definition · Prototyping · User Testing",
     event: "DSI101 · Design Thinking",
     period: "2024", // owner, 2026-12-13 (slides dated November 2024)
+    date: "2024-11",
     summary: "Using Design Thinking to help people feel safer at a public park near KMUTT after dark.",
     statusNote: "A first-year course project. Scores are user-testing feedback, not a deployed safety system.",
     tags: ["Design Thinking", "User Research", "Prototyping", "User Testing"],
@@ -1051,12 +1059,14 @@ export const projects: Project[] = [
     // the most in the class over two weeks. Numbers below are from the group's own slides.
     slug: "brownie-business",
     title: "Brownie Business Challenge",
-    where: "DSI204 Introduction to Business · KMUTT · 2024",
+    where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
+    academicRank: 1,
     categories: ["Academic", "Business"],
     role: "Online & Direct Sales · Busking-show MC",
     event: "DSI204 · Introduction to Business",
     period: "August – September 2024",
+    date: "2024-08",
     achievement: "Highest revenue in the class",
     summary: "A two-week class challenge: start a business from 120 baht. Our team resold brownies and earned the most in the class.",
     stats: [
@@ -1144,12 +1154,14 @@ export const projects: Project[] = [
     // TODO(owner): exact period.
     slug: "mai-bin-karaoke",
     title: "Mai Bin Karaoke",
-    where: "DSI204 Introduction to Business · KMUTT · 2024",
+    where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
+    academicRank: 4,
     categories: ["Academic", "Business Idea"],
     role: "Field Interviews · Insights · Business Model Canvas",
     event: "DSI204 · Introduction to Business",
     period: "2024",
+    date: "2024",
     summary: "A business idea for a private, self-service karaoke booth near KMUTT, booked and paid for in an app.",
     statusNote: "A class business idea. The booth and the app were not built.",
     stats: [
@@ -1222,12 +1234,14 @@ export const projects: Project[] = [
     // Owner, 2026-12-13: an individual assignment in the same course. Facts from her slides.
     slug: "opportunity-list",
     title: "Opportunity List",
-    where: "DSI204 Introduction to Business · KMUTT · 2024",
+    where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
+    academicRank: 5,
     categories: ["Academic", "Business Idea"],
     role: "Individual assignment",
     event: "DSI204 · Introduction to Business",
     period: "2024",
+    date: "2024",
     summary: "An individual assignment: take two news stories, one Thai and one international, and list ten business opportunities for each problem.",
     stats: [
       { value: "2", label: "News stories" },
@@ -1309,6 +1323,7 @@ export const projects: Project[] = [
     title: "Kepa Karaoke",
     where: "Digital Marketing · KMUTT",
     kind: "Academic",
+    academicRank: 3,
     categories: ["Academic", "Digital Marketing"],
     event: "Digital Marketing · KMUTT",
     summary: "A digital marketing plan for a made-up karaoke shop near Siam, built for teens and students who love to sing, dance and film it.",
@@ -1393,6 +1408,20 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon: 2, Academic: 3 };
+
+/**
+ * Owner (2026-12-13): group by type (Startup → Internship → Hackathon → Academic). Inside a type, newest
+ * first; Academic projects instead go biggest first (`academicRank`). Used everywhere: home carousel,
+ * /work, prev/next links, sitemap.
+ */
+export const projects: Project[] = [...projectList].sort(
+  (a, b) =>
+    (kindOrder[a.kind ?? ""] ?? 9) - (kindOrder[b.kind ?? ""] ?? 9) ||
+    (a.academicRank ?? 99) - (b.academicRank ?? 99) ||
+    (b.date ?? "").localeCompare(a.date ?? ""),
+);
 
 export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);

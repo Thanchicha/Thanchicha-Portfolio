@@ -43,6 +43,11 @@ function thaiProject(p: Project): Project {
         return title ? { ...s, caption: title, alt: `สไลด์ ${i + 1} จาก ${all.length}: ${title}` } : s;
       }),
     },
+    screens: p.screens && {
+      ...p.screens,
+      note: t.screens?.note ?? p.screens.note,
+      slides: p.screens.slides.map((s, i) => ({ ...s, ...t.screens?.slides?.[i] })),
+    },
     stats: p.stats?.map((s, i) => ({ ...s, label: t.statLabels?.[i] ?? s.label })),
     caseStudy: p.caseStudy.map((s) => {
       const o = t.sections?.[s.id];

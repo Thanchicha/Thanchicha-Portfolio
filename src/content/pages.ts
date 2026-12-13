@@ -18,6 +18,7 @@ export const caseStudyPage = {
   next: "Next project",
   previous: "Previous project",
   deckTitle: "Pitch deck",
+  screensTitle: "Website screens",
   videoTitle: "Intro video",
 };
 

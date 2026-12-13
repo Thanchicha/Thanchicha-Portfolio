@@ -136,6 +136,17 @@ export interface ProjectDeck {
   startSlide?: number;
 }
 
+/** Owner-supplied screenshots of a product, shown one at a time in a slider (same component as the pitch deck). */
+export interface ProjectScreens {
+  /** e.g. "Final version · sun-sola-marketplace.vercel.app" */
+  context: string;
+  note?: string;
+  /** All images must share one size; `caption` = what the screen shows. */
+  slides: ProjectImage[];
+  /** CSS aspect-ratio of the images, e.g. "1600 / 881". Default 16 / 9. */
+  aspect?: string;
+}
+
 /** A titled group of owner-supplied photos on the case-study page. */
 export interface PhotoSet {
   /** Stable id (Thai overrides are keyed by it). */
@@ -195,10 +206,13 @@ export interface Project {
   stats?: ProjectStat[];
   /** Honest status line, e.g. that a concept is not a live product. */
   statusNote?: string;
+  /** Owner-supplied URL of a working version (shown as a button on the case study). Never invent one. */
+  liveUrl?: string;
   /** Case-study sections in display order. Empty → "case study in progress" state. */
   caseStudy: CaseStudySection[];
   photoSets?: PhotoSet[];
   deck?: ProjectDeck;
+  screens?: ProjectScreens;
   video?: ProjectVideo;
 }
 

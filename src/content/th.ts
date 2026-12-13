@@ -43,6 +43,8 @@ export interface ProjectTh {
     { note?: string; images?: { alt: string; caption?: string }[] }
   >;
   deck?: { note?: string; slideTitles?: string[] };
+  /** Thai captions + alts for `screens`, same order. */
+  screens?: { note?: string; slides?: { alt: string; caption: string }[] };
   video?: { label?: string; note?: string };
 }
 
@@ -440,6 +442,29 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
     },
   },
   "sun-sola": {
+    screens: {
+      note: "ข้อมูลร้านค้า รีวิว และราคาในภาพเป็นข้อมูลตัวอย่าง",
+      slides: [
+        { caption: "หน้าแรก", alt: "หน้าแรกของ SUN SOLA มีแบนเนอร์แผงโซลาร์ ข้อความแนะนำ และปุ่ม Go to shop" },
+        { caption: "เข้าสู่ระบบ", alt: "หน้าต่าง Login มีช่องอีเมลและรหัสผ่าน ข้างโลโก้ SUN SOLA" },
+        { caption: "ร้านค้าทั้งหมด", alt: "หน้ารวมร้านค้า แสดงร้านโซลาร์ที่แนะนำเป็นตาราง พร้อมคะแนนของแต่ละร้าน" },
+        { caption: "หน้าร้านค้า", alt: "หน้าร้านค้า มีโลโก้ร้าน คะแนน 4.6 จาก 5 รีวิวล่าสุดพร้อมรูป และแกลเลอรีภาพ" },
+        { caption: "รายละเอียดร้านและสินค้า", alt: "รายละเอียดร้าน ข้อมูลติดต่อ และรายการสินค้าพร้อมสเปกและราคา" },
+        { caption: "รีวิว", alt: "หน้ารีวิว มีสรุปคะแนนดาว ตัวกรองตามดาว และรีวิวพร้อมรูป" },
+      ],
+    },
+    thumbnailAlt: "เขียนโค้ดบนแล็ปท็อปในงาน SIT Hackathon 2025",
+    photoSets: {
+      event: {
+        note: "ช่วงพัฒนา SUN SOLA ระหว่าง hackathon",
+        images: [
+          { alt: "เขียนโค้ดบนแล็ปท็อปในงาน SIT Hackathon 2025" },
+          { alt: "ชูสองนิ้วหน้าแล็ปท็อปที่รัน back end โดยมีหน้าร้านค้าของ SUN SOLA บนจอ" },
+          { alt: "ทำงานหน้าคอมพิวเตอร์ในห้องแข่ง hackathon" },
+          { alt: "ผู้เข้าร่วม 2 คนคุยงานกันหน้าแล็ปท็อป" },
+        ],
+      },
+    },
     summary: "marketplace ที่ให้คนเรียนรู้เรื่องพลังงานแสงอาทิตย์ และค้นหา เปรียบเทียบ และรีวิวร้านติดตั้งได้",
     sections: {
       context: { body: "capstone ปี 1 ทีม 3 คน: hackathon 4 วัน แล้วมีเวลาอีก 7 วันในการพัฒนาต่อ" },

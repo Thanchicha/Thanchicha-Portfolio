@@ -19,10 +19,13 @@ export function PitchDeck({
   slides,
   label,
   start = 0,
+  aspect = "16 / 9",
 }: {
   slides: ProjectImage[];
   label: string;
   /** 0-based */ start?: number;
+  /** CSS aspect-ratio shared by every slide. */
+  aspect?: string;
 }) {
   const reduceMotion = useReducedMotion();
   const [emblaRef, emblaApi] = useEmblaCarousel({
@@ -68,7 +71,8 @@ export function PitchDeck({
       aria-label={label}
       onKeyDown={onKeyDown}
       // Cap the width so slide + controls fit in one screen on short displays.
-      className="mx-auto w-full max-w-[calc(72svh*16/9)]"
+      className="mx-auto w-full"
+      style={{ maxWidth: `calc(72svh * (${aspect}))` }}
     >
       {/* Focusable so ←/→ work without first tabbing to a button */}
       <div
@@ -84,7 +88,8 @@ export function PitchDeck({
               aria-roledescription="slide"
               aria-label={`${i + 1} / ${total}`}
               aria-hidden={i !== current ? true : undefined}
-              className="relative aspect-video min-w-0 shrink-0 grow-0 basis-full"
+              style={{ aspectRatio: aspect }}
+              className="relative min-w-0 shrink-0 grow-0 basis-full"
             >
               <Image
                 src={slide.src}

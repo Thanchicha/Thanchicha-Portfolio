@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PhotoSetSection } from "@/components/case-study/PhotoSetSection";
 import { PitchDeck } from "@/components/case-study/PitchDeck";
 import { ProjectVisual } from "@/components/projects/ProjectVisual";
+import { ButtonLink } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Reveal } from "@/components/ui/Reveal";
 import { Tag } from "@/components/ui/Tag";
@@ -124,6 +125,19 @@ export function CaseStudyView({
                 </li>
               ))}
             </ul>
+          )}
+          {project.liveUrl && (
+            <ButtonLink
+              href={project.liveUrl}
+              variant="ghost"
+              icon="external"
+              className="self-start"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit the live site
+              <span className="sr-only"> (opens in a new tab)</span>
+            </ButtonLink>
           )}
         </FadeIn>
 
@@ -320,6 +334,40 @@ export function CaseStudyView({
                 <source src={project.video.src} type="video/mp4" />
               </video>
             </div>
+          </Reveal>
+        </section>
+      )}
+
+      {/* Product screenshots (owner-supplied), one at a time */}
+      {project.screens && project.screens.slides.length > 0 && (
+        <section
+          aria-labelledby="cs-screens"
+          className="mt-20 border-t border-line pt-10 md:pt-14"
+        >
+          <Reveal>
+            <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between md:gap-8">
+              <div>
+                <p className="label text-lavender">{project.screens.context}</p>
+                <h2
+                  id="cs-screens"
+                  className="display mt-3 text-[clamp(1.75rem,3vw,2.75rem)] leading-[0.95]"
+                >
+                  {copy.screensTitle}
+                </h2>
+              </div>
+              {project.screens.note && (
+                <p className="max-w-md text-muted md:text-right">
+                  {project.screens.note}
+                </p>
+              )}
+            </div>
+          </Reveal>
+          <Reveal delay={0.05}>
+            <PitchDeck
+              slides={project.screens.slides}
+              label={`${project.title} ${copy.screensTitle}`}
+              aspect={project.screens.aspect}
+            />
           </Reveal>
         </section>
       )}

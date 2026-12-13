@@ -806,7 +806,44 @@ export const projects: Project[] = [
     summary:
       "A marketplace where people learn about solar energy and find, compare and review installation businesses.",
     tags: ["React", "Tailwind CSS", "REST API", "MySQL"],
-    tier: 3,
+    // Owner-supplied link (2026-12-13).
+    liveUrl: "https://sun-sola-marketplace.vercel.app/",
+    // Owner-supplied screenshots of the final version (2026-12-13), cropped to one size (1600×881).
+    screens: {
+      context: "Final version · sun-sola-marketplace.vercel.app",
+      note: "Shops, reviews and prices on these screens are sample data.",
+      aspect: "1600 / 881",
+      slides: [
+          { src: "/images/projects/sun-sola/screens/01.webp", alt: "SUN SOLA home page: a solar-panel banner with the tagline and a Go to shop button.", caption: "Home" },
+          { src: "/images/projects/sun-sola/screens/02.webp", alt: "Login window with email and password fields beside the SUN SOLA logo.", caption: "Login" },
+          { src: "/images/projects/sun-sola/screens/03.webp", alt: "All shops page with a grid of recommended solar shops, each with a rating.", caption: "All shops" },
+          { src: "/images/projects/sun-sola/screens/04.webp", alt: "Shop page with the shop logo, a 4.6 out of 5 rating, the latest review with photos, and a photo gallery.", caption: "Shop page" },
+          { src: "/images/projects/sun-sola/screens/05.webp", alt: "Shop details: an about paragraph, contact links and products with specs and prices.", caption: "Shop details & products" },
+          { src: "/images/projects/sun-sola/screens/06.webp", alt: "Reviews page with a star-rating breakdown, star filters and a review with photos.", caption: "Reviews" },
+      ],
+    },
+    // Tier 2 (card with a picture) since the owner supplied event photos (2026-12-13).
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/sun-sola/01.webp",
+      alt: "Coding on a laptop during SIT Hackathon 2025.",
+      position: "55% 35%",
+    },
+    photoSets: [
+      {
+        id: "event",
+        title: "Event photos",
+        context: "SIT Hackathon 2025 · KMUTT",
+        note: "Building SUN SOLA during the hackathon.",
+        // feature + tall + 2 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        images: [
+          { src: "/images/projects/sun-sola/01.webp", alt: "Coding on a laptop during SIT Hackathon 2025.", span: "feature", position: "55% 40%" },
+          { src: "/images/projects/sun-sola/02.webp", alt: "Peace signs in front of a laptop running the back end, with the SUN SOLA shop page on the monitor.", span: "tall", position: "50% 45%" },
+          { src: "/images/projects/sun-sola/03.webp", alt: "Working at a computer in the hackathon room.", position: "40% 40%" },
+          { src: "/images/projects/sun-sola/04.webp", alt: "Two participants discussing work at a laptop.", position: "60% 40%" },
+        ],
+      },
+    ],
     caseStudy: [
       {
         id: "context",

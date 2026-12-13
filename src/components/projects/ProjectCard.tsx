@@ -54,9 +54,9 @@ const whereIcon = { Startup: Rocket, Internship: BriefcaseBusiness, Hackathon: T
 function AchievementBadge({ text, className = "" }: { text: string; className?: string }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full bg-lavender px-3.5 py-1.5 font-mono text-xs font-semibold tracking-[0.1em] text-bg uppercase shadow-[0_6px_24px_rgba(0,0,0,0.35)] ${className}`}
+      className={`inline-flex max-w-[calc(100%-2rem)] items-start gap-1.5 rounded-2xl bg-lavender px-3.5 py-1.5 font-mono text-xs leading-snug font-semibold tracking-[0.08em] text-bg uppercase shadow-[0_6px_24px_rgba(0,0,0,0.35)] ${className}`}
     >
-      <Award aria-hidden="true" className="size-4 shrink-0" strokeWidth={2} />
+      <Award aria-hidden="true" className="mt-px size-4 shrink-0" strokeWidth={2} />
       {text}
     </span>
   );

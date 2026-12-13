@@ -6,7 +6,7 @@ import { getContent } from "@/content";
 import { localePath, type Locale } from "@/lib/i18n";
 import { ProjectCarousel } from "./ProjectCarousel";
 
-/** 03 — Selected Projects: header + horizontal carousel (Cosaki first, largest). */
+/** 03 — My Projects and Experience (owner renamed it from "Selected Projects", 2026-12-13): header + horizontal carousel (Cosaki first, largest). */
 export function SelectedProjects({ locale = "en" }: { locale?: Locale }) {
   const { projects } = getContent(locale);
   return (
@@ -15,9 +15,9 @@ export function SelectedProjects({ locale = "en" }: { locale?: Locale }) {
         <Reveal>
           <SectionHeader
             index="03"
-            label="Selected Projects"
+            label="Projects & Experience"
             id="projects-title"
-            title="Selected Projects"
+            title="My Projects and Experience"
             aside={
               <ButtonLink href={localePath(locale, "/work")} variant="text">
                 View all projects
@@ -27,7 +27,7 @@ export function SelectedProjects({ locale = "en" }: { locale?: Locale }) {
         </Reveal>
 
         <Reveal delay={0.1} className="mt-10 md:mt-12">
-          <ProjectCarousel projects={projects} label="Selected projects" locale={locale} />
+          <ProjectCarousel projects={projects} label="My projects and experience" locale={locale} />
         </Reveal>
       </div>
     </section>

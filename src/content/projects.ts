@@ -719,11 +719,38 @@ export const projects: Project[] = [
     role: "Front-end Developer",
     organization: "School of Information Technology, KMUTT",
     event: "Hello World HIPPO Hackathon 2025",
-    achievement: "1st Place + Popular Vote",
+    achievement: "1st Place (Best Website) + Popular Vote", // owner, 2026-12-13
     period: "January – February 2025",
     summary: "Redesigning KMUTT SIT's classroom booking website into a clearer, more modern booking experience.",
     tags: ["Front-end", "React", "Responsive UI", "Teamwork"],
-    tier: 3,
+    // Tier 2 (card with a picture) since the owner supplied event photos (2026-12-13).
+    tier: 2,
+    // Owner-supplied photos. Alt text describes the scene, never who is who.
+    thumbnail: {
+      src: "/images/projects/hello-world-hippo/01.webp",
+      alt: "The team presenting their classroom booking redesign at Hello World HIPPO 2025.",
+      position: "50% 35%",
+    },
+    photoSets: [
+      {
+        id: "event",
+        title: "Event photos",
+        context: "Hello World HIPPO 2025 · SIT, KMUTT",
+        note: "From the bootcamp to the award announcement.",
+        // Mosaic order packs into full rows: 4 columns (lg) and 2 columns (phones).
+        images: [
+          { src: "/images/projects/hello-world-hippo/01.webp", alt: "The team presenting their classroom booking redesign.", span: "feature", position: "50% 35%" },
+          { src: "/images/projects/hello-world-hippo/02.webp", alt: "The team on stage for the Popular Vote award (from a social media post).", span: "tall", position: "50% 60%" },
+          { src: "/images/projects/hello-world-hippo/03.webp", alt: "The team holding prizes for the Best Website award (from a social media post).", span: "tall", position: "50% 60%" },
+          { src: "/images/projects/hello-world-hippo/04.webp", alt: "Coding a form page in React on a laptop during the project.", span: "tall", position: "50% 30%" },
+          { src: "/images/projects/hello-world-hippo/05.webp", alt: "Group photo at the bootcamp’s Tailwind CSS session.", span: "wide", position: "50% 55%" },
+          { src: "/images/projects/hello-world-hippo/06.webp", alt: "Two team members watching the presentations.", position: "40% 40%" },
+          { src: "/images/projects/hello-world-hippo/07.webp", alt: "Three team members holding Hello World HIPPO 2025 prizes.", position: "50% 40%" },
+          { src: "/images/projects/hello-world-hippo/08.webp", alt: "Team members standing in line during the award announcement.", position: "50% 35%" },
+          { src: "/images/projects/hello-world-hippo/09.webp", alt: "Participants working on laptops in a computer lab." },
+        ],
+      },
+    ],
     caseStudy: [
       {
         id: "context",
@@ -762,7 +789,7 @@ export const projects: Project[] = [
       {
         id: "outcomes",
         title: "Outcome",
-        items: ["1st Place and the Popular Vote Award."],
+        items: ["1st Place (the Best Website award) and the Popular Vote Award."],
       },
     ],
   },

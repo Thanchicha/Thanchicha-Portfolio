@@ -419,7 +419,24 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
       learnings: {
         body: "เข้าใจว่างาน front-end อยู่ตรงไหนในทีม cross-functional ตั้งแต่เปลี่ยน design เป็นหน้าเว็บ คุยข้อจำกัดกับ designer ไปจนถึงส่งงานให้ทันเวลาที่สั้น",
       },
-      outcomes: { items: ["ได้รางวัลที่ 1 และรางวัล Popular Vote"] },
+      outcomes: { items: ["ได้รางวัลที่ 1 (รางวัล Best Website) และรางวัล Popular Vote"] },
+    },
+    thumbnailAlt: "ทีมนำเสนอเว็บจองห้องเรียนที่ออกแบบใหม่ ในงาน Hello World HIPPO 2025",
+    photoSets: {
+      event: {
+        note: "ตั้งแต่ช่วง bootcamp จนถึงวันประกาศรางวัล",
+        images: [
+          { alt: "ทีมนำเสนอเว็บจองห้องเรียนที่ออกแบบใหม่" },
+          { alt: "ทีมบนเวทีตอนประกาศรางวัล Popular Vote (จากโพสต์ใน social media)" },
+          { alt: "ทีมถือของรางวัล Best Website (จากโพสต์ใน social media)" },
+          { alt: "เขียนหน้าฟอร์มด้วย React บนแล็ปท็อประหว่างทำโปรเจกต์" },
+          { alt: "ภาพหมู่ในคลาส Tailwind CSS ช่วง bootcamp" },
+          { alt: "สมาชิกทีม 2 คนนั่งดูการนำเสนอ" },
+          { alt: "สมาชิกทีม 3 คนถือของรางวัล Hello World HIPPO 2025" },
+          { alt: "สมาชิกทีมยืนเรียงแถวระหว่างประกาศรางวัล" },
+          { alt: "ผู้เข้าร่วมทำงานบนแล็ปท็อปในห้องคอมพิวเตอร์" },
+        ],
+      },
     },
   },
   "sun-sola": {

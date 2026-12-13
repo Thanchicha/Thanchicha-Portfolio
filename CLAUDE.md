@@ -239,7 +239,8 @@ All other skills: render with **no project links** until the owner confirms. Too
 - Highlight: `ACADEMIC EXCELLENCE SCHOLARSHIP — 2025–2026` with a small violet marker.
 - Must stay visually quieter than Hero and Projects.
 
-### 03 — Selected Projects (`#projects`)
+### 03 — My Projects and Experience (`#projects`)
+- **Renamed by the owner (2026-12-13)** from "Selected Projects": heading `My Projects and Experience`, small label `Projects & Experience` (`SelectedProjects.tsx`). Fits one line at 1440, two lines at 1024 and on phones.
 - Section header: `03 — SELECTED PROJECTS` + `VIEW ALL PROJECTS →` (`/work`).
 - Embla carousel, drag + buttons + keyboard, progress indicator `01 / 08`, next card peeks to signal more.
 - Card variants (not identical):
@@ -304,6 +305,7 @@ Track here; remove when resolved.
 - Owner confirmed (2026-12-13) where the old text differed: Cosaki = **25 interviews** (not "25 tested the MVP"), Cosaki role **Co-Founder & Business Lead**, Smart Adviser period **July – August 2025**, HIPPO and SUN SOLA role **Front-end Developer** (keep).
 - **Smart Adviser photos (owner-supplied 2026-12-13, AXTRA MILE Hackathon 2025 workshop day):** `public/images/projects/smart-adviser/01–05.webp`; 03 (team at the table) = thumbnail and the 2×2 feature of the photo set "Event photos" (id `event`, mosaic: feature + 4 singles = 2 full rows on lg). The photos carry the organizer's own CP AXTRA / Makro / Lotus's watermark (event photography), left as is.
 - **Paw Guardian (owner, 2026-12-13):** role **Product & Interaction Designer**; 5 event photos in `public/images/projects/paw-guardian/01–05.webp` (01 = presenting the game = cover + 2×2 feature of photo set "Event photos", id `event`). Moved to **tier 2** so the cover shows on cards (tier-3 cards have no image area). The group photo shows another team's 1st-prize sign — alt text must not imply Paw Guardian won 1st place. The game title screen in photo 01 reads "PALL GUARDIAN" — site keeps "Paw Guardian" (ask the owner if unsure).
+- **Hello World HIPPO (owner, 2026-12-13):** 9 photos in `public/images/projects/hello-world-hippo/01–09.webp`; 01 (team presenting) = cover. Moved to **tier 2**. Mosaic order (feature, tall ×3, wide, 4 singles) packs into 4 full rows at lg and full rows on phones — re-check if reordered. 02/03 are screenshots of a social-media post (with its stickers/caption) showing the **Popular Vote** and **Best Website** awards. Owner confirmed: achievement = **1st Place (Best Website) + Popular Vote**. Name badges in some photos show nicknames — alt text never names anyone.
 - [ ] Images for HIPPO, SUN SOLA, Suan Thonburi, AI news (the old site had none either).
 - [ ] Skills: confirm each skill is genuinely supported + where it was used (esp. tools: Excel, Power BI, SQL/MySQL, Postman, JS, React, Draw.io, Figma, Agile, Financial Modeling, KPI Analysis).
 - [ ] Approve drafted one-line skill descriptions + role blurbs + the "All Skills" blurb in `src/content/skills.ts`, and the `/work` intro in `src/content/pages.ts` (marked `DRAFT(owner-review)`).

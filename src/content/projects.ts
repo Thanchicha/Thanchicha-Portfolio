@@ -2104,6 +2104,41 @@ const projectList: Project[] = [
     ],
   },
   {
+    // Owner, 2026-12-14: personal project, made alone: character design to the web game, code written with AI.
+    // Facts from the business-man repo (commits 24–28 Oct 2026). Not deployed: no liveUrl. TODO(owner): live link if she publishes it.
+    slug: "my-bubble-tea-journey",
+    title: "My Bubble Tea Journey",
+    where: "Personal project · 3D web game",
+    kind: "Personal",
+    categories: ["Personal", "Game", "Business Simulation"],
+    role: "Solo: game and character design, AI-assisted build",
+    period: "October 2026",
+    date: "2026-10",
+    summary: "A 3D business game in the browser: research a location, pick a strategy and prices, open a bubble tea shop and read the day's profit and loss. I designed the characters and built it with AI writing the code.",
+    statusNote: "A personal project. Demo, chapter 1.",
+    tags: ["Game Design", "Character Design", "Business Simulation", "AI-assisted Development", "Three.js"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/bubble-tea/cover.webp", alt: "Title screen: five chibi characters and a white cat in front of a pink Bubble Tea shop, with the game menu on the left." },
+    photoSets: [
+      {
+        id: "screens",
+        title: "In the game",
+        context: "Demo · Chapter 1",
+        images: [
+          { src: "/images/projects/bubble-tea/research.webp", alt: "Market research at the university location: survey and interview options, with customers walking past the shop." },
+          { src: "/images/projects/bubble-tea/strategy.webp", alt: "Choosing a strategy against a rival shop: compete on price, creative menu, fast service or shop atmosphere, each with pros, cons and a cost." },
+          { src: "/images/projects/bubble-tea/market.webp", alt: "Buying ingredients at the market, with a shopping list of quantities and the total cost." },
+          { src: "/images/projects/bubble-tea/summary.webp", alt: "End-of-day summary: revenue, cost of goods, rent, wages and profit, next to customer reviews." },
+        ],
+      },
+    ],
+    caseStudy: [
+      { id: "context", title: "Story", body: "A programmer loses their job to AI, meets Miyu, and decides to open a bubble tea shop, maybe with a cat café." },
+      { id: "how-it-works", title: "How it plays", items: ["Pick the shop size: a small kiosk or a bubble tea shop with a cat café.", "Survey locations and interview customers before choosing one.", "Choose a strategy (price, creative menu, speed or atmosphere), menus, prices and staff.", "Buy ingredients and furniture, then run the shop for a day.", "Read the profit and loss, reviews and break-even, then plan the next day. Friends can play together online."] },
+      { id: "contribution", title: "My part", body: "I made it alone:", items: ["Game idea, story and the business rules behind demand, prices and costs.", "Character designs for the cast, turned into 3D models built in code.", "The web game, built by directing AI to write the code (TypeScript and Three.js).", "Automatic screen checks on phones, tablets and laptops."] },
+    ],
+  },
+  {
     // Owner, 2026-12-14: personal project; she wrote the whole story herself and plans to make it a game. TODO(owner): period.
     slug: "reborn-as-foi-thong",
     title: "Reborn as Foi Thong",

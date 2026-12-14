@@ -15,7 +15,7 @@ interface WorkGridProps {
 }
 
 /** Kinds in display order; only kinds that actually occur become filters. */
-const KIND_ORDER: ProjectKind[] = ["Startup", "Internship", "Hackathon", "Academic"];
+const KIND_ORDER: ProjectKind[] = ["Startup", "Internship", "Hackathon", "Academic", "Personal"];
 
 const span: Record<Project["tier"], string> = {
   1: "md:col-span-2 lg:col-span-3",

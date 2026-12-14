@@ -76,11 +76,25 @@ export type ProjectSlug =
   | "mai-bin-karaoke"
   | "opportunity-list"
   | "kepa-karaoke"
-  | "humanica-gen-z-hr";
+  | "humanica-gen-z-hr"
+  | "tham-fun-clinic-hr"
+  | "sitsum"
+  | "song-wat-tourism-research"
+  | "inthanin"
+  | "reborn-as-foi-thong"
+  | "internet-for-learning"
+  | "focus-room"
+  | "sit-sticker-line"
+  | "https-trust-provenance"
+  | "starbucks-senior-app-adoption"
+  | "noodle-plus"
+  | "new-year-road-accidents"
+  | "skybus-bangkok-2100"
+  | "pm25-air-guardian";
 // "ai-investment-news-automation" removed from the site by the owner (2026-12-13); its content is in git history (commit 3d10f2a).
 
 /** Used for the category filter on /work. Unknown → leave undefined (shown as "Other"). */
-export type ProjectKind = "Startup" | "Internship" | "Hackathon" | "Academic";
+export type ProjectKind = "Startup" | "Internship" | "Hackathon" | "Academic" | "Personal";
 
 /** 1 = hero card (Cosaki only), 2 = featured, 3 = other. */
 export type ProjectTier = 1 | 2 | 3;
@@ -143,6 +157,8 @@ export interface ProjectDeck {
   slides: ProjectImage[];
   /** Slide shown first (1-based); visitors can still go back to slide 1. Default 1. */
   startSlide?: number;
+  /** CSS aspect-ratio of the slides, e.g. "1131 / 1600" for A4 portrait pages. Default 16 / 9. */
+  aspect?: string;
 }
 
 /** Owner-supplied screenshots of a product, shown one at a time in a slider (same component as the pitch deck). */

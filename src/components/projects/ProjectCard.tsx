@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Award, BriefcaseBusiness, FlaskConical, GraduationCap, Rocket, Trophy } from "lucide-react";
+import { ArrowUpRight, Award, BriefcaseBusiness, FlaskConical, GraduationCap, Feather, Rocket, Trophy } from "lucide-react";
 import { Tag } from "@/components/ui/Tag";
 import { localePath, type Locale } from "@/lib/i18n";
 import type { Project } from "@/lib/types";
@@ -48,7 +48,7 @@ function Context({ project }: { project: Project }) {
   return project.role ? <p className="text-sm text-muted">{project.role}</p> : null;
 }
 
-const whereIcon = { Startup: Rocket, Internship: BriefcaseBusiness, Hackathon: Trophy, Academic: GraduationCap };
+const whereIcon = { Startup: Rocket, Internship: BriefcaseBusiness, Hackathon: Trophy, Academic: GraduationCap, Personal: Feather };
 
 /** Award / result: solid fill so it stays readable on top of a photo, in both themes. */
 function AchievementBadge({ text, className = "" }: { text: string; className?: string }) {

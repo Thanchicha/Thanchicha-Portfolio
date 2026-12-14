@@ -413,6 +413,7 @@ export function CaseStudyView({
           <Reveal delay={0.05}>
             <PitchDeck
               slides={project.deck.slides}
+              aspect={project.deck.aspect}
               label={`${project.title} ${project.deck.title ?? copy.deckTitle}`}
               start={Math.min(
                 Math.max((project.deck.startSlide ?? 1) - 1, 0),

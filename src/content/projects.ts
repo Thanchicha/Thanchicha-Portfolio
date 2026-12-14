@@ -137,6 +137,442 @@ const opportunityDeck: ProjectImage[] = opportunityDeckTitles.map((title, i) => 
   caption: title,
 }));
 
+// Humanica slides 1, 3–6, 8, 10, 12, 14, 16, 18, 19, 21–23, 25–27 of 29. Left out: 2 (photo of a company
+// executive), section dividers, 15 + 28 (employees' faces), 29 (team names, student IDs, photos).
+const humanicaDeckTitles = [
+  "Personnel Management project: Humanica",
+  "Why we did this study",
+  "Objectives",
+  "Scope",
+  "Findings and analysis: four parts",
+  "Attraction",
+  "Retention and development",
+  "Compensation and benefits",
+  "Human Space",
+  "Summary, recommendations and lessons",
+  "Strengths of the HR strategy",
+  "Challenges",
+  "Recommendation 1: hybrid work after probation",
+  "Recommendation 2: a clear growth path after year one",
+  "Recommendation 3: link online learning to reviews",
+  "Lesson 1: attitude over grades",
+  "Lesson 2: work from home does not suit every company",
+  "Lesson 3: experience is real development",
+];
+
+const humanicaDeck: ProjectImage[] = humanicaDeckTitles.map((title, i) => ({
+  src: `/images/projects/humanica/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${humanicaDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+// Tham Fun Clinic: assignment pages (A4 portrait). Left out: the 5 job posters and the benefits poster
+// (stock photos of people, made-up phone/e-mail) and the workforce-analysis video link.
+const thamFunDeckTitles = [
+  "Talent management step 1: sourcing",
+  "Step 2: screening",
+  "Step 3: selection",
+  "Step 4: deployment",
+  "Step 5: development",
+  "Step 6: retention",
+  "Ongoing evaluation: tools",
+  "Ongoing evaluation: criteria and use",
+  "HR development plan",
+  "OKRs for the clinic",
+  "KPI levels: dentists",
+  "KPI levels: dental assistants",
+];
+
+const thamFunDeck: ProjectImage[] = thamFunDeckTitles.map((title, i) => ({
+  src: `/images/projects/tham-fun-clinic/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Page ${i + 1} of ${thamFunDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+// Owner-supplied PDFs (2026-12-14). Slides with names, student IDs or faces (team, strangers, staff, stock/AI people) are left out.
+const smartAdviserDeckTitles = [
+  "Smart Adviser for Makro Pro",
+  "Makro's problem",
+  "Customer problem",
+  "Solution: Smart Adviser",
+  "Reduce food waste with expiry alerts",
+  "AI-recommended menus",
+  "Personalized promotions",
+  "Technology",
+  "Roadmap",
+  "Market size",
+  "Projected revenue impact",
+  "Impact"
+];
+
+const smartAdviserDeck: ProjectImage[] = smartAdviserDeckTitles.map((title, i) => ({
+  src: `/images/projects/smart-adviser/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${smartAdviserDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const sunSolaDeckTitles = [
+  "SUN SOLA",
+  "Background",
+  "SDGs 7 and 8",
+  "Objectives",
+  "Solution framework",
+  "Hi-fi wireframe and design system",
+  "Database design"
+];
+
+const sunSolaDeck: ProjectImage[] = sunSolaDeckTitles.map((title, i) => ({
+  src: `/images/projects/sun-sola/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${sunSolaDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const sitsumDeckTitles = [
+  "Project progress",
+  "Introduction",
+  "Objectives",
+  "Scope",
+  "ER diagram",
+  "Data dictionary: payments",
+  "Data dictionary: order detail",
+  "Data dictionary: posted sheets",
+  "Data dictionary: history",
+  "Figma: login",
+  "Figma: home",
+  "Figma: notifications",
+  "Figma: history",
+  "Figma: sale",
+  "Figma: dashboard",
+  "Figma: review",
+  "Figma: account"
+];
+
+const sitsumDeck: ProjectImage[] = sitsumDeckTitles.map((title, i) => ({
+  src: `/images/projects/sitsum/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${sitsumDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const inthaninDeckTitles = [
+  "Inthanin",
+  "Have you tried Inthanin?",
+  "What is Inthanin?",
+  "Inthanin's core business?",
+  "Bangchak's core business",
+  "Target customers",
+  "What do they want?",
+  "Promotions and value",
+  "What value does Inthanin deliver?",
+  "The value delivered",
+  "Channels",
+  "Social media and stores",
+  "Objective: insight",
+  "Insight",
+  "More context from staff",
+  "Recommendations"
+];
+
+const inthaninDeck: ProjectImage[] = inthaninDeckTitles.map((title, i) => ({
+  src: `/images/projects/inthanin/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${inthaninDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const songWatDeckTitles = [
+  "Mission 1: field reconnaissance",
+  "Area surveyed",
+  "Talad Noi Museum",
+  "Around Talad Noi: navigation",
+  "Around Talad Noi: signs",
+  "Joss house: information access",
+  "Song Wat Road",
+  "Interview questions",
+  "Basic questions",
+  "Extra questions",
+  "Mission 3: analysis and recommendations",
+  "Recommendations"
+];
+
+const songWatDeck: ProjectImage[] = songWatDeckTitles.map((title, i) => ({
+  src: `/images/projects/song-wat/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${songWatDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const foiThongDeckTitles = [
+  "Wanthong: Khun Chang's petition",
+  "Welcome to the rebirth office",
+  "The first question, with choices",
+  "“I want to be reborn as…”",
+  "Foi Thong's profile (you)",
+  "Story title: Reborn as Foi Thong",
+  "Wanthong's house",
+  "A dialogue scene",
+  "Bad ending",
+  "A choice scene",
+  "Normal ending",
+  "Happy ending"
+];
+
+const foiThongDeck: ProjectImage[] = foiThongDeckTitles.map((title, i) => ({
+  src: `/images/projects/foi-thong/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${foiThongDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const englishDeckTitles = [
+  "Topic and outline",
+  "Time management",
+  "Finding information with AI",
+  "Using the internet for group presentations",
+  "Conclusion"
+];
+
+const englishDeck: ProjectImage[] = englishDeckTitles.map((title, i) => ({
+  src: `/images/projects/english-presentation/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${englishDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+// Owner-supplied PDFs (2026-12-14, second batch). Team, member and chat-screenshot slides left out.
+const stickerLineDeckTitles = [
+  "Project objective",
+  "Scope of project",
+  "First sticker designs",
+  "Gantt chart, weeks 1–7",
+  "Edited designs",
+  "New design",
+  "Usability test: framework and objectives",
+  "Who we tested with",
+  "Key results by scenario",
+  "Sticker by sticker",
+  "Market validation",
+  "Final deliverables",
+  "Team development model",
+  "What could be improved",
+  "Lessons learned"
+];
+
+const stickerLineDeck: ProjectImage[] = stickerLineDeckTitles.map((title, i) => ({
+  src: `/images/projects/sticker-line/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${stickerLineDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const focusRoomDeckTitles = [
+  "Project objectives",
+  "Target segments",
+  "Research objectives",
+  "Methods",
+  "User journey",
+  "Key insights: choosing a seat",
+  "Key insights: how the seat affects learning",
+  "Problem statement",
+  "Solution: Focus Room",
+  "Web app features",
+  "User flow: AI chatbot",
+  "Site map",
+  "Low-fidelity wireframe",
+  "Medium-fidelity wireframe",
+  "UI: remind a noisy classmate",
+  "UI: AI quiz from class files",
+  "UI: anonymous feedback",
+  "Design system: typography",
+  "Design system: colours",
+  "Test result: open a class file",
+  "Test result: generate a quiz",
+  "Test result: remind a noisy classmate"
+];
+
+const focusRoomDeck: ProjectImage[] = focusRoomDeckTitles.map((title, i) => ({
+  src: `/images/projects/focus-room/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${focusRoomDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+// Owner-supplied PDFs (2026-12-14, third batch). Team/member slides, the Canva link and slides with stock/AI faces left out.
+const roadAccDeckTitles = [
+  "The problem",
+  "Objectives",
+  "Hypotheses",
+  "Methodology",
+  "Variables",
+  "Descriptive analysis",
+  "Data visualisation: 2023",
+  "Data visualisation: 2024",
+  "Inferential statistics",
+  "Hypothesis testing: t-test",
+  "Test: accidents",
+  "Test: injuries",
+  "Test: deaths",
+  "Regression: objective",
+  "Regression trend: accidents",
+  "Regression: five-year overview",
+  "Correlation",
+  "Fatality rate trend",
+  "Conclusion"
+];
+
+const roadAccDeck: ProjectImage[] = roadAccDeckTitles.map((title, i) => ({
+  src: `/images/projects/road-accidents/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${roadAccDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const httpsDeckTitles = [
+  "฿17,935 million lost to online investment scams",
+  "How a scam builds up",
+  "Pattern analysis of 191 cases",
+  "What we can do",
+  "Trust Provenance",
+  "Fraud transaction flow",
+  "A real-time brake before the next transfer",
+  "Reporting to the central fraud registry",
+  "System overview",
+  "Can it be built?",
+  "Who we sell to",
+  "Business model: B2B subscription",
+  "What a bank gets back",
+  "Cumulative cost vs revenue",
+  "Rollout roadmap",
+  "Closing line",
+  "Competitors",
+  "What exists today",
+  "Cost breakdown",
+  "Break-even",
+  "How it works",
+  "Model test results"
+];
+
+const httpsDeck: ProjectImage[] = httpsDeckTitles.map((title, i) => ({
+  src: `/images/projects/https-trust/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${httpsDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const starbucksDeckTitles = [
+  "Goal 1: a digital-first strategy",
+  "Mobile Order & Pay journey",
+  "Problem statement",
+  "Balanced scorecard",
+  "Exploratory data analysis",
+  "Finding: the app sells the most",
+  "Channel comparison",
+  "From data to recommendations",
+  "Solution idea: Senior Mode",
+  "Goal 2: process improvement and BI",
+  "The problem: customers 55+ rarely use the app",
+  "Proposed system: people and technology",
+  "New service step: use the 3-minute wait",
+  "To-be customer journey",
+  "Staff training: helping customers sign up",
+  "Data preparation",
+  "Hypothesis tests",
+  "Association rules",
+  "Classification model",
+  "Regression",
+  "Monte Carlo simulation",
+  "Simulated app share for 55+",
+  "NPV over 3 years",
+  "KPIs to track",
+  "12-month pilot",
+  "Summary"
+];
+
+const starbucksDeck: ProjectImage[] = starbucksDeckTitles.map((title, i) => ({
+  src: `/images/projects/starbucks/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${starbucksDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const noodleDeckTitles = [
+  "Noodle+",
+  "The Noodle+ machine",
+  "Company",
+  "What we do",
+  "Why Noodle+",
+  "Target customers",
+  "Business environment",
+  "Competitors",
+  "The price gap",
+  "Market opportunity",
+  "Cost per bowl",
+  "Price and profit per bowl",
+  "Premium set: price and profit",
+  "Capacity and sales per machine",
+  "5-year growth",
+  "Start-up investment",
+  "Projected profit and loss",
+  "Cost of capital (WACC)",
+  "Valuation and decision",
+  "Break-even per machine",
+  "Sensitivity",
+  "Base, best and worst cases",
+  "Risks and responses",
+  "Summary"
+];
+
+const noodleDeck: ProjectImage[] = noodleDeckTitles.map((title, i) => ({
+  src: `/images/projects/noodle-plus/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${noodleDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const pm25DeckTitles = [
+  "PM2.5 health impacts in Mueang Chiang Mai",
+  "The evidence",
+  "Problem tree",
+  "SDG alignment",
+  "Solution: Air Guardian Network",
+  "How it works",
+  "Part A: air purification",
+  "Part B: monitoring and source detection",
+  "Part C: alerts and education",
+  "SWOT analysis",
+  "Comments and recommendations",
+  "Conclusion"
+];
+
+const pm25Deck: ProjectImage[] = pm25DeckTitles.map((title, i) => ({
+  src: `/images/projects/pm25/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${pm25DeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
+const skybusDeckTitles = [
+  "Transportation for Bangkok in 2100",
+  "In 2100, you are 95",
+  "The canal was the road",
+  "New problem, new transport",
+  "Superstar city, traffic city",
+  "Experts are worried",
+  "The big flood is not history",
+  "Nong Chok: where water hits first",
+  "The future is already here",
+  "Who can still travel?",
+  "Bangkok in 2100: the divided city",
+  "Why a divided city?",
+  "Low-income residents",
+  "Introducing SKYBUS",
+  "System structure",
+  "Level 1: community boat pier",
+  "Level 2: SKYBUS station",
+  "Level 3: skywalk",
+  "Feasibility study",
+  "Station locations",
+  "Cost estimate and pilot",
+  "Stakeholders and social impact",
+  "Opportunities and challenges",
+  "A fair and safe system",
+  "Conclusion"
+];
+
+const skybusDeck: ProjectImage[] = skybusDeckTitles.map((title, i) => ({
+  src: `/images/projects/skybus/deck/${String(i + 1).padStart(2, "0")}.webp`,
+  alt: `Slide ${i + 1} of ${skybusDeckTitles.length}: ${title}`,
+  caption: title,
+}));
+
 const cosakiDeck: ProjectImage[] = cosakiDeckTitles.map((title, i) => ({
   src: `/images/projects/cosaki/deck/${String(i + 1).padStart(2, "0")}.webp`,
   alt: `Slide ${i + 1} of ${cosakiDeckTitles.length}: ${title}`,
@@ -617,6 +1053,11 @@ const projectList: Project[] = [
       "A competition concept. Its roadmap and impact figures were planning assumptions, not measured results.",
     tags: ["User Research", "Business Analysis", "Product Strategy", "Team Lead"],
     tier: 2,
+    deck: {
+      context: "AXTRA MILE Hackathon 2025 · CP AXTRA",
+      note: "Our final pitch (in Thai). The team slide and the closing slide with stock photos are left out.",
+      slides: smartAdviserDeck,
+    },
     caseStudy: [
       {
         id: "context",
@@ -945,6 +1386,12 @@ const projectList: Project[] = [
         ],
       },
     ],
+    deck: {
+      title: "Hackathon slides",
+      context: "SIT Hackathon 2025",
+      note: "Our project slides (in Thai). The cover with names and student IDs is left out.",
+      slides: sunSolaDeck,
+    },
     caseStudy: [
       {
         id: "context",
@@ -1156,7 +1603,7 @@ const projectList: Project[] = [
     title: "Mai Bin Karaoke",
     where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
-    academicRank: 5,
+    academicRank: 16,
     categories: ["Academic", "Business Idea"],
     role: "Field Interviews · Insights · Business Model Canvas",
     event: "DSI204 · Introduction to Business",
@@ -1236,7 +1683,7 @@ const projectList: Project[] = [
     title: "Opportunity List",
     where: "DSI204 Introduction to Business · KMUTT",
     kind: "Academic",
-    academicRank: 6,
+    academicRank: 17,
     categories: ["Academic", "Business Idea"],
     role: "Individual assignment",
     event: "DSI204 · Introduction to Business",
@@ -1323,7 +1770,7 @@ const projectList: Project[] = [
     title: "Kepa Karaoke",
     where: "Digital Marketing · KMUTT",
     kind: "Academic",
-    academicRank: 4,
+    academicRank: 15,
     categories: ["Academic", "Digital Marketing"],
     event: "Digital Marketing · KMUTT",
     summary: "A digital marketing plan for a made-up karaoke shop near Siam, built for teens and students who love to sing, dance and film it.",
@@ -1415,7 +1862,7 @@ const projectList: Project[] = [
     title: "HR Strategy for Gen Z at Humanica",
     where: "Personnel Management · KMUTT",
     kind: "Academic",
-    academicRank: 3,
+    academicRank: 10,
     categories: ["Academic", "HR Strategy"],
     event: "Personnel Management · KMUTT",
     organization: "Humanica Public Company Limited",
@@ -1444,6 +1891,7 @@ const projectList: Project[] = [
       {
         id: "office",
         title: "Human Space",
+        afterDeck: true,
         context: "Staff areas photographed during the visit, with permission",
         // feature + 4 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
         images: [
@@ -1455,6 +1903,12 @@ const projectList: Project[] = [
         ],
       },
     ],
+    deck: {
+      title: "Presentation slides",
+      context: "Personnel Management · KMUTT",
+      note: "Our group's slides (in Thai). Slides with team names, student IDs or people's faces are left out.",
+      slides: humanicaDeck,
+    },
     caseStudy: [
       {
         id: "context",
@@ -1511,9 +1965,390 @@ const projectList: Project[] = [
       },
     ],
   },
+  {
+    // Owner, 2026-12-13: Personnel Management group assignments (same course and group as Humanica).
+    // TODO(owner): her part (the PDF named after her student ID holds only the workforce-analysis video
+    // link), exact period, whether the video may be linked.
+    slug: "tham-fun-clinic-hr",
+    title: "Tham Fun Clinic HR System",
+    where: "Personnel Management · KMUTT",
+    kind: "Academic",
+    academicRank: 11,
+    categories: ["Academic", "HR Strategy"],
+    event: "Personnel Management · KMUTT",
+    period: "2025",
+    date: "2025",
+    summary: "A made-up dental clinic near KMUTT, and the HR system our group designed for it: hiring, talent management, a development plan, and OKRs and KPIs.",
+    statusNote: "A class project. Tham Fun Clinic is not a real clinic.",
+    tags: ["Workforce Planning", "Recruitment", "Talent Management", "OKR & KPI", "HR Development"],
+    tier: 2,
+    thumbnail: {
+      src: "/images/projects/tham-fun-clinic/cover.webp",
+      alt: "The Tham Fun Clinic header: a tooth with a stethoscope next to the clinic name in Thai.",
+      position: "50% 20%",
+    },
+    deck: {
+      title: "Assignment pages",
+      context: "Personnel Management · KMUTT",
+      note: "Our group's pages (in Thai). The job posters and benefits poster are left out because they use stock photos of people.",
+      slides: thamFunDeck,
+      aspect: "1131 / 1600",
+    },
+    caseStudy: [
+      {
+        id: "context",
+        title: "Context",
+        body: "Across the Personnel Management course, our group invented Tham Fun Clinic, a dental clinic near KMUTT Bang Mod, and built its HR system one assignment at a time. The name is a pun: “tham fan” (dental work) becomes “tham fun” (make dreams).",
+      },
+      {
+        id: "approach",
+        title: "Hiring",
+        items: [
+          "A workforce analysis of the roles the clinic needs.",
+          "Job posts for five roles: dentist, dental assistant, receptionist, housekeeper and branch manager, each with pay, duties and requirements.",
+          "A benefits poster: 15,000–45,000+ baht a month, a 5,000-baht dental budget per family each quarter, family scholarships, a yearly trip, 10 days of leave and insurance.",
+        ],
+      },
+      {
+        id: "solution",
+        title: "Talent management",
+        body: "Six steps, planned for each role.",
+        items: [
+          "Sourcing: dental schools, vocational colleges, job sites with referral rewards, local agencies, and LinkedIn or headhunters for managers.",
+          "Screening and selection: document checks, a DISC or EQ test, a 15-minute pre-screen, then behavioural, role-play, team and final interviews.",
+          "Deployment: a buddy system for assistants and shifts that match patient peak hours.",
+          "Development and retention: workshops and mentoring, training funds, rewards based on patient feedback, and job rotation.",
+        ],
+      },
+      {
+        id: "business",
+        title: "Development plan",
+        items: [
+          "Strengths: specialist knowledge, a close team, modern equipment.",
+          "Weaknesses: weak customer-service skills, no clear career path, unstructured team communication.",
+          "Training in English and Chinese, electronic health records and CRM, plus a career path for every role.",
+        ],
+      },
+      {
+        id: "how-it-works",
+        title: "Measuring performance",
+        items: [
+          "Four clinic OKRs, such as patient satisfaction of 90% or more and waits under 15 minutes.",
+          "Five-level KPI scales for dentists and dental assistants.",
+          "Feedback from managers, teammates and patients, a 9-box grid to spot future leaders, and monthly patient reports.",
+        ],
+      },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Project Progress" PDF. TODO(owner): her part, period, whether the site was built.
+    slug: "sitsum",
+    title: "SITSUM Sheet Marketplace",
+    where: "Web Technology and Database · KMUTT",
+    kind: "Academic",
+    academicRank: 8,
+    categories: ["Academic", "Web & Database"],
+    event: "Web Technology and Database · Programming for Digital Services",
+    summary: "A website for SIT students to buy and sell study summary sheets, planned with requirements, an ER diagram, a data dictionary, SQL queries and Figma screens.",
+    statusNote: "A class project. The screens shown are Figma designs.",
+    tags: ["Requirements", "ER Diagram", "Data Dictionary", "SQL", "Figma"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/sitsum/cover.webp", alt: "Figma home screens of SITSUM with a grid of sheet cards." },
+    deck: { title: "Presentation slides", context: "Web Technology and Database · KMUTT", note: "Our progress presentation (in Thai). Slides with real names, student IDs or e-mails in the sample data are left out.", slides: sitsumDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Each group designed a website with a database, using what we learned in Web Technology and Database and Programming for Digital Services. We chose a marketplace where students of the School of Information Technology, KMUTT, can share and sell their summary sheets." },
+      { id: "solution", title: "Features", items: ["Sign up and log in.", "Sellers upload a sheet and describe it.", "Buyers preview a sheet before they buy.", "Online payment, then download."] },
+      { id: "how-it-works", title: "Database", items: ["An ER diagram linking users, payments, orders, order details, posted sheets, courses, reviews and purchase history.", "A data dictionary for every table: fields, types, keys and examples.", "SQL queries that answer questions such as who placed an order, what each user reviewed and which course a sheet belongs to."] },
+      { id: "approach", title: "Design", body: "Figma screens for login, home, notifications, history, selling, a seller dashboard, reviews and the account page." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Song Wat" PDF, Digital Marketing (same group as Kepa Karaoke). TODO(owner): her part, period.
+    slug: "song-wat-tourism-research",
+    title: "Song Wat Tourist Research",
+    where: "Digital Marketing · KMUTT",
+    kind: "Academic",
+    academicRank: 12,
+    categories: ["Academic", "Field Research"],
+    event: "Digital Marketing · KMUTT",
+    summary: "Field research in Song Wat and Talad Noi, Bangkok: we walked the area, interviewed six tourists and suggested digital tools that make it easier to explore.",
+    tags: ["Field Research", "User Interviews", "Customer Journey", "Digital Marketing"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/song-wat/cover.webp", alt: "A hand-drawn style map of the Song Wat and Talad Noi area with the places we surveyed." },
+    deck: { title: "Presentation slides", context: "Digital Marketing · KMUTT", note: "Our slides (in Thai). The team slide and the interview photos are left out.", slides: songWatDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Three missions: survey the area, interview tourists, then analyse what we found and recommend digital tools." },
+      { id: "research", title: "What we saw", items: ["Talad Noi Museum plays a history clip with Thai, English and Chinese subtitles, and has QR codes.", "Plenty of signs around Talad Noi, but they are scattered and easy to miss.", "Song Wat Road has street art, but little information about it."] },
+      { id: "insights", title: "What tourists told us", body: "Six tourists, aged 16 to 45, five from Thailand and one from England.", items: ["Google Maps shortcuts lead them down confusing lanes.", "Most never scan the QR codes; they walk and read quickly.", "They want the story behind the street art and where to eat."] },
+      { id: "solution", title: "Recommendations", items: ["A map app with food and café spots and routes to the main sights.", "QR codes in several languages on history signs.", "Clear signs that are easy to see from far away.", "Trip plans shared by earlier visitors."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Inthanin" PDF (team name matches the DSI204 group). TODO(owner): course, her part, period.
+    slug: "inthanin",
+    title: "Inthanin Business Study",
+    where: "Business study · KMUTT",
+    kind: "Academic",
+    academicRank: 14,
+    categories: ["Academic", "Business"],
+    summary: "A group study of Inthanin, Bangchak's coffee brand: who its customers are, what value it delivers, and what 18 customers and the staff told us at a branch.",
+    tags: ["Customer Research", "Value Proposition", "Field Interviews"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/inthanin/cover.webp", alt: "Cover slide: the Inthanin logo over a photo of an Inthanin shop." },
+    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in Thai). Slides with the team, shop staff or interview photos are left out.", slides: inthaninDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Inthanin is a coffee brand of the Bangchak group, open since 2006. We looked at its customers (students, school staff and people who like good coffee), the value it offers and its channels." },
+      { id: "research", title: "Research", body: "We interviewed and observed 18 customers at a branch, and talked to the staff." },
+      { id: "insights", title: "Findings", items: ["72.2% liked the taste and felt it was worth the price.", "27.8% found the drinks too strong and went to other shops.", "Busiest from 8 to 10 am and at lunch; promotions sell more."] },
+      { id: "solution", title: "Recommendations", items: ["Listen to customer feedback and act on it.", "Run more promotions.", "Let customers choose sweetness and strength."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: personal project; she wrote the whole story herself and plans to make it a game. TODO(owner): period.
+    slug: "reborn-as-foi-thong",
+    title: "Reborn as Foi Thong",
+    where: "Personal project · Interactive story",
+    kind: "Personal",
+    categories: ["Personal", "Interactive Story"],
+    role: "Writer",
+    summary: "A story I wrote myself, based on the Thai classic Khun Chang Khun Phaen: you are reborn as Wanthong's dog, and your choices lead to different endings. I plan to turn it into a game.",
+    statusNote: "A personal project. The story is written; the game is planned.",
+    tags: ["Storytelling", "Game Writing", "Interactive Design", "Thai Literature"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/foi-thong/cover.webp", alt: "Title card reading Reborn as Foi Thong in Thai, with a cartoon dog holding a bone." },
+    deck: { title: "Story slides", context: "Personal project", note: "12 of the 134 slides (in Thai). The credits slide is left out.", slides: foiThongDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "A clickable slide story about Wanthong, in the episode where Khun Chang petitions the king. It starts by asking what you think of the phrase “two-hearted Wanthong”, then you are reborn as Foi Thong, Wanthong's dog." },
+      { id: "solution", title: "How it plays", items: ["134 slides, linked like a game.", "Choice buttons on screen jump to different scenes.", "Dialogue boxes name who is speaking, over scene pictures.", "Several endings: bad, normal and happy."] },
+      { id: "contribution", title: "My part", body: "I wrote the whole story myself: the plot, the choices, the dialogue and the endings." },
+      { id: "status", title: "Next", body: "I plan to turn the story into a game." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "English Presentation" PDF, LNG220, 19 Nov 2025. Her name is on the topic slide.
+    slug: "internet-for-learning",
+    title: "Using the Internet to Learn",
+    where: "LNG220 · KMUTT",
+    kind: "Academic",
+    academicRank: 18,
+    categories: ["Academic", "English Presentation"],
+    role: "Topic introduction",
+    event: "LNG220 · KMUTT",
+    period: "November 2025",
+    date: "2025-11",
+    summary: "A group presentation in English on how students can use the internet to study better: time management, AI tools and working on group projects online.",
+    tags: ["Presentation", "English", "Digital Tools"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/english-presentation/cover.webp", alt: "Topic slide: How can students use the internet effectively?, with three icons for the three parts." },
+    deck: { title: "Presentation slides", context: "LNG220 · KMUTT", note: "The name line at the bottom of each slide is cropped off, and the cover with names and student IDs is left out.", slides: englishDeck, aspect: "1600 / 792" },
+    caseStudy: [
+      { id: "context", title: "Context", body: "An English presentation for LNG220 on one question: how can students use the internet effectively?" },
+      { id: "solution", title: "Main points", items: ["Time management: plan and keep track with apps such as Lunatask.", "AI tools such as ChatGPT and Gemini to explain, summarise and improve ideas.", "Group presentations with Canva, Google Docs, Google Drive, YouTube and Pinterest."] },
+      { id: "contribution", title: "My part", body: "I introduced the topic and the outline." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Focus Room" PDF, DSI109 UX/UI. TODO(owner): her part, period.
+    slug: "focus-room",
+    title: "Focus Room",
+    where: "DSI109 User Interface and User Experience · KMUTT",
+    kind: "Academic",
+    academicRank: 5,
+    categories: ["Academic", "UX/UI"],
+    event: "DSI109 User Interface and User Experience · KMUTT",
+    summary: "A web app that helps KMUTT students learn well wherever they sit in class, built from surveys, observation and interviews, and tested with 10 users.",
+    statusNote: "A class project. The screens are a Figma prototype.",
+    tags: ["User Research", "User Journey", "User Flow", "Wireframing", "Usability Testing"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/focus-room/cover.webp", alt: "Solution slide: the Focus Room logo next to a laptop showing the app." },
+    deck: { title: "Presentation slides", context: "DSI109 · KMUTT", note: "Our UX/UI presentation (in Thai). The member slide is left out.", slides: focusRoomDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Does where students sit in class affect how well they learn? We studied two groups: students who sit at the back, and everyone else." },
+      { id: "research", title: "Research", items: ["A survey to see where most students sit and why.", "Observation of real behaviour in class.", "Interviews to understand how they decide and how they feel.", "A user journey from arriving at the building to sitting in class."] },
+      { id: "insights", title: "Findings", items: ["Back-row students want a safe space away from the teacher's eye, but can't see the slides well and lose focus; they photograph slides instead.", "Front-row students want to see clearly and stay alert, but feel the teacher's expectations and get annoyed by noise from the back."] },
+      { id: "solution", title: "Solution", body: "Focus Room, a web app for each class:", items: ["An AI chatbot that summarises class files and makes quizzes.", "Ask questions and give feedback to the teacher, anonymously.", "Remind a noisy classmate to be quiet, anonymously."] },
+      { id: "outcomes", title: "Usability test", body: "10 users, 3 tasks:", items: ["Open a class file: 100% success, but 49.2% misclicks and 58 s on average.", "Generate a quiz: 80% success, 20% gave up, 58.9% misclicks.", "Remind a noisy classmate: 100% success in 24 s, but 61.4% misclicks.", "Next step: clearer buttons and a simpler quiz flow."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Sticker Line" PDF, closure report. Role from the member slide. TODO(owner): period (19 Feb – 10 May, which year?), course code.
+    slug: "sit-sticker-line",
+    title: "SIT Sticker Line",
+    where: "Project Management · KMUTT",
+    kind: "Academic",
+    academicRank: 6,
+    categories: ["Academic", "Project Management"],
+    role: "Concept Development Lead",
+    event: "Project Management · KMUTT",
+    summary: "A 12-week project to make a LINE sticker set for SIT students: research, a mascot, 24 stickers, a test with 50 students, and submission to LINE.",
+    statusNote: "Closed early at the end of the class; LINE approval was still pending.",
+    tags: ["Project Management", "Gantt Chart", "User Testing", "Market Validation", "Retrospective"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/sticker-line/cover.webp", alt: "Slide titled New design prototype with a grid of pink brain-character stickers." },
+    deck: { title: "Closure report slides", context: "Project Management · KMUTT", note: "Our closure report (in Thai). Slides with team members, vote and chat screenshots, and a questionnaire QR code are left out.", slides: stickerLineDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "A LINE sticker set that turns SIT student life (burning projects, deadlines, the voice in your head) into jokes, to help students, seniors and teachers connect. The mascot is a little brain, “Nong Samong”." },
+      { id: "approach", title: "How we ran it", items: ["Scope in 5 parts: research, mascot, 24 stickers, user testing, submission to LINE.", "A 12-week Gantt chart, updated as stickers were rejected and redesigned.", "Short regular meetings, team norms, and a planning and approval step."] },
+      { id: "contribution", title: "My part", body: "Concept Development Lead." },
+      { id: "outcomes", title: "Test results", body: "Online, scenario-based test with 50 SIT students:", items: ["Clarity 4.5 / 5 and memorability 4.75 / 5 for the top stickers.", "87.5% would use them to cheer friends on.", "At 50 coins (about 35 baht), 75% would buy now and 18.8% would buy after fixes."] },
+      { id: "learnings", title: "Lessons learned", items: ["Read LINE's sticker rules in detail from the start.", "Allow more time for approval and keep backup designs.", "We sent the 16 of 24 stickers least likely to be rejected."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: HTTPS pitch deck, final round. Role from the team slide. Dates from the owner's photos: Krungsri site visit 17 Sep 2026, certificate 9 Oct 2026. TODO(owner): which parts were hers.
+    slug: "https-trust-provenance",
+    title: "Trust Provenance",
+    where: "National ITMX Fintech Bootcamp 2026 · Final round",
+    kind: "Hackathon",
+    categories: ["Hackathon", "Fintech"],
+    role: "Financial Strategy",
+    achievement: "Top 15 out of 122 teams", // owner, 2026-12-14
+    event: "National ITMX Fintech Bootcamp 2026",
+    period: "September – October 2026",
+    date: "2026-10",
+    summary: "A fraud-prevention layer for Thai banks that spots investment scams by how trust is built across transfers, before the big transfer happens.",
+    statusNote: "A competition concept. Costs and revenue are planning estimates.",
+    tags: ["Fintech", "Fraud Prevention", "Business Model", "Financial Model"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/https-trust/team.webp", alt: "Our team with our mentor in front of the Fintech Bootcamp 2026 backdrop.", position: "50% 35%" },
+    photoSets: [
+      {
+        id: "event",
+        title: "At the bootcamp",
+        context: "National ITMX Fintech Bootcamp 2026",
+        // Owner, 2026-12-14: one team photo only (it is the cover, so it is not repeated here), no registration photo,
+        // certificate in its own set. 2 wide = 1 full row on lg, 2 rows on phones.
+        images: [
+          { src: "/images/projects/https-trust/workshop.webp", alt: "A bootcamp workshop: two speakers with microphones and rows of participants at long tables.", span: "wide", position: "50% 45%" },
+          { src: "/images/projects/https-trust/site-visit.webp", alt: "Participants in bootcamp T-shirts facing a big screen that reads Welcome to Krungsri, site visit.", span: "wide", position: "50% 42%" },
+        ],
+      },
+      {
+        id: "certificate",
+        title: "Certificate",
+        context: "National ITMX Fintech Bootcamp 2026",
+        layout: "print",
+        images: [
+          { src: "/images/projects/https-trust/certificate.webp", alt: "Certificate of participation in NITMX Fintech Bootcamp 2026: Unlocking the Future of Fintech, team HTTPS, dated 9 October 2026." },
+        ],
+      },
+    ],
+    deck: { title: "Pitch deck", context: "National ITMX Fintech Bootcamp 2026", note: "Our final-round pitch (in Thai), with some backup slides. The team slide is left out.", slides: httpsDeck, startSlide: 5 },
+    caseStudy: [
+      { id: "problem", title: "Problem", body: "Online investment scams cost Thais ฿17,935 million in under 3 years. In 191 reported cases we studied, victims first send small amounts, get small “profits”, and then send much more; banks only see each transfer on its own." },
+      { id: "solution", title: "Solution", items: ["Trust Provenance looks at how trust between two accounts was built, not just one risky transfer.", "Warns the customer when they receive “bait” money.", "A 30-second pause to think before a large transfer, without blocking the payment system.", "Suspicious accounts are reported to the central fraud registry."] },
+      { id: "business", title: "Business model", items: ["B2B subscription for banks through the national payment network: ฿50,000–500,000 a month by bank size.", "About ฿0.0016 per transaction.", "Planned rollout to 20 banks; break-even in about 3.3 years."] },
+      { id: "contribution", title: "My part", body: "As Financial Strategy, I built the team's 60-month financial model in Excel (11 sheets):", items: ["Bottom-up costs: staffing plan by role, infrastructure and roadmap; ฿70.1M expected cost plus a ฿6.36M reserve.", "Revenue from tiered bank pricing: 5 large, 5 medium and 10 small banks = ฿4M a month by month 60.", "Monthly cash flow with a 2-month collection lag: billing break-even in month 40, cash break-even in month 44.", "Three scenarios: 5-year billing of ฿80.1M (downside), ฿118.2M (base) and ฿130.2M (upside).", "A source register and 15 automatic checks so every total reconciles."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: Starbucks Goal 1 + Goal 2 PDFs, DSI121/INT540 term assignment. TODO(owner): her part, period.
+    slug: "starbucks-senior-app-adoption",
+    title: "Starbucks: Bringing Customers 55+ to the App",
+    where: "DSI121 / INT540 · KMUTT",
+    kind: "Academic",
+    academicRank: 3,
+    categories: ["Academic", "Data Analytics"],
+    event: "DSI121 / INT540 term assignment · KMUTT",
+    summary: "A data project on 100,000 Starbucks orders: customers aged 55+ rarely order through the app, so we designed a service change, staff training and a model that picks which orders to invite, then tested the plan with statistics and simulation.",
+    statusNote: "A class project on a public sample dataset. Results are estimates from the data, not a real rollout.",
+    tags: ["Data Analysis", "Hypothesis Testing", "Classification", "Regression", "Monte Carlo", "Balanced Scorecard"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/starbucks/cover.webp", alt: "Slide titled Exploratory data analysis: 100,000 orders, 14,988 unique customers, 20 columns." },
+    deck: { title: "Presentation slides", context: "DSI121 / INT540 · KMUTT", note: "Goal 1 and Goal 2 presentations (in Thai). The member slides and slides with stock or AI photos of people are left out.", slides: starbucksDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Dataset: 100,000 Starbucks orders from 14,988 customers (2024–2025). App orders spend $18.08 on average, about 45% more than other channels, but customers aged 55+ use the app for only about 10% of their orders, against 55% for ages 18–34." },
+      { id: "solution", title: "Plan", items: ["Use the ~3-minute wait for a drink to invite customers to try the app.", "Two staff training modules for helping customers sign up.", "A model that scores each order so staff know whom to invite first."] },
+      { id: "how-it-works", title: "Analysis", items: ["Hypothesis tests: for 55+, app orders spend $18.18 vs $12.50 and score higher on satisfaction (p < 0.001).", "Classification: logistic regression picked, AUC 0.72.", "Regression: the app itself adds about $2.19 per order (R² = 0.96).", "Monte Carlo, 10,000 runs: app share for 55+ rises from 9.6% to about 13.8%."] },
+      { id: "outcomes", title: "What the numbers say", body: "No simulated run reached the 30% scorecard target, and the 3-year NPV is positive but thin (about $414, worst case −$164). So we recommended a 12-month pilot before a full rollout." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: Noodle+ PDF (same group). TODO(owner): course, her part, period.
+    slug: "noodle-plus",
+    title: "Noodle+ Vending Machine",
+    where: "Business plan · KMUTT",
+    kind: "Academic",
+    academicRank: 4,
+    categories: ["Academic", "Business Plan"],
+    summary: "A business plan for instant-noodle vending machines at KMUTT: pick your noodles and toppings, pay by QR, and get a hot bowl in about 3 minutes, with a full 5-year financial model.",
+    statusNote: "A class business plan. All figures are projections.",
+    tags: ["Business Plan", "Market Sizing", "Financial Model", "WACC", "NPV & IRR", "Break-even"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/noodle-plus/cover.webp", alt: "Noodle+ title slide: a red vending machine next to a bowl of noodles with egg and shrimp." },
+    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in Thai). The member slide and a stock photo of a person are left out.", slides: noodleDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "A meal for 50–60 baht sits between a pack of instant noodles and a plate of rice. Noodle+ fills that gap for KMUTT students and staff with sets at 45 and 59 baht." },
+      { id: "business", title: "Business plan", items: ["Start with 5 machines on campus, add 5 a year to 25 by year 5.", "Market sized as TAM, SAM and SOM.", "Toppings and ingredients sourced from Makro."] },
+      { id: "how-it-works", title: "Financial model", items: ["Start-up investment of 2.29 million baht.", "WACC 10.62%; NPV positive and IRR above WACC in the base case.", "Break-even at 14.4 bowls per machine a day; each machine pays back in 2.8 years.", "Sensitivity, scenarios and a risk plan."] },
+      { id: "outcomes", title: "Conclusion", body: "Worth investing in the base case, as long as each machine sells more than 21 bowls a day." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: DSI107 road-accident statistics PDF. TODO(owner): her part, period.
+    slug: "new-year-road-accidents",
+    title: "New Year Road Accident Statistics",
+    where: "DSI107 Statistics for Digital Business · KMUTT",
+    kind: "Academic",
+    academicRank: 7,
+    categories: ["Academic", "Statistics"],
+    event: "DSI107 Statistics for Digital Business · KMUTT",
+    summary: "Did road accidents in Thailand's seven dangerous days of New Year change between 2023 and 2024? We tested it with t-tests and looked at the five-year trend with regression.",
+    tags: ["Statistics", "Hypothesis Testing", "t-test", "Regression", "Data Visualisation"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/road-accidents/cover.webp", alt: "Slide with bar charts of New Year road accidents by region in 2023." },
+    deck: { title: "Presentation slides", context: "DSI107 · KMUTT", note: "Our slides (in Thai). The cover with names and student IDs is left out.", slides: roadAccDeck },
+    caseStudy: [
+      { id: "context", title: "Context", body: "Injuries and deaths in the seven days of New Year fell from 2,754 in 2023 to 2,591 in 2024. Drunk driving caused 23.16% of accidents. Data from the Department of Disaster Prevention and Mitigation." },
+      { id: "approach", title: "Method", items: ["Descriptive statistics: mean, median and SD per day, by year.", "Maps and charts by region.", "Two-sample t-tests at α = 0.05 for accidents, injuries and deaths.", "Linear regression on five years of data (2020–2024)."] },
+      { id: "insights", title: "Findings", items: ["No significant difference between 2023 and 2024 (t = 2.005, 1.473 and 1.003).", "But the five-year trend shows steady improvement since 2023, with 2024 the lowest risk."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: "Transportation" PDF (Group.Barbie 2026), English. TODO(owner): course, her part, month.
+    slug: "skybus-bangkok-2100",
+    title: "SKYBUS: Transport for Bangkok in 2100",
+    where: "Future city concept · KMUTT",
+    kind: "Academic",
+    academicRank: 9,
+    categories: ["Academic", "Future Concept"],
+    period: "2026",
+    date: "2026",
+    summary: "If Bangkok floods for good, who can still travel? A future transport concept for 2100: a hanging bus line linked to boat piers and skywalks, so everyone can still reach a hospital or work.",
+    tags: ["Future Scenario", "Inclusive Design", "Feasibility", "Stakeholder Analysis"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/skybus/cover.webp", alt: "Slide introducing SKYBUS, a hanging bus line above a flooded Bangkok street." },
+    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in English). Slides with clear photos of people are left out.", slides: skybusDeck },
+    caseStudy: [
+      { id: "problem", title: "Problem", body: "Bangkok is sinking, the sea is rising and big floods keep coming. In 2100 the city may be divided: people who can afford high, dry homes and cars, and people who cannot, including older adults and people with disabilities." },
+      { id: "solution", title: "Solution", body: "SKYBUS, inspired by Germany's hanging railway, on three levels:", items: ["Level 1: community boat piers.", "Level 2: SKYBUS stations with suspended buses.", "Level 3: skywalks for people on foot."] },
+      { id: "go-to-market", title: "From concept to plan", items: ["Pilot in Nong Chok, a large district hit by floods.", "Cost estimate of 6,760–7,530 million baht, benchmarked on elevated rail.", "Stakeholders, and fixes for privacy, inequality and safety."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: PM2.5 PDF, "Task 1: Survey of Technology and Innovation for Social Good". TODO(owner): course, her part, month.
+    slug: "pm25-air-guardian",
+    title: "Air Guardian: PM2.5 in Chiang Mai",
+    where: "Technology for social good · KMUTT",
+    kind: "Academic",
+    academicRank: 13,
+    categories: ["Academic", "Social Innovation"],
+    period: "2026",
+    date: "2026",
+    summary: "A survey of how PM2.5 harms children and older adults in Mueang Chiang Mai, and an innovation concept: solar-powered towers that clean the air, find the source and warn people.",
+    tags: ["Problem Tree", "SDGs", "SWOT", "Innovation Concept"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/pm25/cover.webp", alt: "Solution slide: a tree-shaped air purifier tower and a coverage map of the area." },
+    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in English). The slide with close-up photos of people is left out.", slides: pm25Deck },
+    caseStudy: [
+      { id: "problem", title: "Problem", body: "On 31 March 2026, PM2.5 in Chang Phueak reached 104.2 µg/m³, almost three times the Thai standard of 37.5. Children's lungs are still developing, and older adults often have chronic illness." },
+      { id: "solution", title: "Air Guardian Network", items: ["Solar-powered towers with HEPA, carbon and PECO filters clean the air within 1–2 km.", "Sensors, wind data and AI suggest where the pollution comes from.", "Alerts on screens, loudspeakers in 3 languages, an app and QR guides."] },
+      { id: "learnings", title: "Recommendations", body: "The towers protect people in the short term; the lasting fix is at the source, such as helping farmers stop burning." },
+    ],
+  },
 ];
 
-const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon: 2, Academic: 3 };
+const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon: 2, Academic: 3, Personal: 4 };
 
 /**
  * Owner (2026-12-13): group by type (Startup → Internship → Hackathon → Academic). Inside a type, newest

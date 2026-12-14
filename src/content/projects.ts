@@ -1,4 +1,4 @@
-import type { Project, ProjectImage, ProjectSlug } from "@/lib/types";
+import type { Project, ProjectField, ProjectImage, ProjectSlug } from "@/lib/types";
 
 // Source: docs/MASTER_PROMPT.md §6. Facts ONLY from the brief or the owner.
 // Missing information is left undefined (UI shows a "coming soon" state) and marked TODO(owner).
@@ -660,7 +660,6 @@ const projectList: Project[] = [
     },
     deck: {
       context: "Final pitch · SIT Innoventure 2026",
-      note: "The deck presented on the day of the final pitch.",
       slides: cosakiDeck,
       // Owner: open on the "renting a costume" app-screens slide.
       startSlide: 12,
@@ -1096,7 +1095,6 @@ const projectList: Project[] = [
     tier: 2,
     deck: {
       context: "AXTRA MILE Hackathon 2025 · CP AXTRA",
-      note: "Our final pitch (in Thai). The team slide and the closing slide with stock photos are left out.",
       slides: smartAdviserDeck,
     },
     caseStudy: [
@@ -1430,7 +1428,6 @@ const projectList: Project[] = [
     deck: {
       title: "Hackathon slides",
       context: "SIT Hackathon 2025",
-      note: "Our project slides (in Thai). The cover with names and student IDs is left out.",
       slides: sunSolaDeck,
     },
     caseStudy: [
@@ -1507,7 +1504,6 @@ const projectList: Project[] = [
     deck: {
       title: "Presentation slides",
       context: "Group 8 · DSI101 Design Thinking",
-      note: "The team’s class presentation. Names and student IDs on the cover are hidden.",
       slides: suanThonburiDeck,
     },
     caseStudy: [
@@ -1587,7 +1583,6 @@ const projectList: Project[] = [
     deck: {
       title: "Presentation slides",
       context: "DSI204 Introduction to Business · KMUTT",
-      note: "The team’s class presentation (in Thai). Slides with names, student IDs and shipping labels are left out.",
       slides: brownieDeck,
     },
     caseStudy: [
@@ -1667,7 +1662,6 @@ const projectList: Project[] = [
     deck: {
       title: "Presentation slides",
       context: "DSI204 Introduction to Business · KMUTT",
-      note: "The team’s class presentation (in Thai). Slides with names and student IDs are left out.",
       slides: maiBinDeck,
     },
     caseStudy: [
@@ -1745,7 +1739,6 @@ const projectList: Project[] = [
     deck: {
       title: "Presentation slides",
       context: "DSI204 Introduction to Business · KMUTT",
-      note: "My slides (in Thai). The student ID on the cover is hidden.",
       slides: opportunityDeck,
     },
     caseStudy: [
@@ -1947,7 +1940,6 @@ const projectList: Project[] = [
     deck: {
       title: "Presentation slides",
       context: "Personnel Management · KMUTT",
-      note: "Our group's slides (in Thai). Slides with team names, student IDs or people's faces are left out.",
       slides: humanicaDeck,
     },
     caseStudy: [
@@ -2031,7 +2023,6 @@ const projectList: Project[] = [
     deck: {
       title: "Assignment pages",
       context: "Personnel Management · KMUTT",
-      note: "Our group's pages (in Thai). The job posters and benefits poster are left out because they use stock photos of people.",
       slides: thamFunDeck,
       aspect: "1131 / 1600",
     },
@@ -2095,7 +2086,7 @@ const projectList: Project[] = [
     tags: ["Requirements", "ER Diagram", "Data Dictionary", "SQL", "Figma"],
     tier: 2,
     thumbnail: { src: "/images/projects/sitsum/cover.webp", alt: "Figma home screens of SITSUM with a grid of sheet cards." },
-    deck: { title: "Presentation slides", context: "Web Technology and Database · KMUTT", note: "Our progress presentation (in Thai). Slides with real names, student IDs or e-mails in the sample data are left out.", slides: sitsumDeck },
+    deck: { title: "Presentation slides", context: "Web Technology and Database · KMUTT", slides: sitsumDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Each group designed a website with a database, using what we learned in Web Technology and Database and Programming for Digital Services. We chose a marketplace where students of the School of Information Technology, KMUTT, can share and sell their summary sheets." },
       { id: "solution", title: "Features", items: ["Sign up and log in.", "Sellers upload a sheet and describe it.", "Buyers preview a sheet before they buy.", "Online payment, then download."] },
@@ -2116,7 +2107,7 @@ const projectList: Project[] = [
     tags: ["Field Research", "User Interviews", "Customer Journey", "Digital Marketing"],
     tier: 2,
     thumbnail: { src: "/images/projects/song-wat/cover.webp", alt: "A hand-drawn style map of the Song Wat and Talad Noi area with the places we surveyed." },
-    deck: { title: "Presentation slides", context: "Digital Marketing · KMUTT", note: "Our slides (in Thai). The team slide and the interview photos are left out.", slides: songWatDeck },
+    deck: { title: "Presentation slides", context: "Digital Marketing · KMUTT", slides: songWatDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Three missions: survey the area, interview tourists, then analyse what we found and recommend digital tools." },
       { id: "research", title: "What we saw", items: ["Talad Noi Museum plays a history clip with Thai, English and Chinese subtitles, and has QR codes.", "Plenty of signs around Talad Noi, but they are scattered and easy to miss.", "Song Wat Road has street art, but little information about it."] },
@@ -2136,7 +2127,7 @@ const projectList: Project[] = [
     tags: ["Customer Research", "Value Proposition", "Field Interviews"],
     tier: 2,
     thumbnail: { src: "/images/projects/inthanin/cover.webp", alt: "Cover slide: the Inthanin logo over a photo of an Inthanin shop." },
-    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in Thai). Slides with the team, shop staff or interview photos are left out.", slides: inthaninDeck },
+    deck: { title: "Presentation slides", context: "KMUTT", slides: inthaninDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Inthanin is a coffee brand of the Bangchak group, open since 2006. We looked at its customers (students, school staff and people who like good coffee), the value it offers and its channels." },
       { id: "research", title: "Research", body: "We interviewed and observed 18 customers at a branch, and talked to the staff." },
@@ -2192,7 +2183,7 @@ const projectList: Project[] = [
     tags: ["Storytelling", "Game Writing", "Interactive Design", "Thai Literature"],
     tier: 2,
     thumbnail: { src: "/images/projects/foi-thong/cover.webp", alt: "Title card reading Reborn as Foi Thong in Thai, with a cartoon dog holding a bone." },
-    deck: { title: "Story slides", context: "Personal project", note: "12 of the 134 slides (in Thai). The credits slide is left out.", slides: foiThongDeck },
+    deck: { title: "Presentation slides", context: "Personal project", slides: foiThongDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "A clickable slide story about Wanthong, in the episode where Khun Chang petitions the king. It starts by asking what you think of the phrase “two-hearted Wanthong”, then you are reborn as Foi Thong, Wanthong's dog." },
       { id: "solution", title: "How it plays", items: ["134 slides, linked like a game.", "Choice buttons on screen jump to different scenes.", "Dialogue boxes name who is speaking, over scene pictures.", "Several endings: bad, normal and happy."] },
@@ -2216,7 +2207,7 @@ const projectList: Project[] = [
     tags: ["Presentation", "English", "Digital Tools"],
     tier: 2,
     thumbnail: { src: "/images/projects/english-presentation/cover.webp", alt: "Topic slide: How can students use the internet effectively?, with three icons for the three parts." },
-    deck: { title: "Presentation slides", context: "LNG220 · KMUTT", note: "The name line at the bottom of each slide is cropped off, and the cover with names and student IDs is left out.", slides: englishDeck, aspect: "1600 / 792" },
+    deck: { title: "Presentation slides", context: "LNG220 · KMUTT", slides: englishDeck, aspect: "1600 / 792" },
     caseStudy: [
       { id: "context", title: "Context", body: "An English presentation for LNG220 on one question: how can students use the internet effectively?" },
       { id: "solution", title: "Main points", items: ["Time management: plan and keep track with apps such as Lunatask.", "AI tools such as ChatGPT and Gemini to explain, summarise and improve ideas.", "Group presentations with Canva, Google Docs, Google Drive, YouTube and Pinterest."] },
@@ -2244,24 +2235,17 @@ const projectList: Project[] = [
     thumbnail: { src: "/images/projects/tsb-go-plus/cover.webp", alt: "Four redesigned app screens: the route map, one route with arrival times, the list of stops and a satisfaction score." },
     photoSets: [
       {
-        id: "causes",
-        title: "Finding the causes",
-        context: "Problem analysis",
-        layout: "diagrams",
-        images: [
-          { src: "/images/projects/tsb-go-plus/diagrams/fishbone.webp", width: 1925, height: 696, caption: "Fishbone diagram: four groups of causes behind an app that does not work well.", alt: "Fishbone diagram: weak app processes, too little customer data, weak technology and staff who do not improve the system." },
-        ],
-      },
-      {
-        id: "models",
-        title: "System models",
+        id: "analysis",
+        title: "Analysis and system models",
         context: "Systems analysis",
         layout: "diagrams",
         images: [
+          { src: "/images/projects/tsb-go-plus/diagrams/fishbone.webp", width: 1925, height: 696, caption: "Fishbone diagram: four groups of causes behind an app that does not work well.", alt: "Fishbone diagram: weak app processes, too little customer data, weak technology and staff who do not improve the system." },
           { src: "/images/projects/tsb-go-plus/diagrams/context.webp", width: 1925, height: 945, caption: "Context diagram: the system and the five actors it exchanges data with.", alt: "Context diagram: passengers, staff, the app owner, the bus operator and Google Maps around the bus-tracking system." },
           { src: "/images/projects/tsb-go-plus/diagrams/wbs.webp", width: 1925, height: 517, caption: "Function decomposition (WBS): the seven main functions.", alt: "Work breakdown structure with seven functions, from updating bus data to rating satisfaction." },
           { src: "/images/projects/tsb-go-plus/diagrams/dfd.webp", width: 1925, height: 1266, caption: "Level-0 data flow diagram: seven processes and four data stores.", alt: "Level-0 DFD: processes for bus data, route maps, live positions, alerts, complaints, reports and ratings, with data stores D1 to D4." },
           { src: "/images/projects/tsb-go-plus/diagrams/erd.webp", width: 1925, height: 1117, caption: "ER diagram: four tables linked by bus line.", alt: "ER diagram: Buses linked to Routes, Problems and Satisfactions by bus id." },
+          { src: "/images/projects/tsb-go-plus/diagrams/dialogue.webp", width: 1925, height: 807, caption: "Dialogue chart (screen flow): which screens passengers and staff can reach from the home screen.", alt: "Dialogue chart: from the home screen, passenger functions (tracking, complaints, ratings) and staff functions (updating data, handling complaints)." },
         ],
       },
       {
@@ -2274,15 +2258,6 @@ const projectList: Project[] = [
           { src: "/images/projects/tsb-go-plus/diagrams/db-routes.webp", width: 1925, height: 898, caption: "Routes: every stop with road, district and province.", alt: "Data dictionary table for routes with location, stop name, road, alley, sub-district, district, province and bus id." },
           { src: "/images/projects/tsb-go-plus/diagrams/db-problems.webp", width: 1924, height: 808, caption: "Problems: customer complaints with type, detail and time.", alt: "Data dictionary table for complaints with id, title type, detail, date and time, and bus id." },
           { src: "/images/projects/tsb-go-plus/diagrams/db-satisfaction.webp", width: 1925, height: 600, caption: "Satisfactions: a 1–5 score and comment per bus line.", alt: "Data dictionary table for satisfaction with id, score from 1 to 5, description and bus id." },
-        ],
-      },
-      {
-        id: "flow",
-        title: "Screen flow",
-        context: "Dialogue chart",
-        layout: "diagrams",
-        images: [
-          { src: "/images/projects/tsb-go-plus/diagrams/dialogue.webp", width: 1925, height: 807, caption: "Dialogue chart: which screens passengers and staff can reach from the home screen.", alt: "Dialogue chart: from the home screen, passenger functions (tracking, complaints, ratings) and staff functions (updating data, handling complaints)." },
         ],
       },
       {
@@ -2302,7 +2277,7 @@ const projectList: Project[] = [
         ],
       },
     ],
-    deck: { title: "The report", context: "DSI108 · KMUTT", note: "Nine pages (in Thai). The cover, screen pages and references are left out.", slides: tsbDeck, aspect: "1236 / 1749" },
+    deck: { title: "Presentation slides", context: "DSI108 · KMUTT", slides: tsbDeck, aspect: "1236 / 1749" },
     caseStudy: [
       { id: "problem", title: "Problem", body: "Bangkok buses carried about 118.8 million trips a year, yet the TSB Go Plus app scored only 1.7/5 on the App Store (467 ratings) and 2.2/5 on Google Play (606): unstable GPS, slow screens, wrong wallet balances, hard sign-up, no way to complain and no English." },
       { id: "contribution", title: "What I did", items: ["Grouped user reviews into seven problems and traced their causes with a fishbone diagram.", "Wrote functional requirements for five actors: passengers, staff, the app owner, the bus operator and Google Maps.", "Modelled the system: context diagram, function decomposition, level-0 data flow diagram and ER diagram.", "Designed the database tables for buses, routes, satisfaction scores and complaints.", "Mapped the screens in a dialogue chart and specified each input and output screen."] },
@@ -2398,7 +2373,7 @@ const projectList: Project[] = [
     tags: ["User Research", "User Journey", "User Flow", "Wireframing", "Usability Testing"],
     tier: 2,
     thumbnail: { src: "/images/projects/focus-room/cover.webp", alt: "Solution slide: the Focus Room logo next to a laptop showing the app." },
-    deck: { title: "Presentation slides", context: "DSI109 · KMUTT", note: "Our UX/UI presentation (in Thai). The member slide is left out.", slides: focusRoomDeck },
+    deck: { title: "Presentation slides", context: "DSI109 · KMUTT", slides: focusRoomDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Does where students sit in class affect how well they learn? We studied two groups: students who sit at the back, and everyone else." },
       { id: "research", title: "Research", items: ["A survey to see where most students sit and why.", "Observation of real behaviour in class.", "Interviews to understand how they decide and how they feel.", "A user journey from arriving at the building to sitting in class."] },
@@ -2422,7 +2397,7 @@ const projectList: Project[] = [
     tags: ["Project Management", "Gantt Chart", "User Testing", "Market Validation", "Retrospective"],
     tier: 2,
     thumbnail: { src: "/images/projects/sticker-line/cover.webp", alt: "Slide titled New design prototype with a grid of pink brain-character stickers." },
-    deck: { title: "Closure report slides", context: "Project Management · KMUTT", note: "Our closure report (in Thai). Slides with team members, vote and chat screenshots, and a questionnaire QR code are left out.", slides: stickerLineDeck },
+    deck: { title: "Presentation slides", context: "Project Management · KMUTT", slides: stickerLineDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "A LINE sticker set that turns SIT student life (burning projects, deadlines, the voice in your head) into jokes, to help students, seniors and teachers connect. The mascot is a little brain, “Nong Samong”." },
       { id: "approach", title: "How we ran it", items: ["Scope in 5 parts: research, mascot, 24 stickers, user testing, submission to LINE.", "A 12-week Gantt chart, updated as stickers were rejected and redesigned.", "Short regular meetings, team norms, and a planning and approval step."] },
@@ -2470,7 +2445,7 @@ const projectList: Project[] = [
         ],
       },
     ],
-    deck: { title: "Pitch deck", context: "National ITMX Fintech Bootcamp 2026", note: "Our final-round pitch (in Thai), with some backup slides. The team slide is left out.", slides: httpsDeck, startSlide: 5 },
+    deck: { title: "Presentation slides", context: "National ITMX Fintech Bootcamp 2026", slides: httpsDeck, startSlide: 5 },
     caseStudy: [
       { id: "problem", title: "Problem", body: "Online investment scams cost Thais ฿17,935 million in under 3 years. In 191 reported cases we studied, victims first send small amounts, get small “profits”, and then send much more; banks only see each transfer on its own." },
       { id: "solution", title: "Solution", items: ["Trust Provenance looks at how trust between two accounts was built, not just one risky transfer.", "Warns the customer when they receive “bait” money.", "A 30-second pause to think before a large transfer, without blocking the payment system.", "Suspicious accounts are reported to the central fraud registry."] },
@@ -2492,7 +2467,7 @@ const projectList: Project[] = [
     tags: ["Data Analysis", "Hypothesis Testing", "Classification", "Regression", "Monte Carlo", "Balanced Scorecard"],
     tier: 2,
     thumbnail: { src: "/images/projects/starbucks/cover.webp", alt: "Slide titled Exploratory data analysis: 100,000 orders, 14,988 unique customers, 20 columns." },
-    deck: { title: "Presentation slides", context: "DSI121 / INT540 · KMUTT", note: "Goal 1 and Goal 2 presentations (in Thai). The member slides and slides with stock or AI photos of people are left out.", slides: starbucksDeck },
+    deck: { title: "Presentation slides", context: "DSI121 / INT540 · KMUTT", slides: starbucksDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Dataset: 100,000 Starbucks orders from 14,988 customers (2024–2025). App orders spend $18.08 on average, about 45% more than other channels, but customers aged 55+ use the app for only about 10% of their orders, against 55% for ages 18–34." },
       { id: "solution", title: "Plan", items: ["Use the ~3-minute wait for a drink to invite customers to try the app.", "Two staff training modules for helping customers sign up.", "A model that scores each order so staff know whom to invite first."] },
@@ -2504,16 +2479,16 @@ const projectList: Project[] = [
     // Owner, 2026-12-14: Noodle+ PDF (same group). TODO(owner): course, her part, period.
     slug: "noodle-plus",
     title: "Noodle+ Vending Machine",
-    where: "Business plan · KMUTT",
+    where: "Financial Management · KMUTT",
     kind: "Academic",
     academicRank: 7,
-    categories: ["Academic", "Business Plan"],
+    categories: ["Academic", "Financial Management"],
     summary: "A business plan for instant-noodle vending machines at KMUTT: pick your noodles and toppings, pay by QR, and get a hot bowl in about 3 minutes, with a full 5-year financial model.",
     statusNote: "A class business plan. All figures are projections.",
     tags: ["Business Plan", "Market Sizing", "Financial Model", "WACC", "NPV & IRR", "Break-even"],
     tier: 2,
     thumbnail: { src: "/images/projects/noodle-plus/cover.webp", alt: "Noodle+ title slide: a red vending machine next to a bowl of noodles with egg and shrimp." },
-    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in Thai). The member slide and a stock photo of a person are left out.", slides: noodleDeck },
+    deck: { title: "Presentation slides", context: "KMUTT", slides: noodleDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "A meal for 50–60 baht sits between a pack of instant noodles and a plate of rice. Noodle+ fills that gap for KMUTT students and staff with sets at 45 and 59 baht." },
       { id: "business", title: "Business plan", items: ["Start with 5 machines on campus, add 5 a year to 25 by year 5.", "Market sized as TAM, SAM and SOM.", "Toppings and ingredients sourced from Makro."] },
@@ -2534,7 +2509,7 @@ const projectList: Project[] = [
     tags: ["Statistics", "Hypothesis Testing", "t-test", "Regression", "Data Visualisation"],
     tier: 2,
     thumbnail: { src: "/images/projects/road-accidents/cover.webp", alt: "Slide with bar charts of New Year road accidents by region in 2023." },
-    deck: { title: "Presentation slides", context: "DSI107 · KMUTT", note: "Our slides (in Thai). The cover with names and student IDs is left out.", slides: roadAccDeck },
+    deck: { title: "Presentation slides", context: "DSI107 · KMUTT", slides: roadAccDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Injuries and deaths in the seven days of New Year fell from 2,754 in 2023 to 2,591 in 2024. Drunk driving caused 23.16% of accidents. Data from the Department of Disaster Prevention and Mitigation." },
       { id: "approach", title: "Method", items: ["Descriptive statistics: mean, median and SD per day, by year.", "Maps and charts by region.", "Two-sample t-tests at α = 0.05 for accidents, injuries and deaths.", "Linear regression on five years of data (2020–2024)."] },
@@ -2657,7 +2632,7 @@ const projectList: Project[] = [
     period: "August – November 2025",
     date: "2025-11",
     summary: "A persona and user journey map for a young office worker ordering healthy lunch through an app, with a storyboard made with AI.",
-    statusNote: "Individual class assignment. The persona and storyboard images are left out.",
+    statusNote: "Individual class assignment.",
     tags: ["Persona", "User Journey Map", "Storyboard", "Generative AI"],
     tier: 2,
     thumbnail: { src: "/images/projects/digital-art/deck/01.webp", alt: "User journey map with five phases (awareness, consideration, action, service, loyalty) and rows for actions, thoughts, emotions and pain points." },
@@ -2680,11 +2655,11 @@ const projectList: Project[] = [
     period: "August – November 2025",
     date: "2025-11",
     summary: "A user journey map drawn from a BPMN process: booking a hotel or flight online, failing to pay without a credit card, and solving it with a TrueWallet virtual card.",
-    statusNote: "Individual class assignment. The storyboard images are left out.",
+    statusNote: "Individual class assignment.",
     tags: ["User Journey Map", "BPMN", "Payments", "Storyboard"],
     tier: 2,
     thumbnail: { src: "/images/projects/digital-art/deck/02.webp", alt: "User journey map from awareness to action for booking travel in an online travel app." },
-    deck: { title: "User journey map", context: "Digital Art · KMUTT", note: "Two slides (in Thai).", slides: ujmTravelDeck },
+    deck: { title: "Presentation slides", context: "Digital Art · KMUTT", slides: ujmTravelDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Turn a BPMN process into the user's view: what they do, think and feel at each step." },
       { id: "insights", title: "Key moment", items: ["Payment fails because the user has no credit card: worry and confusion.", "She creates a virtual card in TrueWallet, pays, confirms by OTP and the booking goes through: relief."] },
@@ -2703,11 +2678,11 @@ const projectList: Project[] = [
     period: "August – November 2025",
     date: "2025-11",
     summary: "A user journey map made with AI for an office worker who walks to a nearby market to buy pineapple, including the movement steps in and out of the building.",
-    statusNote: "Individual class assignment. The storyboard images are left out.",
+    statusNote: "Individual class assignment.",
     tags: ["User Journey Map", "Generative AI", "Service Design"],
     tier: 2,
     thumbnail: { src: "/images/projects/digital-art/deck/04.webp", alt: "User journey map with awareness, movement and consideration phases for buying fruit at a market." },
-    deck: { title: "User journey map", context: "Digital Art · KMUTT", note: "Two slides (in Thai).", slides: ujmMarketDeck },
+    deck: { title: "Presentation slides", context: "Digital Art · KMUTT", slides: ujmMarketDeck },
     caseStudy: [
       { id: "context", title: "Context", body: "Map a small everyday trip end to end, adding movement phases between the usual awareness, action, service and loyalty." },
       { id: "insights", title: "Pain points", items: ["A slow or busy lift.", "Heat and crowded pavements on the way.", "A long queue, or the last pineapple gone.", "Confusion about price or amount."] },
@@ -2778,7 +2753,7 @@ const projectList: Project[] = [
     statusNote: "Individual class assignment.",
     tags: ["Digital Transformation", "BCG Framework", "Strategy"],
     tier: 2,
-    deck: { title: "The case study", context: "DSI111 · KMUTT", note: "Three pages (in Thai). My name and student ID are covered.", slides: thaiPostDeck, aspect: "1236 / 1600" },
+    deck: { title: "Presentation slides", context: "DSI111 · KMUTT", slides: thaiPostDeck, aspect: "1236 / 1600" },
     caseStudy: [
       { id: "problem", title: "Disruption", body: "Parcels from online shopping overwhelmed a business built on letters and stamps, while fast private couriers set new expectations." },
       { id: "solution", title: "My two initiatives", items: ["Hyper-local predictive logistics hub: use delivery data to forecast demand and stock goods near customers for same-day delivery.", "PostCare: a health and elderly-care service built on the post office's reach and trust."] },
@@ -2800,7 +2775,7 @@ const projectList: Project[] = [
     statusNote: "Class report written with a classmate.",
     tags: ["Technology Disruption", "Business Model Canvas", "Strategy"],
     tier: 2,
-    deck: { title: "The report", context: "DSI111 · KMUTT", note: "14 pages (in Thai). The cover, contents and references are left out.", slides: netflixDeck, aspect: "1236 / 1600" },
+    deck: { title: "Presentation slides", context: "DSI111 · KMUTT", slides: netflixDeck, aspect: "1236 / 1600" },
     caseStudy: [
       { id: "research", title: "What we analysed", items: ["Four waves: DVD, subscription by mail, streaming, then data, AI and cloud.", "Business model canvases for each company over time.", "Blockbuster's eight attempts to adapt and five root causes of failure, such as heavy debt.", "Ten lessons and a risk outlook for Netflix."] },
     ],
@@ -2821,7 +2796,7 @@ const projectList: Project[] = [
     statusNote: "Individual class report.",
     tags: ["AI Strategy", "RAG", "Agri-Tech", "ROI"],
     tier: 2,
-    deck: { title: "The report", context: "DSI111 · KMUTT", note: "Six pages (in Thai). My name and student ID are covered.", slides: harvestDeck, aspect: "1236 / 1600" },
+    deck: { title: "Presentation slides", context: "DSI111 · KMUTT", slides: harvestDeck, aspect: "1236 / 1600" },
     caseStudy: [
       { id: "research", title: "What it covers", items: ["Why only about 26% of companies get scalable returns from AI.", "A sense-decide-act agent for farms, with people approving key steps.", "RAG with prompts vs fine-tuning, and the farm data each needs.", "KPIs such as 20–40% lower input costs from precise spraying and watering."] },
     ],
@@ -2842,7 +2817,7 @@ const projectList: Project[] = [
     statusNote: "Individual class report.",
     tags: ["Tech Trends", "Cybersecurity", "Digital Provenance", "Data Sovereignty"],
     tier: 2,
-    deck: { title: "The report", context: "DSI111 · KMUTT", note: "15 pages (in Thai). The cover, contents and references are left out.", slides: vanguardDeck, aspect: "1236 / 1600" },
+    deck: { title: "Presentation slides", context: "DSI111 · KMUTT", slides: vanguardDeck, aspect: "1236 / 1600" },
     caseStudy: [
       { id: "research", title: "Case studies", items: ["Preemptive cybersecurity in healthcare (eSentire, Tenable).", "Digital provenance for brand content (Adobe Content Authenticity).", "Geopatriation and data sovereignty (Airbus, Gaia-X)."] },
     ],
@@ -2884,7 +2859,7 @@ const projectList: Project[] = [
     tags: ["Future Scenario", "Inclusive Design", "Feasibility", "Stakeholder Analysis"],
     tier: 2,
     thumbnail: { src: "/images/projects/skybus/cover.webp", alt: "Slide introducing SKYBUS, a hanging bus line above a flooded Bangkok street." },
-    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in English). Slides with clear photos of people are left out.", slides: skybusDeck },
+    deck: { title: "Presentation slides", context: "KMUTT", slides: skybusDeck },
     caseStudy: [
       { id: "problem", title: "Problem", body: "Bangkok is sinking, the sea is rising and big floods keep coming. In 2100 the city may be divided: people who can afford high, dry homes and cars, and people who cannot, including older adults and people with disabilities." },
       { id: "solution", title: "Solution", body: "SKYBUS, inspired by Germany's hanging railway, on three levels:", items: ["Level 1: community boat piers.", "Level 2: SKYBUS stations with suspended buses.", "Level 3: skywalks for people on foot."] },
@@ -2905,7 +2880,7 @@ const projectList: Project[] = [
     tags: ["Problem Tree", "SDGs", "SWOT", "Innovation Concept"],
     tier: 2,
     thumbnail: { src: "/images/projects/pm25/cover.webp", alt: "Solution slide: a tree-shaped air purifier tower and a coverage map of the area." },
-    deck: { title: "Presentation slides", context: "KMUTT", note: "Our slides (in English). The slide with close-up photos of people is left out.", slides: pm25Deck },
+    deck: { title: "Presentation slides", context: "KMUTT", slides: pm25Deck },
     caseStudy: [
       { id: "problem", title: "Problem", body: "On 31 March 2026, PM2.5 in Chang Phueak reached 104.2 µg/m³, almost three times the Thai standard of 37.5. Children's lungs are still developing, and older adults often have chronic illness." },
       { id: "solution", title: "Air Guardian Network", items: ["Solar-powered towers with HEPA, carbon and PECO filters clean the air within 1–2 km.", "Sensors, wind data and AI suggest where the pollution comes from.", "Alerts on screens, loudspeakers in 3 languages, an app and QR guides."] },
@@ -2921,12 +2896,40 @@ const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon
  * first; Academic projects instead go biggest first (`academicRank`). Used everywhere: home carousel,
  * /work, prev/next links, sitemap.
  */
-export const projects: Project[] = [...projectList].sort(
-  (a, b) =>
-    (kindOrder[a.kind ?? ""] ?? 9) - (kindOrder[b.kind ?? ""] ?? 9) ||
-    (a.academicRank ?? 99) - (b.academicRank ?? 99) ||
-    (b.date ?? "").localeCompare(a.date ?? ""),
-);
+/**
+ * Owner 2026-12-14: Academic work was too much. These are cut from the site (content kept above, so a
+ * project can come back by removing its slug here). Reason: little relevance to BA / SA / Product / Data.
+ */
+const hiddenSlugs = new Set<string>([
+  "internet-for-learning", "mai-bin-karaoke", "opportunity-list", "kepa-karaoke", "song-wat-tourism-research",
+  "pm25-air-guardian", "skybus-bangkok-2100", "inthanin", "ujm-fruit-market", "humanica-gen-z-hr",
+  "tech-trends-2026-report", "water-order-bpmn", "buildit-rental-bpmn",
+]);
+
+const fieldsBySlug: Record<string, ProjectField | ProjectField[]> = {
+  "cosaki": ["Business & Strategy", "Finance & Banking"], "brownie-business": ["Business & Strategy", "Finance & Banking"], "thailand-post-transformation": "Business & Strategy",
+  "blockbuster-vs-netflix": "Business & Strategy", "ai-agriculture-report": "Business & Strategy", "noodle-plus": ["Business & Strategy", "Finance & Banking"],
+  "sit-sticker-line": "Business & Strategy", "smart-adviser": "Business & Strategy",
+  "sun-sola": "Product & UX", "paw-guardian": "Product & UX", "hello-world-hippo": "Product & UX", "https-trust-provenance": ["Finance & Banking", "Product & UX"],
+  "suan-thonburi-rom-park-safety": "Product & UX", "focus-room": "Product & UX", "ujm-healthy-food-app": "Product & UX",
+  "ujm-travel-booking": "Product & UX", "my-bubble-tea-journey": "Product & UX", "reborn-as-foi-thong": "Product & UX",
+  "smartprocure": "Systems & Process", "tsb-go-plus": "Systems & Process", "requisio": "Systems & Process",
+  "getaway-leave-app": "Systems & Process", "sitsum": "Systems & Process",
+  "tham-fun-clinic-hr": "Systems & Process",
+  "tangmod": "Data & AI", "cafe-sales-dashboard": "Data & AI", "stem-graduates-dashboard": "Data & AI",
+  "natural-sites-dashboard": "Data & AI", "rubber-data-ai-pipeline": "Data & AI", "starbucks-senior-app-adoption": "Data & AI",
+  "new-year-road-accidents": "Data & AI",
+};
+
+export const projects: Project[] = projectList
+  .filter((p) => !hiddenSlugs.has(p.slug))
+  .map((p) => ({ ...p, fields: [fieldsBySlug[p.slug] ?? []].flat() }))
+  .sort(
+    (a, b) =>
+      (kindOrder[a.kind ?? ""] ?? 9) - (kindOrder[b.kind ?? ""] ?? 9) ||
+      (a.academicRank ?? 99) - (b.academicRank ?? 99) ||
+      (b.date ?? "").localeCompare(a.date ?? ""),
+  );
 
 export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);

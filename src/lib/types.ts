@@ -224,7 +224,12 @@ export interface ProjectVideo {
   note?: string;
 }
 
+/** Work-page filter by field of work (owner 2026-12-14). */
+export type ProjectField = "Business & Strategy" | "Finance & Banking" | "Product & UX" | "Systems & Process" | "Data & AI";
+
 export interface Project {
+  /** Fields of work (a project may have several), used by the second filter row on /work. Set in projects.ts (`fieldsBySlug`). */
+  fields?: ProjectField[];
   slug: ProjectSlug;
   title: string;
   /** Short descriptor shown under the title, e.g. "Classroom Booking". */

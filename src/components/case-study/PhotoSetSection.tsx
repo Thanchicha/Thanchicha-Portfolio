@@ -26,17 +26,17 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
   return (
     <section
       aria-labelledby={id}
-      className="mt-20 border-t border-line pt-10 md:pt-14"
+      className="mt-8 border-t border-line pt-5 md:pt-6"
     >
       <Reveal>
-        <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between md:gap-8">
+        <div className="mb-5 flex flex-col gap-2 md:flex-row md:items-end md:justify-between md:gap-8">
           <div>
             {set.context && (
               <p className="label text-lavender">{set.context}</p>
             )}
             <h2
               id={id}
-              className="display mt-3 text-[clamp(1.75rem,3vw,2.75rem)] leading-[0.95]"
+              className="display mt-1 text-[clamp(1.25rem,1.8vw,1.6rem)] leading-[1]"
             >
               {set.title}
             </h2>
@@ -49,10 +49,10 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
 
       {set.layout === "diagrams" ? (
         // Owner (2026-12-14): diagrams and tables shown whole and large, each with a caption.
-        <div className={`grid items-start gap-x-6 gap-y-8 ${set.images.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-5xl"}`}>
+        <div className={`grid items-start gap-x-4 gap-y-5 ${set.images.length >= 6 ? "md:grid-cols-2 lg:grid-cols-4" : set.images.length >= 4 ? "md:grid-cols-2 lg:grid-cols-4" : set.images.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-3xl"}`}>
           {set.images.map((img) => (
             <figure key={img.src} className="flex flex-col gap-3">
-              <PrintLink img={img} sizes={set.images.length > 1 ? "(min-width:768px) 50vw, 100vw" : "(min-width:1024px) 64rem, 100vw"} />
+              <PrintLink img={img} sizes={set.images.length > 1 ? "(min-width:1024px) 33vw, 100vw" : "48rem"} />
               {img.caption && <figcaption className="text-sm text-muted">{img.caption}</figcaption>}
             </figure>
           ))}
@@ -76,7 +76,7 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
       ) : set.layout === "print" ? (
         // Poster left, brochure spreads stacked right; column widths make both sides equally tall
         // for a 2:3 poster + two ~1.41:1 spreads. Width capped so it fits a laptop screen.
-        <div className="mx-auto grid max-w-[calc((100svh-12rem)*1.3)] gap-3 sm:grid-cols-[0.96fr_1fr]">
+        <div className="mx-auto grid max-w-[calc((100svh-12rem)*0.85)] gap-3 sm:grid-cols-[0.96fr_1fr]">
           <PrintLink
             img={set.images[0]}
             sizes="(min-width:640px) 45vw, 100vw"
@@ -94,7 +94,7 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
           )}
         </div>
       ) : isMosaic ? (
-        <div className="grid auto-rows-[38vw] grid-flow-dense grid-cols-2 gap-2 sm:auto-rows-[26vw] md:gap-3 lg:auto-rows-[clamp(9rem,14vw,16rem)] lg:grid-cols-4">
+        <div className="grid auto-rows-[38vw] grid-flow-dense grid-cols-2 gap-2 sm:auto-rows-[26vw] md:gap-3 lg:auto-rows-[clamp(5rem,6.5vw,8rem)] lg:grid-cols-4">
           {set.images.map((img, i) => (
             <Reveal
               key={img.src}
@@ -114,7 +114,7 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
           ))}
         </div>
       ) : hasTall ? (
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
           {set.images.map((img) => (
             <Reveal
               key={img.src}
@@ -136,7 +136,7 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
         // Even grid: 2 columns on phones; from lg every photo fits in two rows (n/2 columns), and the
         // width is capped by the screen height so the whole set fits in one screen on short displays.
         <div
-          className="mx-auto grid max-w-[calc((100svh-15rem)*var(--cols)/1.5)] grid-cols-2 gap-2 md:gap-3 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]"
+          className="mx-auto grid max-w-[calc((100svh-16rem)*var(--cols)/1.7)] grid-cols-2 gap-2 md:gap-3 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]"
           style={
             { "--cols": Math.ceil(set.images.length / 2) } as CSSProperties
           }

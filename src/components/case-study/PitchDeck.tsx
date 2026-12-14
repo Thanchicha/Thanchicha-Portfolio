@@ -76,7 +76,7 @@ export function PitchDeck({
       onKeyDown={onKeyDown}
       // Cap the width so slide + controls fit in one screen on short displays.
       className="mx-auto w-full"
-      style={{ maxWidth: `calc(72svh * (${aspect}))` }}
+      style={{ maxWidth: `calc(42svh * (${aspect}))` }}
     >
       {/* Focusable so ←/→ work without first tabbing to a button */}
       <div

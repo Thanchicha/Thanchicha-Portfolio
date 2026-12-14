@@ -2137,7 +2137,7 @@ const projectList: Project[] = [
   },
   {
     // Owner, 2026-12-14: personal project, made alone: character design to the web game, code written with AI.
-    // Facts from the business-man repo (commits 24–28 Oct 2026). Not deployed: no liveUrl. TODO(owner): live link if she publishes it.
+    // Facts from the business-man repo (commits 24–28 Oct 2026). liveUrl from the owner, 2026-12-14.
     slug: "my-bubble-tea-journey",
     title: "My Bubble Tea Journey",
     where: "Personal project · 3D web game",
@@ -2149,6 +2149,7 @@ const projectList: Project[] = [
     summary: "A 3D business game in the browser: research a location, pick a strategy and prices, open a bubble tea shop and read the day's profit and loss. I designed the characters and built it with AI writing the code.",
     statusNote: "A personal project. Demo, chapter 1.",
     tags: ["Game Design", "Character Design", "Business Simulation", "AI-assisted Development", "Three.js"],
+    liveUrl: "https://business-man-eight.vercel.app/",
     tier: 2,
     thumbnail: { src: "/images/projects/bubble-tea/cover.webp", alt: "Title screen: five chibi characters and a white cat in front of a pink Bubble Tea shop, with the game menu on the left." },
     photoSets: [
@@ -2168,6 +2169,93 @@ const projectList: Project[] = [
       { id: "context", title: "Story", body: "A programmer loses their job to AI, meets Miyu, and decides to open a bubble tea shop, maybe with a cat café." },
       { id: "how-it-works", title: "How it plays", items: ["Pick the shop size: a small kiosk or a bubble tea shop with a cat café.", "Survey locations and interview customers before choosing one.", "Choose a strategy (price, creative menu, speed or atmosphere), menus, prices and staff.", "Buy ingredients and furniture, then run the shop for a day.", "Read the profit and loss, reviews and break-even, then plan the next day. Friends can play together online."] },
       { id: "contribution", title: "My part", body: "I made it alone:", items: ["Game idea, story and the business rules behind demand, prices and costs.", "Character designs for the cast, turned into 3D models built in code.", "The web game, built by directing AI to write the code (TypeScript and Three.js).", "Automatic screen checks on phones, tablets and laptops."] },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: personal project, link from the owner. Facts from the uni-cost repo (README, PRD,
+    // docs/progress.md; commits 18–24 Oct 2026, all by the owner) and the live site.
+    // DRAFT(owner-review): role wording, "AI-assisted".
+    slug: "unicost-thailand",
+    title: "UniCost Thailand",
+    where: "Personal project · Web app",
+    kind: "Personal",
+    categories: ["Personal", "Cost Planning", "Data Research"],
+    role: "Solo: product idea, data research, AI-assisted build",
+    period: "October 2026",
+    date: "2026-10",
+    summary: "A web app that helps Thai students and families plan the real cost of university before they choose: tuition, dorms and travel for 5 Bangkok public universities, each figure with its source.",
+    statusNote: "A personal project. Pilot data for 5 universities; food and private housing are not covered yet.",
+    liveUrl: "https://uni-cost-eight.vercel.app/",
+    tags: ["Product Requirements", "Data Research", "Cost Planning", "Data Quality", "AI-assisted Development", "Next.js"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/unicost-thailand/cover.webp", alt: "UniCost Thailand home page: a search box for universities and programs beside a photo of a university building." },
+    photoSets: [
+      {
+        id: "screens",
+        title: "In the app",
+        context: "Live site",
+        images: [
+          { src: "/images/projects/unicost-thailand/universities.webp", alt: "University search page with a program search box and cards for the pilot universities." },
+          { src: "/images/projects/unicost-thailand/compare.webp", alt: "Compare page: pick up to 3 universities and programs under one set of assumptions." },
+          { src: "/images/projects/unicost-thailand/quiz.webp", alt: "Lifestyle quiz and cost estimator: choose a university and program, then answer short questions." },
+          { src: "/images/projects/unicost-thailand/cost-of-living.webp", alt: "Cost-of-living page showing which cost categories have verified data, with a comparison table by university." },
+        ],
+      },
+    ],
+    stats: [
+      { value: "5", label: "Bangkok public universities" },
+      { value: "384", label: "Tuition rates from official notices" },
+      { value: "12", label: "On-campus dorms" },
+      { value: "20", label: "Travel routes" },
+    ],
+    caseStudy: [
+      { id: "problem", title: "Problem", body: "Students piece together tuition, rent, food and travel from university sites, maps and forums, so they rarely see the full monthly cost before choosing." },
+      { id: "solution", title: "What it does", items: ["Search universities and programs and see tuition from official notices.", "A short lifestyle quiz that estimates costs.", "Compare 2–3 universities under the same assumptions.", "Save a plan in the browser, no account needed."] },
+      { id: "approach", title: "Data rules", items: ["Every figure shows its source and the date it was checked.", "Each item is labelled: official, survey, public experience or estimate.", "Missing data says so; no number is guessed."] },
+      { id: "contribution", title: "My part", body: "I wrote the product brief and requirements, gathered and checked the data from official sources, and built the app with AI writing the code." },
+    ],
+  },
+  {
+    // Owner, 2026-12-14: personal project, link from the owner. Facts from the eng-with-project-signal repo
+    // (README, brief; commits 18–19 Oct 2026, all by the owner) and the live site.
+    // DRAFT(owner-review): role wording, "AI-assisted".
+    slug: "project-signal",
+    title: "Project SIGNAL: English Story Game",
+    where: "Personal project · Web game",
+    kind: "Personal",
+    categories: ["Personal", "Learning Game", "Product Design"],
+    role: "Solo: game design, story, AI-assisted build",
+    period: "October 2026",
+    date: "2026-10",
+    summary: "A story game for Thai learners to practise English listening and speaking (A2–B1): the player joins a student project team, listens, checks what they understood, then answers out loud.",
+    statusNote: "A personal project. Episodes 1–3 are playable.",
+    liveUrl: "https://eng-with-project-signal.vercel.app/",
+    tags: ["Game Design", "Learning Design", "Storytelling", "Accessibility", "AI-assisted Development", "React"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/project-signal/cover.webp", alt: "Choose Your Path screen: role cards for Business Analyst, Data Analyst, Project Manager, UX Researcher and Developer." },
+    photoSets: [
+      {
+        id: "screens",
+        title: "In the game",
+        context: "Live site",
+        images: [
+          { src: "/images/projects/project-signal/episode.webp", alt: "Episode 1 intro: the situation, the listening goal, key words and the speaking mission." },
+          { src: "/images/projects/project-signal/scene.webp", alt: "A story scene: chapter title, the task to understand the project brief, and a night-city backdrop." },
+          { src: "/images/projects/project-signal/lesson.webp", alt: "Lesson after the story, Inside the Analyst's Mind: what we know, assumptions and the next question." },
+          { src: "/images/projects/project-signal/missions.webp", alt: "Case map: episodes in order, each with its role, listening task and speaking task; later ones locked." },
+        ],
+      },
+    ],
+    stats: [
+      { value: "3", label: "Playable episodes" },
+      { value: "15", label: "Scenes per episode" },
+      { value: "6", label: "Team roles to practise" },
+    ],
+    caseStudy: [
+      { id: "problem", title: "Problem", body: "Thai learners often read English well but rarely get to listen and answer out loud in a real work situation." },
+      { id: "how-it-works", title: "How it plays", items: ["Each scene: listen, check you understood, say a reply, see what happens.", "You take the lead character's lines in every chapter.", "Speak into the mic, tap \"I said it\" or type; nothing is scored.", "Lessons after each story: sentence patterns, shadowing, a roleplay and a mini case."] },
+      { id: "approach", title: "Design choices", items: ["Work English: asking about requirements, reporting a problem, explaining data.", "No account and no backend; progress stays in the browser.", "The mic is optional, asked only after a privacy notice, and nothing is recorded."] },
+      { id: "contribution", title: "My part", body: "I designed the game and lessons, wrote the story and dialogue, and built it with AI writing the code." },
     ],
   },
   {
@@ -2912,7 +3000,7 @@ const fieldsBySlug: Record<string, ProjectField | ProjectField[]> = {
   "sit-sticker-line": "Business & Strategy", "smart-adviser": "Business & Strategy",
   "sun-sola": "Product & UX", "paw-guardian": "Product & UX", "hello-world-hippo": "Product & UX", "https-trust-provenance": ["Finance & Banking", "Product & UX"],
   "suan-thonburi-rom-park-safety": "Product & UX", "focus-room": "Product & UX", "ujm-healthy-food-app": "Product & UX",
-  "ujm-travel-booking": "Product & UX", "my-bubble-tea-journey": "Product & UX", "reborn-as-foi-thong": "Product & UX",
+  "ujm-travel-booking": "Product & UX", "my-bubble-tea-journey": "Product & UX", "unicost-thailand": ["Finance & Banking", "Product & UX"], "project-signal": "Product & UX", "reborn-as-foi-thong": "Product & UX",
   "smartprocure": "Systems & Process", "tsb-go-plus": "Systems & Process", "requisio": "Systems & Process",
   "getaway-leave-app": "Systems & Process", "sitsum": "Systems & Process",
   "tham-fun-clinic-hr": "Systems & Process",

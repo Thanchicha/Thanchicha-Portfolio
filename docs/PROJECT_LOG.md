@@ -576,3 +576,4 @@ Work phase by phase. After each phase: run the dev server, check in the browser 
 - 2026-12-14: Owner: BuildIT Rental Process also hidden (hiddenSlugs); site now 31 projects.
 - 2026-12-14: Owner applies to banks → added "Finance & Banking" field (multi-tag: projects can have several fields): Trust Provenance, Noodle+, Cosaki, Brownie (all have real finance content: financials, P&L, WACC, profit). Ask owner for any real finance coursework to add.
 - 2026-12-14: Owner: Noodle+ is for the Financial Management course (where line + category updated). Course code still unknown.
+- 2026-12-14: Owner: Bubble Tea live link (business-man-eight.vercel.app). New Personal projects: UniCost Thailand (uni-cost-eight.vercel.app; fields Finance & Banking + Product & UX) and Project SIGNAL English story game (eng-with-project-signal.vercel.app). Facts from their repos/live sites; screenshots from the live sites; role + "AI-assisted" wording DRAFT(owner-review).

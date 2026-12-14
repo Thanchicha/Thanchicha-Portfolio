@@ -63,4 +63,4 @@ Black × purple accents (`--bg #09090D`, `--purple #7544D8`, `--violet #9B6DFF`,
 - Months: Mai Bin, Opportunity List, Suan Thonburi.
 - New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: Digital Art course code; her part + period for Starbucks, road accidents, SKYBUS + PM2.5 (also course). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
 - Requisio + Getaway screenshots (apps are campus-network only); approve Thai copy (`th.ts`) and `DRAFT(owner-review)` texts; confirm where each tool skill was used.
-- "Open to internship" wording? Paw Guardian spelling? Show "RealS Management" for SmartProcure?
+- UniCost + Project SIGNAL: confirm role wording (solo, AI-assisted). "Open to internship" wording? Paw Guardian spelling? Show "RealS Management" for SmartProcure?

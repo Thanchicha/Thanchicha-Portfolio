@@ -99,6 +99,8 @@ export type ProjectSlug =
   | "song-wat-tourism-research"
   | "inthanin"
   | "my-bubble-tea-journey"
+  | "unicost-thailand"
+  | "project-signal"
   | "reborn-as-foi-thong"
   | "internet-for-learning"
   | "focus-room"

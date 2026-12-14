@@ -18,7 +18,7 @@ Full history and every past decision: [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)
 - **Never invent** facts, numbers, dates, roles, links, awards. Missing → `TODO(owner)` and leave the field undefined (UI hides it). Claude-written copy the owner hasn't approved → `DRAFT(owner-review)`.
 - Cosaki = a startup concept, never "live/launched". SmartProcure title = Software Developer Intern, described as BA/SA/product work + "AI-assisted" MVP build. SmartProcure company documents stay private (no PDFs, screenshots, formulas, field names, prices, product names).
 - **Privacy:** never publish teammates' names, student IDs, e-mails, ID photos; cover or drop slides that show them. Leave out photos where non-team people's faces are clear (employees, strangers), stock/AI faces, shipping labels, phone numbers, addresses. Alt text describes the scene, never says who is who. Never an AI/stock face as the owner.
-- Skills link to a project only when the owner confirmed it. No skill bars, %, levels.
+- Skills link only to projects whose case study shows the skill (owner 2026-12-14: rebuilt from all projects); every skill needs at least one project. No skill bars, %, levels.
 - `liveUrl` and social URLs only from the owner.
 - Homepage = exactly 5 sections: Hero → Education → Projects → Skills → Contact. No dead UI. No lorem.
 - Case studies: readable in ~2 minutes; one sentence or ≤ 5 short bullets per section.

@@ -12,6 +12,7 @@ export interface ExplorerCopy {
   allLabel: string;
   allBlurb: string;
   appliedLegend: string;
+  countLabel: string;
   emptyPanel: string;
   noProjects: string;
 }
@@ -121,7 +122,7 @@ export function SkillExplorer({ roles, categories, skills, projectLinks, copy }:
       <div className="mt-6 flex flex-col gap-3 md:flex-row md:items-start md:justify-between md:gap-10">
         <p className="max-w-xl leading-relaxed text-muted">{blurb}</p>
         <p className="label flex shrink-0 items-center gap-2 md:pt-1.5">
-          <span aria-hidden="true" className="size-1.5 rounded-full bg-violet shadow-[0_0_8px_rgba(155,109,255,0.9)]" />
+          <span aria-hidden="true" className="font-mono text-lavender">3</span>
           {copy.appliedLegend}
         </p>
       </div>
@@ -129,7 +130,7 @@ export function SkillExplorer({ roles, categories, skills, projectLinks, copy }:
       <div className="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-12 lg:gap-8">
         <div role="tabpanel" id={PANEL_ID} aria-labelledby={tabId(role)} className="lg:col-span-8">
           <LayoutGroup>
-            <SkillGroups groups={groups} selectedId={selected?.id ?? null} onSelect={onSelect} appliedLabel={copy.appliedLegend} />
+            <SkillGroups groups={groups} selectedId={selected?.id ?? null} onSelect={onSelect} appliedLabel={copy.countLabel} />
           </LayoutGroup>
         </div>
 

@@ -1177,6 +1177,7 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
     },
   },
   "thailand-post-transformation": {
+    thumbnailAlt: "ภาพวาดที่ทำการไปรษณีย์ไทย มีกล่องพัสดุ มือถือช้อปออนไลน์ รถขนส่ง และเจ้าหน้าที่ไปรษณีย์ดูแลผู้สูงอายุ",
     summary: "กรณีศึกษาว่า e-commerce ดิสรัปต์ไปรษณีย์ไทยอย่างไร การทรานส์ฟอร์มตอนนี้ไปถึงไหน และโครงการใหม่ 2 โครงการที่ฉันเสนอ",
     statusNote: "งานเดี่ยวในชั้นเรียน",
     deck: { slideTitles: ["หน้า 1","หน้า 2","หน้า 3"] },
@@ -1186,6 +1187,7 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
     },
   },
   "blockbuster-vs-netflix": {
+    thumbnailAlt: "ภาพแบ่งครึ่ง: ร้าน Blockbuster ที่ปิดแล้วกับแผ่น DVD และกราฟขาลง อีกฝั่งเป็นทีวีและมือถือที่เปิด Netflix กับกราฟขาขึ้น",
     summary: "รายงานว่าทำไม Blockbuster ล้มและ Netflix ชนะ: การดิสรัปต์ 4 ระลอก ความพยายามปรับตัว 8 ครั้ง สาเหตุรากลึก 5 ข้อ และบทเรียนด้าน digital transformation",
     statusNote: "รายงานในชั้นเรียน ทำกับเพื่อน",
     deck: { slideTitles: ["หน้า 1","หน้า 2","หน้า 3","หน้า 4","หน้า 5","หน้า 6","หน้า 7","หน้า 8","หน้า 9","หน้า 10","หน้า 11","หน้า 12","หน้า 13","หน้า 14"] },
@@ -1194,6 +1196,7 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
     },
   },
   "ai-agriculture-report": {
+    thumbnailAlt: "เกษตรกรถือแท็บเล็ตในแปลงผัก มีโดรน รถแทรกเตอร์ และวงจร AI รับรู้ ตัดสินใจ ลงมือทำ อยู่เหนือแปลง",
     summary: "รายงานวิจัยว่า AI agent จะเปลี่ยนห่วงโซ่คุณค่าการเกษตรได้อย่างไร: AI คุ้มค่าตรงไหน RAG กับ fine-tuning ข้อมูลที่ต้องมี ความเสี่ยง และความคุ้มทุน",
     statusNote: "รายงานเดี่ยวในชั้นเรียน",
     deck: { slideTitles: ["หน้า 1","หน้า 2","หน้า 3","หน้า 4","หน้า 5","หน้า 6"] },
@@ -1346,86 +1349,64 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
 };
 
 export const skillsSectionTh = {
-  intro:
-    "เลือก role เพื่อกรอง toolkit แล้วกดที่ skill เพื่อดูความหมายและโปรเจกต์ที่ได้นำไปใช้",
-  allBlurb:
-    "ทุกอย่างใน toolkit ทั้งด้าน business, data, product และ systems โดยแต่ละ skill แสดงเพียงครั้งเดียว",
-  appliedLegend: "ใช้จริงในโปรเจกต์",
-  emptyPanel: "เลือก skill เพื่อดูความหมายและโปรเจกต์ที่ได้นำไปใช้",
-  noProjects: "ตัวอย่างโปรเจกต์จะตามมาเร็วๆ นี้",
+  intro: "เลือก role เพื่อกรอง toolkit แล้วกดที่ skill เพื่อดูโปรเจกต์ที่ได้ใช้จริง",
+  allBlurb: "ทุก skill ในนี้มาจากโปรเจกต์จริง ทั้ง business, การเงิน, data, product และ systems",
+  appliedLegend: "ตัวเลข = จำนวนโปรเจกต์ที่ใช้",
+  countLabel: "โปรเจกต์",
+  emptyPanel: "เลือก skill เพื่อดูความหมายและโปรเจกต์ที่ได้ใช้",
+  noProjects: "ตัวอย่างโปรเจกต์จะตามมาเร็ว ๆ นี้",
 };
 
 export const roleBlurbsTh: Record<RoleId, string> = {
-  ba: "ทำความเข้าใจความต้องการทางธุรกิจ แล้วแปลงเป็น requirements และกระบวนการที่ชัดเจน",
-  da: "เปลี่ยน data และผลการ research ให้เป็น insight ที่ช่วยในการตัดสินใจ",
-  product:
-    "กำหนดว่าจะสร้างอะไร ให้ใคร และเพราะอะไร ตั้งแต่ discovery จนถึง validation",
-  sa: "แปลง requirements ให้เป็นระบบ ข้อมูล และ workflow ที่มีโครงสร้าง",
+  ba: "เข้าใจความต้องการทางธุรกิจ แล้วแปลงเป็น requirement กระบวนการ และข้อเสนอที่ชัดเจน",
+  fin: "ต้นทุน ผลตอบแทน การตั้งราคา และความเสี่ยง: ตัวเลขเบื้องหลังการตัดสินใจทางธุรกิจ",
+  da: "ทำความสะอาด วิเคราะห์ และแสดงผลข้อมูล เพื่อช่วยในการตัดสินใจ",
+  product: "ตัดสินว่าจะสร้างอะไร ให้ใคร และทำไม ตั้งแต่ research จนถึง prototype ที่ทดสอบแล้ว",
+  sa: "แปลง requirement เป็นแบบจำลองระบบ โครงสร้างข้อมูล กฎ และแอปที่ใช้งานได้",
 };
 
 export const skillDescriptionsTh: Record<string, string> = {
-  "product-development":
-    "พาไอเดียของ product จากปัญหาและ concept ไปสู่สิ่งที่ผู้ใช้ทดลองใช้ได้",
-  "requirement-definition":
-    "แปลงความต้องการของผู้ใช้และธุรกิจให้เป็น requirements และ workflow ที่มีโครงสร้าง",
-  "product-strategy":
-    "กำหนดทิศทางของ product จากปัญหาของผู้ใช้ เป้าหมายทางธุรกิจ และข้อจำกัดต่างๆ",
-  prioritization:
-    "จัดลำดับปัญหาและ feature ตาม value และ effort เพื่อตัดสินใจว่าอะไรควรทำก่อน",
-  "business-model-exploration":
-    "สำรวจว่า product สร้าง ส่งมอบ และได้รับ value อย่างไรสำหรับ stakeholder แต่ละกลุ่ม",
-  "financial-planning-roi":
-    "ประเมินต้นทุน ผลตอบแทน และความเป็นไปได้ เพื่อช่วยในการตัดสินใจทางธุรกิจ",
-  "stakeholder-alignment":
-    "ทำให้ผู้ใช้ partner และทีมเข้าใจเป้าหมายและ requirements ตรงกัน",
-  "business-process-analysis":
-    "ศึกษาว่างานไหลอย่างไรในปัจจุบัน เพื่อหาช่องว่าง จุดติดขัด และโอกาสในการปรับปรุง",
-  "workflow-mapping": "แสดงขั้นตอนการทำงานทีละ step ระหว่างผู้ใช้ ระบบ และทีม",
-  "problem-analysis": "แยกปัญหาออกเป็นส่วนๆ จนเจอ root cause ก่อนจะคิดหาทางแก้",
-  "product-validation": "ทดสอบว่าไอเดียของ product แก้ปัญหาจริงหรือไม่ ก่อนลงทุนเพิ่ม",
+  "requirement-definition": "แปลงความต้องการของผู้ใช้และธุรกิจให้เป็น requirement ที่ชัดเจนและทดสอบได้",
+  "process-mapping": "วาดขั้นตอนว่าใครทำอะไร ลำดับไหน และมีกฎหรือการส่งต่องานตรงไหน",
+  "problem-analysis": "แยกปัญหาจนเจอสาเหตุจริง ก่อนเลือกทางแก้",
+  "business-model": "คิดว่าไอเดียสร้างคุณค่าและสร้างรายได้ให้แต่ละฝ่ายอย่างไร",
+  "product-strategy": "เลือกว่าจะสร้างอะไร ให้ใคร และทำไม ภายใต้ข้อจำกัดจริง",
+  "digital-transformation": "ศึกษาว่าเทคโนโลยีดิสรัปต์ธุรกิจอย่างไร และธุรกิจควรเปลี่ยนอะไร",
+  "market-research": "ประเมินขนาดตลาดและเช็กความต้องการจริงก่อนลงมือ",
+  "pricing-sales": "ตั้งราคาจากต้นทุนและลูกค้า แล้วขายและติดตามผล",
+  "financial-modeling": "ประมาณการรายได้ ต้นทุน และผลตอบแทน (NPV, IRR, WACC, จุดคุ้มทุน) เพื่อตัดสินว่าไอเดียคุ้มไหม",
+  "cost-roi": "เทียบต้นทุนกับสิ่งที่ได้กลับมา ทั้งเงินและเวลาที่ประหยัดได้",
+  "fraud-risk": "มองหารูปแบบเบื้องหลังการหลอกลวง และออกแบบการตรวจที่ปกป้องลูกค้า",
   "data-analysis": "สำรวจและสรุปข้อมูลเพื่อตอบคำถามทางธุรกิจ",
-  "data-interpretation": "อธิบายว่าผลลัพธ์หมายความว่าอะไร และควรทำอะไรต่อ",
-  "kpi-analysis": "กำหนดและติดตาม metrics ที่บอกว่าเป้าหมายบรรลุหรือไม่",
-  "research-synthesis":
-    "เปลี่ยนผลการสัมภาษณ์และบันทึก research ให้เป็น pattern และ insight ที่ชัดเจน",
-  "financial-modeling":
-    "สร้างโมเดลใน spreadsheet เพื่อคาดการณ์ต้นทุน scenario ของรายได้ และความเป็นไปได้",
-  "system-analysis":
-    "ศึกษาว่าระบบควรทำงานอย่างไรให้ตรงกับ requirements ของผู้ใช้และธุรกิจ",
-  "database-concepts":
-    "เข้าใจว่าข้อมูลถูกจัดโครงสร้าง จัดเก็บ และเชื่อมโยงกันอย่างไรใน database",
-  erd: "ออกแบบ entity และความสัมพันธ์ระหว่างกัน ก่อนสร้าง database",
-  "api-concepts":
-    "เข้าใจว่าระบบต่างๆ แลกเปลี่ยนข้อมูลกันผ่าน request และ response อย่างไร",
-  "data-flow": "แสดงว่าข้อมูลเคลื่อนที่อย่างไรระหว่างผู้ใช้ กระบวนการ และแหล่งเก็บข้อมูล",
-  "system-workflow": "กำหนดขั้นตอนและสถานะที่ระบบต้องผ่านเพื่อทำงานหนึ่งให้เสร็จ",
-  sdlc: "เข้าใจขั้นตอนการสร้าง software ตั้งแต่ requirements จนถึงการ release",
-  testing: "ตรวจสอบว่า product ทำงานตรงตามที่ requirements กำหนด",
-  "technical-documentation":
-    "เขียน specification และบันทึกของระบบที่ชัดเจน ให้ทีมนำไปพัฒนาต่อได้",
-  "user-research": "เรียนรู้ความต้องการ พฤติกรรม และ pain point ของผู้ใช้",
-  "user-interviews": "พูดคุยกับผู้ใช้โดยตรงเพื่อเข้าใจประสบการณ์และปัญหาของพวกเขา",
-  "customer-journey-mapping":
-    "แสดงทุกขั้นตอนที่ลูกค้าต้องผ่าน รวมถึง pain point ระหว่างทาง",
-  "problem-discovery": "ยืนยันว่าปัญหาไหนคุ้มค่าที่จะแก้ ก่อนเริ่มออกแบบ solution",
-  wireframing: "ร่างโครงสร้างและ layout ของหน้า ก่อนทำ visual design",
-  prototyping: "สร้าง product เวอร์ชันที่กดได้หรือเวอร์ชันคร่าวๆ เพื่อสำรวจและทดสอบไอเดีย",
-  "project-planning": "จัดการ scope งาน และ timeline เพื่อให้ทีมส่งมอบงานได้",
-  documentation: "บันทึก requirements การตัดสินใจ และกระบวนการ ให้คนอื่นทำตามได้",
-  agile: "ทำงานเป็นรอบสั้นๆ แบบ iterative พร้อมรับ feedback อย่างสม่ำเสมอ",
-  "team-collaboration":
-    "ทำงานร่วมกันระหว่างฝั่ง business และ development เพื่อเป้าหมายเดียวกัน",
-  communication: "อธิบายไอเดียและ requirements ให้ผู้ฟังแต่ละกลุ่มเข้าใจได้ชัดเจน",
-  presentation: "นำเสนอไอเดียและสิ่งที่ค้นพบเป็นเรื่องราวที่ชัดเจนและมีโครงสร้าง",
-  figma: "เครื่องมือออกแบบสำหรับทำ wireframe, prototype และ interface layout",
-  "draw-io": "เครื่องมือวาด diagram สำหรับ workflow, data flow และ ERD",
-  excel: "เครื่องมือ spreadsheet สำหรับวิเคราะห์ข้อมูล คำนวณ และสร้างโมเดล",
-  "power-bi":
-    "เครื่องมือ business intelligence สำหรับทำ dashboard และ data visualisation",
-  sql: "ภาษา query สำหรับดึงและจัดระเบียบข้อมูลใน relational database",
-  postman: "เครื่องมือสำหรับส่งและตรวจสอบ API request",
-  javascript: "ภาษาโปรแกรมของเว็บ",
-  react: "JavaScript library สำหรับสร้าง user interface",
+  "statistics": "ทดสอบสมมติฐาน regression และ classification เพื่อเช็กว่าข้อมูลบอกอะไรจริง",
+  "data-cleaning": "แก้ข้อมูลที่ไม่เรียบร้อย และบอกได้ว่าทุกตัวเลขมาจากไหน",
+  "data-visualization": "เลือกกราฟและ layout ให้คนอ่านเข้าใจได้ในแวบเดียว",
+  "kpi-analysis": "เลือกตัวชี้วัดที่บอกว่าเป้าหมายสำเร็จหรือไม่ และอธิบายความหมาย",
+  "research-synthesis": "เปลี่ยนแบบสำรวจ บทสัมภาษณ์ และกรณีศึกษาให้เป็นข้อค้นพบที่ชัดเจน",
+  "system-analysis": "วิเคราะห์ว่าระบบควรทำงานอย่างไรสำหรับผู้ใช้แต่ละกลุ่มและแต่ละกฎ",
+  "dfd": "Context diagram, DFD และ screen flow ที่แสดงว่าข้อมูลและผู้ใช้เคลื่อนผ่านระบบอย่างไร",
+  "database-design": "ออกแบบตาราง key และความสัมพันธ์ พร้อม data dictionary",
+  "business-rules": "เขียนกฎที่ระบบต้องบังคับใช้ เช่น การเช็กสต็อกและการอนุมัติ",
+  "api-concepts": "หน้าเว็บขอข้อมูลจาก back end หรือ database อย่างไร",
+  "ai-solutions": "AI เหมาะกับปัญหาธุรกิจตรงไหน และ knowledge base ช่วยให้คำตอบอิงข้อมูลจริงอย่างไร",
+  "testing": "ตรวจว่าผลิตภัณฑ์ทำงานตรงตาม requirement",
+  "documentation": "เขียน requirement การตัดสินใจ และบันทึกระบบให้คนอื่นนำไปทำต่อได้",
+  "user-research": "คุยและทำแบบสำรวจกับผู้ใช้ เพื่อเข้าใจความต้องการและ pain point",
+  "journey-mapping": "แสดงว่าลูกค้าทำ คิด และรู้สึกอะไรในแต่ละขั้นตอน",
+  "design-thinking": "เริ่มจากปัญหาจริง ไปสู่ไอเดีย แล้วทดสอบกับผู้ใช้",
+  "wireframing": "ร่างหน้าจอและ flow ก่อนสร้างจริง",
+  "prototyping": "สร้างเวอร์ชันคร่าว ๆ แล้วให้ผู้ใช้จริงลองใช้",
+  "game-design": "ออกแบบกติกา เรื่องราว และ feedback ที่ทำให้คนอยากเล่นและได้เรียนรู้",
+  "project-planning": "แบ่ง scope เป็นงานและ timeline แล้วปรับเมื่อแผนเปลี่ยน",
+  "team-leadership": "นำทีมไปสู่การตัดสินใจ และพาทุกคนเดินหน้าไปด้วยกัน",
+  "teamwork": "ทำงานร่วมกับ developer, designer, วิศวกร และฝ่ายการตลาด เพื่อเป้าหมายเดียวกัน",
+  "presentation": "เล่าเรื่องให้กรรมการ ลูกค้า และทีมเข้าใจได้ชัดเจน",
+  "report-writing": "เขียนรายงานที่มีโครงสร้าง และจบด้วยข้อเสนอที่ชัดเจน",
+  "sql": "ดึงและสรุปข้อมูลใน relational database",
+  "looker-studio": "เครื่องมือทำ dashboard ของ Google ใช้กับข้อมูลใน Google Sheets",
+  "figma": "เครื่องมือออกแบบหน้าจอ flow และ prototype",
+  "ai-assisted-build": "เขียน brief และ requirement แล้วสร้างแอปที่ใช้งานได้จริง โดยให้ AI เขียนโค้ด",
+  "react-nextjs": "framework หน้าเว็บที่ใช้สร้างโปรเจกต์เหล่านี้",
 };
 
 export const pagesTh = {

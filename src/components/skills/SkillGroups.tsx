@@ -42,7 +42,7 @@ export function SkillGroups({ groups, selectedId, onSelect, appliedLabel }: Skil
               <AnimatePresence initial={false} mode="popLayout">
                 {group.skills.map((skill) => {
                   const pressed = skill.id === selectedId;
-                  const applied = skill.projects.length > 0;
+                  const count = skill.projects.length;
                   return (
                     <motion.li
                       key={skill.id}
@@ -63,11 +63,11 @@ export function SkillGroups({ groups, selectedId, onSelect, appliedLabel }: Skil
                         }`}
                       >
                         {skill.name}
-                        {applied && (
-                          <>
-                            <span aria-hidden="true" className="size-1.5 rounded-full bg-violet shadow-[0_0_8px_rgba(155,109,255,0.9)]" />
-                            <span className="sr-only">, {appliedLabel.toLowerCase()}</span>
-                          </>
+                        {count > 0 && (
+                          <span className={`font-mono text-[0.6875rem] ${pressed ? "text-bg/60" : "text-lavender"}`}>
+                            <span aria-hidden="true">{count}</span>
+                            <span className="sr-only">, {count} {appliedLabel}</span>
+                          </span>
                         )}
                       </button>
                     </motion.li>

@@ -282,7 +282,7 @@ export interface Project {
 /* Skills                                                              */
 /* ------------------------------------------------------------------ */
 
-export type RoleId = "ba" | "da" | "product" | "sa";
+export type RoleId = "ba" | "fin" | "da" | "product" | "sa";
 export type RoleFilter = RoleId | "all";
 
 export interface Role {

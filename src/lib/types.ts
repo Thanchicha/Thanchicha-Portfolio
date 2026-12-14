@@ -78,6 +78,7 @@ export type ProjectSlug =
   | "kepa-karaoke"
   | "humanica-gen-z-hr"
   | "tham-fun-clinic-hr"
+  | "tangmod"
   | "sitsum"
   | "song-wat-tourism-research"
   | "inthanin"

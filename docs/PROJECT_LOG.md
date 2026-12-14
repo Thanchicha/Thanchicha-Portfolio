@@ -552,3 +552,4 @@ Work phase by phase. After each phase: run the dev server, check in the browser 
 - 2026-12-14: Owner: Trust Provenance cover = team group photo (badges blurred).
 - 2026-12-14: Owner overrides: Trust Provenance shows all 7 NITMX photos (incl. workshop, registration, certificate) and badges are NOT blurred.
 - 2026-12-14: Owner: Trust Provenance photos = 1 team photo + site visit + workshop; registration photo dropped; certificate in its own set (print layout, uncropped). Deck opens on slide 5. My part rewritten from her Excel financial model (11 sheets, 60 months); the Excel file itself is not published.
+- 2026-12-14: Added Tangmod (KMUTT campus chatbot, Algorithm and Web API, team of 2, liveUrl from owner). Her part = knowledge base + test questions (from her commits in the tangmod repo). Academic rank 2; ranks 2+ shifted by one. Screenshots taken from the live site with headless Edge.

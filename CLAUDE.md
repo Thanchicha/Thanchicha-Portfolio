@@ -46,7 +46,7 @@ Full history and every past decision: [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)
 - **Images:** `public/images/projects/<slug>/` (cover, photos, `deck/NN.webp` 1600×900). Videos in `public/videos/`.
 
 ## 6. Project data conventions
-- **Order** (projects.ts sorts at export): Startup → Internship → Hackathon → Academic → Personal; newest first by `date` ("YYYY-MM"/"YYYY"); Academic by `academicRank` (1 = biggest). Current Academic ranks: Brownie 1 · Suan Thonburi 2 · Starbucks 3 · Noodle+ 4 · Focus Room 5 · Sticker Line 6 · Road accidents 7 · SITSUM 8 · SKYBUS 9 · Humanica 10 · Tham Fun Clinic 11 · Song Wat 12 · PM2.5 13 · Inthanin 14 · Kepa 15 · Mai Bin 16 · Opportunity List 17 · LNG220 English 18.
+- **Order** (projects.ts sorts at export): Startup → Internship → Hackathon → Academic → Personal; newest first by `date` ("YYYY-MM"/"YYYY"); Academic by `academicRank` (1 = biggest). Current Academic ranks: Brownie 1 · Tangmod 2 · Suan Thonburi 3 · Starbucks 4 · Noodle+ 5 · Focus Room 6 · Sticker Line 7 · Road accidents 8 · SITSUM 9 · SKYBUS 10 · Humanica 11 · Tham Fun Clinic 12 · Song Wat 13 · PM2.5 14 · Inthanin 15 · Kepa 16 · Mai Bin 17 · Opportunity List 18 · LNG220 English 19.
 - New projects: tier 2 with a cover, `where` line + `period`, `kind`, summary, short `caseStudy`, Thai entry in `th.ts` (summary, statusNote, thumbnailAlt, photoSets by id `{note, images:[{alt}]}`, deck `{note, slideTitles}`, sections by id).
 - **Photo-set mosaic:** `span` = `feature` 2×2, `wide` 2×1, `tall` 1×2; order images so cells fill whole rows (4 columns on lg, 2 on phones).
 - **Decks:** `xxxDeckTitles` array + `ProjectImage[]` map in projects.ts; `deck.title` "Presentation slides" for class work; `deck.aspect` for non-16:9 pages (A4 = "1131 / 1600"). Case-study order: sections → photo sets → deck → `afterDeck` photo sets → prev/next.
@@ -58,6 +58,6 @@ Black × purple accents (`--bg #09090D`, `--purple #7544D8`, `--violet #9B6DFF`,
 ## 8. Open TODO(owner)
 - Roles: Kepa Karaoke (also team/individual, year, course code), Humanica (her part, month), Tham Fun Clinic (her part, period, may the workforce video be linked?).
 - Months: Mai Bin, Opportunity List, Suan Thonburi.
-- New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: Trust Provenance her own parts; her part + period for Starbucks, Noodle+ (also course), road accidents, SKYBUS + PM2.5 (also course). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
+- New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: Tangmod course code; her part + period for Starbucks, Noodle+ (also course), road accidents, SKYBUS + PM2.5 (also course). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
 - Approve Thai copy (`th.ts`) and `DRAFT(owner-review)` texts; confirm where each tool skill was used.
 - "Open to internship" wording? Paw Guardian spelling? Show "RealS Management" for SmartProcure?

@@ -78,7 +78,22 @@ export type ProjectSlug =
   | "kepa-karaoke"
   | "humanica-gen-z-hr"
   | "tham-fun-clinic-hr"
+  | "tsb-go-plus"
   | "tangmod"
+  | "stem-graduates-dashboard"
+  | "natural-sites-dashboard"
+  | "ujm-healthy-food-app"
+  | "ujm-travel-booking"
+  | "ujm-fruit-market"
+  | "water-order-bpmn"
+  | "rubber-data-ai-pipeline"
+  | "thailand-post-transformation"
+  | "blockbuster-vs-netflix"
+  | "ai-agriculture-report"
+  | "tech-trends-2026-report"
+  | "buildit-rental-bpmn"
+  | "office-supplies-bpmn"
+  | "cafe-sales-dashboard"
   | "sitsum"
   | "song-wat-tourism-research"
   | "inthanin"
@@ -189,8 +204,10 @@ export interface PhotoSet {
   /**
    * "print": posters/brochures with small text — never cropped, first image on the left, the rest
    * stacked on the right, each opens full size in a new tab.
+   * "diagrams": diagrams and tables, never cropped, 2 per row (1 on phones, or 1 when alone), with captions.
+   * "screens": app screen designs shown whole (never cropped), 8 per row (4 on tablets, 2 on phones).
    */
-  layout?: "print";
+  layout?: "print" | "screens" | "diagrams";
 }
 
 /** A self-hosted video on the case-study page (owner-supplied). */

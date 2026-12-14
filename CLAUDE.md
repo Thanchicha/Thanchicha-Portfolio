@@ -46,11 +46,12 @@ Full history and every past decision: [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)
 - **Images:** `public/images/projects/<slug>/` (cover, photos, `deck/NN.webp` 1600×900). Videos in `public/videos/`.
 
 ## 6. Project data conventions
-- **Order** (projects.ts sorts at export): Startup → Internship → Hackathon → Academic → Personal; newest first by `date` ("YYYY-MM"/"YYYY"); Academic by `academicRank` (1 = biggest). Current Academic ranks: Brownie 1 · Tangmod 2 · Suan Thonburi 3 · Starbucks 4 · Noodle+ 5 · Focus Room 6 · Sticker Line 7 · Road accidents 8 · SITSUM 9 · SKYBUS 10 · Humanica 11 · Tham Fun Clinic 12 · Song Wat 13 · PM2.5 14 · Inthanin 15 · Kepa 16 · Mai Bin 17 · Opportunity List 18 · LNG220 English 19.
+- **Order** (projects.ts sorts at export): Startup → Internship → Hackathon → Academic → Personal; newest first by `date` ("YYYY-MM"/"YYYY"); Academic by `academicRank` (1 = biggest). Current Academic ranks: Brownie 1 · TSB Go Plus 2 · Tangmod 3 · Suan Thonburi 4 · Starbucks 5 · Noodle+ 6 · Focus Room 7 · Sticker Line 8 · Road accidents 9 · SITSUM 10 · Rubber AI pipeline 11 · Café dashboard 12 · STEM dashboard 13 · Natural sites dashboard 14 · Thailand Post 15 · Blockbuster vs Netflix 16 · AI agriculture 17 · Tech trends 18 · UJM travel 19 · UJM healthy food 20 · UJM fruit market 21 · BuildIT BPMN 22 · Office supplies BPMN 23 · Water BPMN 24 · SKYBUS 25 · Humanica 26 · Tham Fun Clinic 27 · Song Wat 28 · PM2.5 29 · Inthanin 30 · Kepa 31 · Mai Bin 32 · Opportunity List 33 · LNG220 English 34.
+- One project per assignment, not one per course (owner, 2026-12-14). `categories[1]` names the type of work (Data Visualization, UX Research, Process Modeling, Business Case Study, Data Analytics).
 - New projects: tier 2 with a cover, `where` line + `period`, `kind`, summary, short `caseStudy`, Thai entry in `th.ts` (summary, statusNote, thumbnailAlt, photoSets by id `{note, images:[{alt}]}`, deck `{note, slideTitles}`, sections by id).
 - **Photo-set mosaic:** `span` = `feature` 2×2, `wide` 2×1, `tall` 1×2; order images so cells fill whole rows (4 columns on lg, 2 on phones).
 - **Decks:** `xxxDeckTitles` array + `ProjectImage[]` map in projects.ts; `deck.title` "Presentation slides" for class work; `deck.aspect` for non-16:9 pages (A4 = "1131 / 1600"). Case-study order: sections → photo sets → deck → `afterDeck` photo sets → prev/next.
-- Case-study titles: max 2 lines (`twoLineLength()` in `CaseStudyView.tsx`).
+- Titles: max 2 lines on case studies and cards (`twoLineLength()` in `src/lib/twoLine.ts`); keep titles short.
 
 ## 7. Design (short)
 Black × purple accents (`--bg #09090D`, `--purple #7544D8`, `--violet #9B6DFF`, `--lavender #C8B5FF`, `--fg #F5F2FA`, `--muted #A5A0B0`). Fonts: Anton (display), Inter (body), JetBrains Mono (labels), Instrument Serif (rare accent), Noto Sans Thai fallback. No background column-guide lines. Respect reduced motion. Accessible: one h1, focus rings, keyboard carousel/tabs, alt text. No horizontal overflow at any width. Details: `docs/PROJECT_LOG.md` §4, §6.
@@ -58,6 +59,6 @@ Black × purple accents (`--bg #09090D`, `--purple #7544D8`, `--violet #9B6DFF`,
 ## 8. Open TODO(owner)
 - Roles: Kepa Karaoke (also team/individual, year, course code), Humanica (her part, month), Tham Fun Clinic (her part, period, may the workforce video be linked?).
 - Months: Mai Bin, Opportunity List, Suan Thonburi.
-- New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: Tangmod course code; her part + period for Starbucks, Noodle+ (also course), road accidents, SKYBUS + PM2.5 (also course). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
+- New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: TSB Go Plus course + period; Tangmod course code; Digital Art course code; Café dashboard solo/team + course code; DSI111 period (7 projects), office-supplies BPMN hers? BPM app built?; her part + period for Starbucks, Noodle+ (also course), road accidents, SKYBUS + PM2.5 (also course). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
 - Approve Thai copy (`th.ts`) and `DRAFT(owner-review)` texts; confirm where each tool skill was used.
 - "Open to internship" wording? Paw Guardian spelling? Show "RealS Management" for SmartProcure?

@@ -3,7 +3,12 @@ import { ArrowUpRight, Award, BriefcaseBusiness, FlaskConical, GraduationCap, Fe
 import { Tag } from "@/components/ui/Tag";
 import { localePath, type Locale } from "@/lib/i18n";
 import type { Project } from "@/lib/types";
+import type { CSSProperties } from "react";
+import { twoLineLength } from "@/lib/twoLine";
 import { ProjectVisual } from "./ProjectVisual";
+
+/** Owner (2026-12-14): card titles fit in at most 2 lines; the font shrinks until the longer line of the best split fits. */
+const fit = (p: Project) => ({ "--line": twoLineLength(p.title) }) as CSSProperties;
 
 interface ProjectCardProps {
   project: Project;
@@ -111,14 +116,14 @@ function FeatureCard({ project, index, headingLevel: H = "h3", locale }: Project
   return (
     <article className={`${shell} grid lg:grid-cols-[0.8fr_1.2fr]`}>
       <ProjectVisual project={project} index={index} className="aspect-[16/9] sm:aspect-[16/10] lg:aspect-auto lg:h-full" sizes="(min-width:1024px) 30vw, 85vw" />
-      <div className="flex flex-col gap-4 p-5 sm:gap-5 sm:p-6 md:p-8">
+      <div className="flex flex-col gap-4 p-5 [container-type:inline-size] sm:gap-5 sm:p-6 md:p-8">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="label">
             <span className="text-lavender">{pad(index + 1)}</span> — Featured · {project.categories.slice(0, 2).join(" / ")}
           </p>
         </div>
         <Where project={project} />
-        <H className="-mt-1 display text-[clamp(3rem,6vw,5.5rem)] leading-[0.85]">
+        <H className="-mt-1 display text-[min(clamp(3rem,6vw,5.5rem),calc(100cqw/(var(--line)*0.6)))] leading-[0.9]" style={fit(project)}>
           <TitleLink project={project} className="" locale={locale} />
         </H>
         <Context project={project} />
@@ -159,12 +164,12 @@ function SplitCard({ project, index, headingLevel: H = "h3", locale }: ProjectCa
           <AchievementBadge text={project.achievement} className="absolute bottom-4 left-4" />
         )}
       </div>
-      <div className="flex flex-1 flex-col gap-4 p-6">
+      <div className="flex flex-1 flex-col gap-4 p-6 [container-type:inline-size]">
         <p className="label">
           <span className="text-lavender">{pad(index + 1)}</span> — {project.categories.slice(0, 2).join(" / ")}
         </p>
         <Where project={project} />
-        <H className="-mt-1 display text-[clamp(2.25rem,3.4vw,3.25rem)] leading-[0.9]">
+        <H className="-mt-1 display text-[min(clamp(2.25rem,3.4vw,3.25rem),calc(100cqw/(var(--line)*0.6)))] leading-[0.95]" style={fit(project)}>
           <TitleLink project={project} className="" locale={locale} />
         </H>
         <Context project={project} />
@@ -195,9 +200,9 @@ function CompactCard({ project, index, headingLevel: H = "h3", locale }: Project
         </span>
         <p className="label text-right">{project.kind ?? "Project"}</p>
       </div>
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-3 [container-type:inline-size]">
         <Where project={project} />
-        <H className="display text-[clamp(1.9rem,2.4vw,2.4rem)] leading-[0.92]">
+        <H className="display text-[min(clamp(1.9rem,2.4vw,2.4rem),calc(100cqw/(var(--line)*0.6)))] leading-[0.95]" style={fit(project)}>
           <TitleLink project={project} className="" locale={locale} />
         </H>
         {project.achievement && (

@@ -13,6 +13,7 @@ import { Tag } from "@/components/ui/Tag";
 import { getContent } from "@/content";
 import { pageMetadata } from "@/content/site";
 import { localePath, type Locale } from "@/lib/i18n";
+import { twoLineLength } from "@/lib/twoLine";
 import type { CaseStudySection, Project } from "@/lib/types";
 
 export function caseStudyParams() {
@@ -29,17 +30,6 @@ export function caseStudyMetadata(slug: string, locale: Locale): Metadata {
     path: `/work/${project.slug}`,
     locale,
   });
-}
-
-/** Characters in the longer line when the title is split into the most even two lines. */
-function twoLineLength(title: string): number {
-  const words = title.split(/\s+/);
-  let best = title.length;
-  for (let i = 1; i < words.length; i++) {
-    const longer = Math.max(words.slice(0, i).join(" ").length, words.slice(i).join(" ").length);
-    best = Math.min(best, longer);
-  }
-  return best;
 }
 
 const pad = (n: number) => String(n).padStart(2, "0");

@@ -67,7 +67,6 @@ export function ProjectVisual({ project, index, className = "", sizes = "50vw", 
       <span className="display text-outline absolute -bottom-[0.18em] -left-[0.04em] text-[clamp(5rem,11vw,10rem)] leading-none whitespace-nowrap transition-transform duration-700 ease-out group-hover:translate-x-3">
         {project.title}
       </span>
-      <span className="label absolute top-4 right-4 text-lavender/60">Visuals in progress</span>
     </div>
   );
 }

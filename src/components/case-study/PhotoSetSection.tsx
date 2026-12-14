@@ -47,7 +47,33 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
         </div>
       </Reveal>
 
-      {set.layout === "print" ? (
+      {set.layout === "diagrams" ? (
+        // Owner (2026-12-14): diagrams and tables shown whole and large, each with a caption.
+        <div className={`grid items-start gap-x-6 gap-y-8 ${set.images.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-5xl"}`}>
+          {set.images.map((img) => (
+            <figure key={img.src} className="flex flex-col gap-3">
+              <PrintLink img={img} sizes={set.images.length > 1 ? "(min-width:768px) 50vw, 100vw" : "(min-width:1024px) 64rem, 100vw"} />
+              {img.caption && <figcaption className="text-sm text-muted">{img.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      ) : set.layout === "screens" ? (
+        // Owner (2026-12-14): app screens shown whole, not cropped, as one overview row on desktop.
+        <div className="grid grid-cols-2 items-start gap-3 sm:grid-cols-4 lg:grid-cols-8">
+          {set.images.map((img, i) => (
+            <Reveal key={img.src} delay={Math.min(i, 6) * 0.04}>
+              <Image
+                src={img.src}
+                alt={img.alt}
+                width={img.width ?? 540}
+                height={img.height ?? 1170}
+                sizes="(min-width:1024px) 12vw, (min-width:640px) 25vw, 50vw"
+                className="h-auto w-full rounded-xl border border-line bg-surface"
+              />
+            </Reveal>
+          ))}
+        </div>
+      ) : set.layout === "print" ? (
         // Poster left, brochure spreads stacked right; column widths make both sides equally tall
         // for a 2:3 poster + two ~1.41:1 spreads. Width capped so it fits a laptop screen.
         <div className="mx-auto grid max-w-[calc((100svh-12rem)*1.3)] gap-3 sm:grid-cols-[0.96fr_1fr]">

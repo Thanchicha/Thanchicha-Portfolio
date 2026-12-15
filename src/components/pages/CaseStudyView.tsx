@@ -112,7 +112,9 @@ export function CaseStudyView({
           <ProjectVisual
             project={project}
             index={index}
-            className="aspect-[16/9] w-full border border-line"
+            // Owner (2026-12-15): photos with a known size show whole, at their own ratio (no crop).
+            className={`w-full border border-line ${project.thumbnail?.width && project.thumbnail.height ? "" : "aspect-[16/9]"}`}
+            style={project.thumbnail?.width && project.thumbnail.height ? { aspectRatio: `${project.thumbnail.width} / ${project.thumbnail.height}` } : undefined}
             sizes="(min-width:1024px) 50vw, 100vw"
             priority
           />

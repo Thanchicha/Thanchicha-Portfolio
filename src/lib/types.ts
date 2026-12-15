@@ -101,6 +101,8 @@ export type ProjectSlug =
   | "my-bubble-tea-journey"
   | "unicost-thailand"
   | "project-signal"
+  | "sit-camp-ta"
+  | "sit-festival-booth"
   | "reborn-as-foi-thong"
   | "internet-for-learning"
   | "focus-room"
@@ -114,7 +116,7 @@ export type ProjectSlug =
 // "ai-investment-news-automation" removed from the site by the owner (2026-12-13); its content is in git history (commit 3d10f2a).
 
 /** Used for the category filter on /work. Unknown → leave undefined (shown as "Other"). */
-export type ProjectKind = "Startup" | "Internship" | "Hackathon" | "Academic" | "Personal";
+export type ProjectKind = "Startup" | "Internship" | "Experience" | "Hackathon" | "Academic" | "Personal";
 
 /** 1 = hero card (Cosaki only), 2 = featured, 3 = other. */
 export type ProjectTier = 1 | 2 | 3;
@@ -210,7 +212,7 @@ export interface PhotoSet {
    * "diagrams": diagrams and tables, never cropped, 2 per row (1 on phones, or 1 when alone), with captions.
    * "screens": app screen designs shown whole (never cropped), 8 per row (4 on tablets, 2 on phones).
    */
-  layout?: "print" | "screens" | "diagrams";
+  layout?: "print" | "screens" | "diagrams" | "row"; // "row" = the default justified rows
 }
 
 /** A self-hosted video on the case-study page (owner-supplied). */

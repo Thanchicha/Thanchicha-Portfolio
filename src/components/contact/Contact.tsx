@@ -52,13 +52,13 @@ export function Contact({ locale = "en" }: { locale?: Locale }) {
 
           <Reveal delay={0.12} className="lg:col-span-7 lg:col-start-6">
             <ul className="flex flex-col">
-              {/* Email */}
-              <li className="flex flex-col gap-4 border-b border-line pb-6 sm:flex-row sm:items-center sm:justify-between">
+              {/* Email: font follows the row width (container query) so the address stays on one line. */}
+              <li className="flex flex-col gap-4 border-b border-line pb-6 [container-type:inline-size] sm:flex-row sm:items-center sm:justify-between">
                 <div className={`${row} min-w-0`}>
                   <span className={rowLabel}>Email</span>
                   <a
                     href={`mailto:${email}`}
-                    className="group inline-flex min-w-0 items-center gap-2 text-[clamp(1.125rem,2.6vw,2rem)] leading-tight font-medium tracking-tight [overflow-wrap:anywhere] text-fg transition-colors hover:text-lavender"
+                    className="group inline-flex min-w-0 items-center gap-2 text-[clamp(0.95rem,calc((100cqw-2.5rem)/13.5),2rem)] leading-tight font-medium tracking-tight whitespace-nowrap sm:text-[clamp(0.95rem,calc((100cqw-22rem)/13.5),2rem)] text-fg transition-colors hover:text-lavender"
                   >
                     {email}
                     <ArrowUpRight

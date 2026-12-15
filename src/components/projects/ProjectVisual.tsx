@@ -1,3 +1,4 @@
+import type React from "react";
 import Image from "next/image";
 import { OutlineShape } from "@/components/ui/OutlineShape";
 import type { Project } from "@/lib/types";
@@ -9,6 +10,8 @@ interface ProjectVisualProps {
   className?: string;
   sizes?: string;
   priority?: boolean;
+  /** Inline style for the frame, e.g. an aspect ratio taken from the image. */
+  style?: React.CSSProperties;
 }
 
 const compositions = [
@@ -23,10 +26,10 @@ const compositions = [
  * clearly non-screenshot composition (glow + outlined title + motif) so nothing
  * pretends to be a real product screen.
  */
-export function ProjectVisual({ project, index, className = "", sizes = "50vw", priority }: ProjectVisualProps) {
+export function ProjectVisual({ project, index, className = "", sizes = "50vw", priority, style }: ProjectVisualProps) {
   if (project.thumbnail) {
     return (
-      <div className={`relative overflow-hidden bg-surface ${className}`}>
+      <div className={`relative overflow-hidden bg-surface ${className}`} style={style}>
         <Image
           src={project.thumbnail.src}
           alt={project.thumbnail.alt}

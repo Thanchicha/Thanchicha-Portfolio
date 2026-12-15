@@ -1,27 +1,17 @@
-import type { CSSProperties } from "react";
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
 import type { PhotoSet, ProjectImage } from "@/lib/types";
 
 /**
- * A titled group of photos on the case-study page.
- * - A set with a portrait (`tall`) photo: two columns, the portrait spans two rows.
- * - Any image with `span`: an editorial mosaic (dense grid, 2 cols on phones / 4 from lg, fixed row height).
- *   Order the images so the cells pack into full rows (see the SmartProcure set).
- * - Otherwise: an even grid — 2 columns on phones, two rows from lg (owner: the whole set fits one screen).
+ * A titled group of photos on the case-study page. Layouts: "diagrams" / "print" / "screens" (whole, with a
+ * full-size link) or, by default, justified rows of whole photos (needs width/height on every image).
  */
-const spanClass = {
-  feature: "col-span-2 row-span-2",
-  wide: "col-span-2",
-  tall: "row-span-2",
-  single: "",
-} as const;
+const chunk = <T,>(items: T[], size: number): T[][] =>
+  Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, i * size + size));
 
 export function PhotoSetSection({ set }: { set: PhotoSet }) {
   if (set.images.length === 0) return null;
   const id = `cs-photos-${set.id}`;
-  const hasTall = set.images.some((img) => img.tall);
-  const isMosaic = set.images.some((img) => img.span);
 
   return (
     <section
@@ -93,64 +83,21 @@ export function PhotoSetSection({ set }: { set: PhotoSet }) {
             </div>
           )}
         </div>
-      ) : isMosaic ? (
-        <div className="grid auto-rows-[38vw] grid-flow-dense grid-cols-2 gap-2 sm:auto-rows-[26vw] md:gap-3 lg:auto-rows-[clamp(5rem,6.5vw,8rem)] lg:grid-cols-4">
-          {set.images.map((img, i) => (
-            <Reveal
-              key={img.src}
-              delay={Math.min(i, 6) * 0.04}
-              className={`h-full ${spanClass[img.span ?? "single"]}`}
-            >
-              <Photo
-                img={img}
-                frame="h-full min-h-0 flex-1"
-                sizes={
-                  img.span === "feature" || img.span === "wide"
-                    ? "(min-width:1024px) 50vw, 100vw"
-                    : "(min-width:1024px) 25vw, 50vw"
-                }
-              />
-            </Reveal>
-          ))}
-        </div>
-      ) : hasTall ? (
-        <div className="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
-          {set.images.map((img) => (
-            <Reveal
-              key={img.src}
-              className={img.tall ? "md:row-span-2" : undefined}
-            >
-              <Photo
-                img={img}
-                frame={
-                  img.tall
-                    ? "aspect-[3/4] md:aspect-auto md:min-h-0 md:flex-1"
-                    : "aspect-[3/2]"
-                }
-                sizes="(min-width:768px) 50vw, 100vw"
-              />
-            </Reveal>
-          ))}
-        </div>
       ) : (
-        // Even grid: 2 columns on phones; from lg every photo fits in two rows (n/2 columns), and the
-        // width is capped by the screen height so the whole set fits in one screen on short displays.
-        <div
-          className="mx-auto grid max-w-[calc((100svh-16rem)*var(--cols)/1.7)] grid-cols-2 gap-2 md:gap-3 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]"
-          style={
-            { "--cols": Math.ceil(set.images.length / 2) } as CSSProperties
-          }
-        >
-          {set.images.map((img, i) => (
-            <Reveal key={img.src} delay={Math.min(i, 6) * 0.04}>
-              <Photo
-                img={img}
-                frame="aspect-[4/3]"
-                sizes="(min-width:1024px) 20vw, 50vw"
-              />
-            </Reveal>
-          ))}
-        </div>
+        // Owner (2026-12-15): photos are never squashed or cropped. Justified rows: every photo whole at
+        // its own ratio, photos in a row share one height. Up to 4 per row on lg (rows balanced), 2 below lg.
+        <>
+          <div className="hidden flex-col gap-3 lg:flex">
+            {chunk(set.images, Math.ceil(set.images.length / Math.ceil(set.images.length / 4))).map((row, r) => (
+              <PhotoRow key={r} images={row} />
+            ))}
+          </div>
+          <div className="flex flex-col gap-2 md:gap-3 lg:hidden">
+            {chunk(set.images, 2).map((row, r) => (
+              <PhotoRow key={r} images={row} />
+            ))}
+          </div>
+        </>
       )}
     </section>
   );
@@ -182,32 +129,23 @@ function PrintLink({ img, sizes }: { img: ProjectImage; sizes: string }) {
   );
 }
 
-function Photo({
-  img,
-  frame,
-  sizes,
-}: {
-  img: ProjectImage;
-  frame: string;
-  sizes: string;
-}) {
+function PhotoRow({ images }: { images: ProjectImage[] }) {
+  // A lone photo would fill the whole width; cap it so a single row stays about one screen tall.
+  const ratios = images.map((img) => (img.width && img.height ? img.width / img.height : 1.5));
+  const total = ratios.reduce((a, b) => a + b, 0);
   return (
-    <figure className="flex h-full flex-col gap-3">
-      <div
-        className={`relative overflow-hidden border border-line bg-surface ${frame}`}
-      >
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          sizes={sizes}
-          style={img.position ? { objectPosition: img.position } : undefined}
-          className="object-cover"
-        />
-      </div>
-      {img.caption && (
-        <figcaption className="text-sm text-muted">{img.caption}</figcaption>
-      )}
-    </figure>
+    <div className="mx-auto flex w-full gap-2 md:gap-3" style={{ maxWidth: `calc(min(100%, ${total} * 26rem))` }}>
+      {images.map((img) => {
+        const ratio = img.width && img.height ? img.width / img.height : 1.5;
+        return (
+          <figure key={img.src} className="min-w-0" style={{ flex: `${ratio} ${ratio} 0%` }}>
+            <div className="relative overflow-hidden border border-line bg-surface" style={{ aspectRatio: ratio }}>
+              <Image src={img.src} alt={img.alt} fill sizes="(min-width:1024px) 30vw, 50vw" className="object-cover" />
+            </div>
+            {img.caption && <figcaption className="mt-2 text-sm text-muted">{img.caption}</figcaption>}
+          </figure>
+        );
+      })}
+    </div>
   );
 }

@@ -7,12 +7,12 @@ import type { Project, ProjectField, ProjectImage, ProjectSlug } from "@/lib/typ
 // Cosaki final pitch deck (owner-supplied PDF, 33 slides; 27–33 are backup slides).
 // Rendered to public/images/projects/cosaki/deck/NN.webp (1600×900).
 const ujmTravelDeck: ProjectImage[] = [
-  { src: "/images/projects/digital-art/deck/02.webp", alt: "User journey map, part 1: awareness to action, ending with a failed card payment." },
-  { src: "/images/projects/digital-art/deck/03.webp", alt: "User journey map, part 2: paying with a TrueWallet virtual card, OTP and booking confirmed." },
+  { src: "/images/projects/digital-art/deck/02.webp", width: 1600, height: 900, alt: "User journey map, part 1: awareness to action, ending with a failed card payment." },
+  { src: "/images/projects/digital-art/deck/03.webp", width: 1600, height: 900, alt: "User journey map, part 2: paying with a TrueWallet virtual card, OTP and booking confirmed." },
 ];
 const ujmMarketDeck: ProjectImage[] = [
-  { src: "/images/projects/digital-art/deck/04.webp", alt: "User journey map, part 1: craving pineapple, leaving the office and walking to the market." },
-  { src: "/images/projects/digital-art/deck/05.webp", alt: "User journey map, part 2: buying at the stall, walking back and sharing with colleagues." },
+  { src: "/images/projects/digital-art/deck/04.webp", width: 1600, height: 900, alt: "User journey map, part 1: craving pineapple, leaving the office and walking to the market." },
+  { src: "/images/projects/digital-art/deck/05.webp", width: 1600, height: 900, alt: "User journey map, part 2: buying at the stall, walking back and sharing with colleagues." },
 ];
 const netflixDeck: ProjectImage[] = Array.from({ length: 14 }, (_, i) => ({
   src: `/images/projects/netflix/deck/${String(i + 1).padStart(2, "0")}.webp`,
@@ -628,7 +628,7 @@ const projectList: Project[] = [
     where: "SIT Innoventure 2026 · KMUTT",
     kind: "Startup",
     categories: ["Startup", "Product Strategy", "Business Development"],
-    role: "Co-Founder & Business Lead",
+    role: "Co-Founder, Business Lead & Main Pitcher",
     event: "SIT Innoventure",
     achievement: "Top 5 out of 18 teams",
     period: "May 2026 – present", // owner's previous portfolio (2026-12-13)
@@ -641,6 +641,7 @@ const projectList: Project[] = [
       "Business Model",
       "Requirements",
       "Workflow Design",
+      "Pitching",
     ],
     tier: 1,
     // Event photos supplied by the owner (SIT Innoventure 2026).
@@ -674,42 +675,62 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/cosaki/research/10.webp",
+            width: 1400,
+            height: 1050,
             alt: "A group of four cosplayers at a cosplay event, one holding a Cosaki flyer.",
           },
           {
             src: "/images/projects/cosaki/research/08.webp",
+            width: 1400,
+            height: 1050,
             alt: "A cosplayer holding a Cosaki flyer next to another cosplayer in the mall.",
           },
           {
             src: "/images/projects/cosaki/research/01.webp",
+            width: 1400,
+            height: 1050,
             alt: "Cosplayers resting on the mall floor during the event, one reading a Cosaki flyer.",
           },
           {
             src: "/images/projects/cosaki/research/05.webp",
+            width: 1400,
+            height: 1050,
             alt: "Three cosplayers posing together inside MCC Hall.",
           },
           {
             src: "/images/projects/cosaki/research/02.webp",
+            width: 1400,
+            height: 1050,
             alt: "Two cosplayers posing at a railing in the mall.",
           },
           {
             src: "/images/projects/cosaki/research/03.webp",
+            width: 1400,
+            height: 1050,
             alt: "Two cosplayers taking photos at a photo booth in the mall.",
           },
           {
             src: "/images/projects/cosaki/research/04.webp",
+            width: 1400,
+            height: 1050,
             alt: "Two cosplayers posing in front of a glass wall.",
           },
           {
             src: "/images/projects/cosaki/research/06.webp",
+            width: 1400,
+            height: 1050,
             alt: "Two cosplayers sitting on a bench in the mall.",
           },
           {
             src: "/images/projects/cosaki/research/07.webp",
+            width: 1400,
+            height: 1050,
             alt: "Two cosplayers posing at a railing overlooking the mall.",
           },
           {
             src: "/images/projects/cosaki/research/09.webp",
+            width: 1400,
+            height: 1050,
             alt: "Four cosplayers posing together in a corridor.",
           },
         ],
@@ -751,17 +772,23 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/cosaki/booth.webp",
+            width: 1108,
+            height: 1477,
             alt: "The Cosaki booth: a project poster, flyers, a laptop and tablet showing the app design, and a purple cosplay costume on a hanger.",
             caption: "The Cosaki booth at SIT Innoventure 2026.",
             tall: true,
           },
           {
             src: "/images/projects/cosaki/pitch-stage.webp",
+            width: 1567,
+            height: 1045,
             alt: "Two Cosaki team members presenting on stage with microphones, KMUTT and SIT logos beside them.",
             caption: "Pitching Cosaki on stage.",
           },
           {
             src: "/images/projects/cosaki/booth-visitors.webp",
+            width: 1567,
+            height: 1045,
             alt: "A Cosaki team member talking with visitors from other teams at the booth.",
             caption: "Talking with visitors at the booth.",
           },
@@ -825,6 +852,7 @@ const projectList: Project[] = [
         id: "contribution",
         title: "My role",
         items: [
+          "Main pitcher: pitched Cosaki in every startup class, then on stage at SIT Innoventure",
           "Business research",
           "User interviews",
           "Problem discovery",
@@ -984,64 +1012,88 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/smartprocure/innovator-journey/04.webp",
+            width: 1200,
+            height: 800,
             alt: "A team working together at a table with laptops and tablets.",
             span: "feature",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/02.webp",
+            width: 800,
+            height: 1200,
             alt: "Mapping ideas on sticky notes during a workshop.",
             position: "50% 30%",
             span: "tall",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/06.webp",
+            width: 800,
+            height: 1200,
             alt: "Two participants presenting their idea to the room.",
             position: "50% 30%",
             span: "tall",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/11.webp",
+            width: 1200,
+            height: 800,
             alt: "Group photo of all participants and organizers on a staircase.",
             span: "wide",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/01.webp",
+            width: 1200,
+            height: 800,
             alt: "Participants gathered around a board during a group activity.",
             span: "wide",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/08.webp",
+            width: 800,
+            height: 1200,
             alt: "A participant sharing an idea with a microphone.",
             position: "50% 30%",
             span: "tall",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/03.webp",
+            width: 1200,
+            height: 800,
             alt: "A mentor giving feedback to a team at their table.",
             span: "wide",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/10.webp",
+            width: 800,
+            height: 1200,
             alt: "A participant in front of the Innovator Journey backdrop.",
             position: "50% 30%",
             span: "tall",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/05.webp",
+            width: 1200,
+            height: 800,
             alt: "Three participants reviewing work on a laptop.",
             span: "wide",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/09.webp",
+            width: 1200,
+            height: 800,
             alt: "Four participants holding small prizes from an activity.",
             span: "wide",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/07.webp",
+            width: 1200,
+            height: 800,
             alt: "A participant speaking with a microphone during a session.",
           },
           {
             src: "/images/projects/smartprocure/innovator-journey/12.webp",
+            width: 1200,
+            height: 1200,
             alt: "Group photo from Innovator Camp, day 1.",
           },
         ],
@@ -1054,18 +1106,26 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/smartprocure/certificate/01.webp",
+            width: 1400,
+            height: 933,
             alt: "A participant receiving a certificate on stage.",
           },
           {
             src: "/images/projects/smartprocure/certificate/02.webp",
+            width: 1400,
+            height: 933,
             alt: "Three participants holding certificates beside a presenter.",
           },
           {
             src: "/images/projects/smartprocure/certificate/03.webp",
+            width: 1400,
+            height: 933,
             alt: "Group photo of participants holding certificates in front of the Innovator Journey screen.",
           },
           {
             src: "/images/projects/smartprocure/certificate/04.webp",
+            width: 1400,
+            height: 933,
             alt: "Group photo of participants, mentors and organizers at the closing ceremony.",
           },
         ],
@@ -1165,26 +1225,36 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/smart-adviser/03.webp",
+            width: 1568,
+            height: 1044,
             alt: "Four team members discussing ideas over large sheets of paper.",
             span: "feature",
           },
           {
             src: "/images/projects/smart-adviser/01.webp",
+            width: 1568,
+            height: 1044,
             alt: "A team member answering a mentor’s question with a microphone.",
             position: "50% 35%",
           },
           {
             src: "/images/projects/smart-adviser/02.webp",
+            width: 1568,
+            height: 1044,
             alt: "A team member sharing an idea with a mentor at the team table.",
             position: "50% 40%",
           },
           {
             src: "/images/projects/smart-adviser/04.webp",
+            width: 1568,
+            height: 1044,
             alt: "The team posing with CP AXTRA, Makro and Lotus’s signs in front of the hackathon backdrop.",
             position: "50% 40%",
           },
           {
             src: "/images/projects/smart-adviser/05.webp",
+            width: 1568,
+            height: 1044,
             alt: "Group photo of all participants and organizers in front of the AXTRA MILE 2025 stage.",
             position: "50% 60%",
           },
@@ -1228,26 +1298,36 @@ const projectList: Project[] = [
         images: [
           {
             src: "/images/projects/paw-guardian/01.webp",
+            width: 1567,
+            height: 1045,
             alt: "Two team members presenting the game on a laptop, with the controller on the table.",
             span: "feature",
           },
           {
             src: "/images/projects/paw-guardian/02.webp",
+            width: 1567,
+            height: 1045,
             alt: "Testing a button controller connected to a laptop during the build.",
             position: "50% 40%",
           },
           {
             src: "/images/projects/paw-guardian/03.webp",
+            width: 1566,
+            height: 1044,
             alt: "Two team members receiving the Honorable Mention award.",
             position: "50% 35%",
           },
           {
             src: "/images/projects/paw-guardian/04.webp",
+            width: 1566,
+            height: 1044,
             alt: "Four participants giving a thumbs-up after the event.",
             position: "50% 40%",
           },
           {
             src: "/images/projects/paw-guardian/05.webp",
+            width: 1566,
+            height: 1044,
             alt: "Group photo of participants in front of the NTU Hackathon screen.",
             position: "50% 50%",
           },
@@ -1319,15 +1399,15 @@ const projectList: Project[] = [
         note: "From the bootcamp to the award announcement.",
         // Mosaic order packs into full rows: 4 columns (lg) and 2 columns (phones).
         images: [
-          { src: "/images/projects/hello-world-hippo/01.webp", alt: "The team presenting their classroom booking redesign.", span: "feature", position: "50% 35%" },
-          { src: "/images/projects/hello-world-hippo/02.webp", alt: "The team on stage for the Popular Vote award (from a social media post).", span: "tall", position: "50% 60%" },
-          { src: "/images/projects/hello-world-hippo/03.webp", alt: "The team holding prizes for the Best Website award (from a social media post).", span: "tall", position: "50% 60%" },
-          { src: "/images/projects/hello-world-hippo/04.webp", alt: "Coding a form page in React on a laptop during the project.", span: "tall", position: "50% 30%" },
-          { src: "/images/projects/hello-world-hippo/05.webp", alt: "Group photo at the bootcamp’s Tailwind CSS session.", span: "wide", position: "50% 55%" },
-          { src: "/images/projects/hello-world-hippo/06.webp", alt: "Two team members watching the presentations.", position: "40% 40%" },
-          { src: "/images/projects/hello-world-hippo/07.webp", alt: "Three team members holding Hello World HIPPO 2025 prizes.", position: "50% 40%" },
-          { src: "/images/projects/hello-world-hippo/08.webp", alt: "Team members standing in line during the award announcement.", position: "50% 35%" },
-          { src: "/images/projects/hello-world-hippo/09.webp", alt: "Participants working on laptops in a computer lab." },
+          { src: "/images/projects/hello-world-hippo/01.webp", width: 1567, height: 1045, alt: "The team presenting their classroom booking redesign.", span: "feature", position: "50% 35%" },
+          { src: "/images/projects/hello-world-hippo/02.webp", width: 828, height: 1105, alt: "The team on stage for the Popular Vote award (from a social media post).", span: "tall", position: "50% 60%" },
+          { src: "/images/projects/hello-world-hippo/03.webp", width: 828, height: 1105, alt: "The team holding prizes for the Best Website award (from a social media post).", span: "tall", position: "50% 60%" },
+          { src: "/images/projects/hello-world-hippo/04.webp", width: 1108, height: 1477, alt: "Coding a form page in React on a laptop during the project.", span: "tall", position: "50% 30%" },
+          { src: "/images/projects/hello-world-hippo/05.webp", width: 1567, height: 1045, alt: "Group photo at the bootcamp’s Tailwind CSS session.", span: "wide", position: "50% 55%" },
+          { src: "/images/projects/hello-world-hippo/06.webp", width: 1567, height: 1045, alt: "Two team members watching the presentations.", position: "40% 40%" },
+          { src: "/images/projects/hello-world-hippo/07.webp", width: 1567, height: 1045, alt: "Three team members holding Hello World HIPPO 2025 prizes.", position: "50% 40%" },
+          { src: "/images/projects/hello-world-hippo/08.webp", width: 1567, height: 1045, alt: "Team members standing in line during the award announcement.", position: "50% 35%" },
+          { src: "/images/projects/hello-world-hippo/09.webp", width: 670, height: 447, alt: "Participants working on laptops in a computer lab." },
         ],
       },
     ],
@@ -1386,7 +1466,7 @@ const projectList: Project[] = [
     date: "2025-04",
     summary:
       "A marketplace where people learn about solar energy and find, compare and review installation businesses.",
-    tags: ["React", "Tailwind CSS", "REST API", "MySQL"],
+    tags: ["React", "Tailwind CSS", "REST API", "MySQL", "Postman"],
     // Owner-supplied link (2026-12-13).
     liveUrl: "https://sun-sola-marketplace.vercel.app/",
     // Owner-supplied screenshots of the final version (2026-12-13), cropped to one size (1600×881).
@@ -1395,12 +1475,12 @@ const projectList: Project[] = [
       note: "Shops, reviews and prices on these screens are sample data.",
       aspect: "1600 / 881",
       slides: [
-          { src: "/images/projects/sun-sola/screens/01.webp", alt: "SUN SOLA home page: a solar-panel banner with the tagline and a Go to shop button.", caption: "Home" },
-          { src: "/images/projects/sun-sola/screens/02.webp", alt: "Login window with email and password fields beside the SUN SOLA logo.", caption: "Login" },
-          { src: "/images/projects/sun-sola/screens/03.webp", alt: "All shops page with a grid of recommended solar shops, each with a rating.", caption: "All shops" },
-          { src: "/images/projects/sun-sola/screens/04.webp", alt: "Shop page with the shop logo, a 4.6 out of 5 rating, the latest review with photos, and a photo gallery.", caption: "Shop page" },
-          { src: "/images/projects/sun-sola/screens/05.webp", alt: "Shop details: an about paragraph, contact links and products with specs and prices.", caption: "Shop details & products" },
-          { src: "/images/projects/sun-sola/screens/06.webp", alt: "Reviews page with a star-rating breakdown, star filters and a review with photos.", caption: "Reviews" },
+          { src: "/images/projects/sun-sola/screens/01.webp", width: 1600, height: 881, alt: "SUN SOLA home page: a solar-panel banner with the tagline and a Go to shop button.", caption: "Home" },
+          { src: "/images/projects/sun-sola/screens/02.webp", width: 1600, height: 881, alt: "Login window with email and password fields beside the SUN SOLA logo.", caption: "Login" },
+          { src: "/images/projects/sun-sola/screens/03.webp", width: 1600, height: 881, alt: "All shops page with a grid of recommended solar shops, each with a rating.", caption: "All shops" },
+          { src: "/images/projects/sun-sola/screens/04.webp", width: 1600, height: 881, alt: "Shop page with the shop logo, a 4.6 out of 5 rating, the latest review with photos, and a photo gallery.", caption: "Shop page" },
+          { src: "/images/projects/sun-sola/screens/05.webp", width: 1600, height: 881, alt: "Shop details: an about paragraph, contact links and products with specs and prices.", caption: "Shop details & products" },
+          { src: "/images/projects/sun-sola/screens/06.webp", width: 1600, height: 881, alt: "Reviews page with a star-rating breakdown, star filters and a review with photos.", caption: "Reviews" },
       ],
     },
     // Tier 2 (card with a picture) since the owner supplied event photos (2026-12-13).
@@ -1416,12 +1496,13 @@ const projectList: Project[] = [
         title: "Event photos",
         context: "SIT Hackathon 2025 · KMUTT",
         note: "Building SUN SOLA during the hackathon.",
-        // feature + tall + 2 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
+        // Owner (2026-12-15): the mosaic squashed these; "row" shows each photo whole.
+        layout: "row",
         images: [
-          { src: "/images/projects/sun-sola/01.webp", alt: "Coding on a laptop during SIT Hackathon 2025.", span: "feature", position: "55% 40%" },
-          { src: "/images/projects/sun-sola/02.webp", alt: "Peace signs in front of a laptop running the back end, with the SUN SOLA shop page on the monitor.", span: "tall", position: "50% 45%" },
-          { src: "/images/projects/sun-sola/03.webp", alt: "Working at a computer in the hackathon room.", position: "40% 40%" },
-          { src: "/images/projects/sun-sola/04.webp", alt: "Two participants discussing work at a laptop.", position: "60% 40%" },
+          { src: "/images/projects/sun-sola/01.webp", width: 1566, height: 1044, alt: "Coding on a laptop during SIT Hackathon 2025." },
+          { src: "/images/projects/sun-sola/02.webp", width: 1108, height: 1477, alt: "Peace signs in front of a laptop running the back end, with the SUN SOLA shop page on the monitor." },
+          { src: "/images/projects/sun-sola/03.webp", width: 960, height: 640, alt: "Working at a computer in the hackathon room." },
+          { src: "/images/projects/sun-sola/04.webp", width: 960, height: 640, alt: "Two participants discussing work at a laptop." },
         ],
       },
     ],
@@ -1462,7 +1543,7 @@ const projectList: Project[] = [
         items: [
           "Turned Figma designs into React + Tailwind pages",
           "Connected the pages to the REST API",
-          "Tested create, read, update and delete flows; fixed front-end–back-end issues",
+          "Tested the back-end API with Postman (create, read, update, delete); fixed front-end–back-end issues",
           "Changed back-end logic when integration blocked delivery",
         ],
       },
@@ -1574,9 +1655,9 @@ const projectList: Project[] = [
         note: "The brownies we sold, and the busking show that added to our income.",
         // feature + 2 tall = 2 full rows on lg (4 columns) and 4 full rows on phones.
         images: [
-          { src: "/images/projects/brownie-business/01.webp", alt: "The team taking a selfie on selling day, one holding a cardboard collection box.", span: "feature", position: "50% 35%" },
-          { src: "/images/projects/brownie-business/02.webp", alt: "Two wrapped chocolate-almond brownies held up in front of a box of stock.", span: "tall" },
-          { src: "/images/projects/brownie-business/03.webp", alt: "The busking show: performers with microphones in front of an outdoor stage, two donation boxes on chairs.", span: "tall" },
+          { src: "/images/projects/brownie-business/01.webp", width: 1602, height: 1037, alt: "The team taking a selfie on selling day, one holding a cardboard collection box.", span: "feature", position: "50% 35%" },
+          { src: "/images/projects/brownie-business/02.webp", width: 763, height: 1019, alt: "Two wrapped chocolate-almond brownies held up in front of a box of stock.", span: "tall" },
+          { src: "/images/projects/brownie-business/03.webp", width: 769, height: 1037, alt: "The busking show: performers with microphones in front of an outdoor stage, two donation boxes on chairs.", span: "tall" },
         ],
       },
     ],
@@ -1823,10 +1904,10 @@ const projectList: Project[] = [
         note: "The shop does not exist; these pictures show the idea.",
         // feature + wide + 2 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
         images: [
-          { src: "/images/projects/kepa-karaoke/storefront.webp", alt: "Concept image of the Kepa Karaoke shop front, with the mascot waving at the door.", span: "feature" },
-          { src: "/images/projects/kepa-karaoke/brand.webp", alt: "The Kepa Karaoke logo and its mascot.", span: "wide", position: "50% 50%" },
-          { src: "/images/projects/kepa-karaoke/battle-room.webp", alt: "Concept image of a neon battle room where friends sing and dance against each other." },
-          { src: "/images/projects/kepa-karaoke/princess-room.webp", alt: "Concept image of a princess-themed room with costumes and a castle backdrop." },
+          { src: "/images/projects/kepa-karaoke/storefront.webp", width: 1464, height: 1377, alt: "Concept image of the Kepa Karaoke shop front, with the mascot waving at the door.", span: "feature" },
+          { src: "/images/projects/kepa-karaoke/brand.webp", width: 1600, height: 800, alt: "The Kepa Karaoke logo and its mascot.", span: "wide", position: "50% 50%" },
+          { src: "/images/projects/kepa-karaoke/battle-room.webp", width: 912, height: 708, alt: "Concept image of a neon battle room where friends sing and dance against each other." },
+          { src: "/images/projects/kepa-karaoke/princess-room.webp", width: 711, height: 714, alt: "Concept image of a princess-themed room with costumes and a castle backdrop." },
         ],
       },
     ],
@@ -1917,9 +1998,9 @@ const projectList: Project[] = [
         context: "Humanica office, Bangkok",
         // feature + 2 wide = 2 full rows on lg (4 columns) and 4 full rows on phones.
         images: [
-          { src: "/images/projects/humanica/visit-group.webp", alt: "Our group with two Humanica hosts in front of the Humanica logo wall.", span: "feature", position: "50% 45%" },
-          { src: "/images/projects/humanica/visit-interview.webp", alt: "The interview: students and Humanica staff around a white meeting table.", span: "wide" },
-          { src: "/images/projects/humanica/visit-lobby.webp", alt: "Humanica hosts talking with the students in the lobby.", span: "wide", position: "50% 40%" },
+          { src: "/images/projects/humanica/visit-group.webp", width: 1310, height: 982, alt: "Our group with two Humanica hosts in front of the Humanica logo wall.", span: "feature", position: "50% 45%" },
+          { src: "/images/projects/humanica/visit-interview.webp", width: 1477, height: 1108, alt: "The interview: students and Humanica staff around a white meeting table.", span: "wide" },
+          { src: "/images/projects/humanica/visit-lobby.webp", width: 1280, height: 960, alt: "Humanica hosts talking with the students in the lobby.", span: "wide", position: "50% 40%" },
         ],
       },
       {
@@ -1929,11 +2010,11 @@ const projectList: Project[] = [
         context: "Staff areas photographed during the visit, with permission",
         // feature + 4 singles = 2 full rows on lg (4 columns) and 4 full rows on phones.
         images: [
-          { src: "/images/projects/humanica/sign.webp", alt: "The Human Space sign above a long counter with bar stools.", span: "feature" },
-          { src: "/images/projects/humanica/lounge.webp", alt: "A lounge with a grey corner sofa beside a staircase." },
-          { src: "/images/projects/humanica/foosball.webp", alt: "A foosball table in front of a shelf of plants and a screen." },
-          { src: "/images/projects/humanica/gym.webp", alt: "The staff gym with treadmills, weights and a punching bag." },
-          { src: "/images/projects/humanica/massage.webp", alt: "A quiet rest room with massage chairs and armchairs." },
+          { src: "/images/projects/humanica/sign.webp", width: 800, height: 597, alt: "The Human Space sign above a long counter with bar stools.", span: "feature" },
+          { src: "/images/projects/humanica/lounge.webp", width: 800, height: 578, alt: "A lounge with a grey corner sofa beside a staircase." },
+          { src: "/images/projects/humanica/foosball.webp", width: 800, height: 573, alt: "A foosball table in front of a shelf of plants and a screen." },
+          { src: "/images/projects/humanica/gym.webp", width: 800, height: 594, alt: "The staff gym with treadmills, weights and a punching bag." },
+          { src: "/images/projects/humanica/massage.webp", width: 800, height: 593, alt: "A quiet rest room with massage chairs and armchairs." },
         ],
       },
     ],
@@ -2158,10 +2239,10 @@ const projectList: Project[] = [
         title: "In the game",
         context: "Demo · Chapter 1",
         images: [
-          { src: "/images/projects/bubble-tea/research.webp", alt: "Market research at the university location: survey and interview options, with customers walking past the shop." },
-          { src: "/images/projects/bubble-tea/strategy.webp", alt: "Choosing a strategy against a rival shop: compete on price, creative menu, fast service or shop atmosphere, each with pros, cons and a cost." },
-          { src: "/images/projects/bubble-tea/market.webp", alt: "Buying ingredients at the market, with a shopping list of quantities and the total cost." },
-          { src: "/images/projects/bubble-tea/summary.webp", alt: "End-of-day summary: revenue, cost of goods, rent, wages and profit, next to customer reviews." },
+          { src: "/images/projects/bubble-tea/research.webp", width: 1440, height: 810, alt: "Market research at the university location: survey and interview options, with customers walking past the shop." },
+          { src: "/images/projects/bubble-tea/strategy.webp", width: 1440, height: 810, alt: "Choosing a strategy against a rival shop: compete on price, creative menu, fast service or shop atmosphere, each with pros, cons and a cost." },
+          { src: "/images/projects/bubble-tea/market.webp", width: 1440, height: 810, alt: "Buying ingredients at the market, with a shopping list of quantities and the total cost." },
+          { src: "/images/projects/bubble-tea/summary.webp", width: 1440, height: 810, alt: "End-of-day summary: revenue, cost of goods, rent, wages and profit, next to customer reviews." },
         ],
       },
     ],
@@ -2195,10 +2276,10 @@ const projectList: Project[] = [
         title: "In the app",
         context: "Live site",
         images: [
-          { src: "/images/projects/unicost-thailand/universities.webp", alt: "University search page with a program search box and cards for the pilot universities." },
-          { src: "/images/projects/unicost-thailand/compare.webp", alt: "Compare page: pick up to 3 universities and programs under one set of assumptions." },
-          { src: "/images/projects/unicost-thailand/quiz.webp", alt: "Lifestyle quiz and cost estimator: choose a university and program, then answer short questions." },
-          { src: "/images/projects/unicost-thailand/cost-of-living.webp", alt: "Cost-of-living page showing which cost categories have verified data, with a comparison table by university." },
+          { src: "/images/projects/unicost-thailand/universities.webp", width: 1600, height: 900, alt: "University search page with a program search box and cards for the pilot universities." },
+          { src: "/images/projects/unicost-thailand/compare.webp", width: 1600, height: 900, alt: "Compare page: pick up to 3 universities and programs under one set of assumptions." },
+          { src: "/images/projects/unicost-thailand/quiz.webp", width: 1600, height: 900, alt: "Lifestyle quiz and cost estimator: choose a university and program, then answer short questions." },
+          { src: "/images/projects/unicost-thailand/cost-of-living.webp", width: 1600, height: 900, alt: "Cost-of-living page showing which cost categories have verified data, with a comparison table by university." },
         ],
       },
     ],
@@ -2239,10 +2320,10 @@ const projectList: Project[] = [
         title: "In the game",
         context: "Live site",
         images: [
-          { src: "/images/projects/project-signal/episode.webp", alt: "Episode 1 intro: the situation, the listening goal, key words and the speaking mission." },
-          { src: "/images/projects/project-signal/scene.webp", alt: "A story scene: chapter title, the task to understand the project brief, and a night-city backdrop." },
-          { src: "/images/projects/project-signal/lesson.webp", alt: "Lesson after the story, Inside the Analyst's Mind: what we know, assumptions and the next question." },
-          { src: "/images/projects/project-signal/missions.webp", alt: "Case map: episodes in order, each with its role, listening task and speaking task; later ones locked." },
+          { src: "/images/projects/project-signal/episode.webp", width: 1600, height: 900, alt: "Episode 1 intro: the situation, the listening goal, key words and the speaking mission." },
+          { src: "/images/projects/project-signal/scene.webp", width: 1600, height: 900, alt: "A story scene: chapter title, the task to understand the project brief, and a night-city backdrop." },
+          { src: "/images/projects/project-signal/lesson.webp", width: 1600, height: 900, alt: "Lesson after the story, Inside the Analyst's Mind: what we know, assumptions and the next question." },
+          { src: "/images/projects/project-signal/missions.webp", width: 1600, height: 900, alt: "Case map: episodes in order, each with its role, listening task and speaking task; later ones locked." },
         ],
       },
     ],
@@ -2256,6 +2337,90 @@ const projectList: Project[] = [
       { id: "how-it-works", title: "How it plays", items: ["Each scene: listen, check you understood, say a reply, see what happens.", "You take the lead character's lines in every chapter.", "Speak into the mic, tap \"I said it\" or type; nothing is scored.", "Lessons after each story: sentence patterns, shadowing, a roleplay and a mini case."] },
       { id: "approach", title: "Design choices", items: ["Work English: asking about requirements, reporting a problem, explaining data.", "No account and no backend; progress stays in the browser.", "The mic is optional, asked only after a privacy notice, and nothing is recorded."] },
       { id: "contribution", title: "My part", body: "I designed the game and lessons, wrote the story and dialogue, and built it with AI writing the code." },
+    ],
+  },
+  {
+    // Owner, 2026-12-15: SIT Festival (the faculty's 30th anniversary), her own words in chat.
+    // Photos: owner-supplied (2026-12-15), uncropped at her request. TODO(owner): month/year, budget figure. DRAFT(owner-review): wording.
+    slug: "sit-festival-booth",
+    title: "SIT Festival Drawing Booth",
+    where: "SIT Festival · 30th anniversary · KMUTT",
+    kind: "Experience",
+    categories: ["Experience", "Project Management"],
+    role: "Booth Lead & Treasurer",
+    organization: "School of Information Technology, KMUTT",
+    summary: "For the faculty's 30th anniversary, every program ran an activity booth. I led ours, a \"photo booth\" where classmates drew portraits of visitors instead of taking photos, and kept its budget as treasurer.",
+    tags: ["Project Management", "Budgeting", "Purchasing", "Scheduling", "Team Coordination"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/sit-festival-booth/booth.webp", width: 1566, height: 1044, alt: "The SIT 30 DSI booth: a white tent with hand-made letters, bunting and balloons, a drawing photo booth with a Photo Drop slot, and visitors around it." },
+    photoSets: [
+      {
+        id: "brief",
+        title: "Planning slides",
+        context: "Shared with the class and the design team",
+        layout: "diagrams",
+        images: [
+          { src: "/images/projects/sit-festival-booth/plan-booth.webp", width: 1600, height: 900, alt: "Slide titled Drawing Photo Booth: a colour mock-up of the booth front with a curtain, a SIT 30 sign and drawn portrait samples, next to a pencil sketch of the booth layout.", caption: "The booth idea I showed the whole class, so everyone pictured the same booth." },
+          { src: "/images/projects/sit-festival-booth/brief-frame.webp", width: 1600, height: 900, alt: "Brief slide for the photo-booth frame: a 2 × 6 inch paper strip with two empty photo spaces, notes on size, blue and white colours, a 30th-anniversary line, and a deadline.", caption: "One of my brief slides for the design team. The brief covered 4 items: a sticker pack, acrylic keyrings, packaging stickers and this photo-booth frame, each with a size, style and deadline." },
+        ],
+      },
+      {
+        id: "festival",
+        title: "On the day",
+        context: "SIT Festival",
+        layout: "diagrams",
+        images: [
+          { src: "/images/projects/sit-festival-booth/drawing.webp", width: 1566, height: 1044, alt: "A member of the booth team draws a portrait on a small photo-strip card, copying from a phone, with coloured markers on the table." },
+        ],
+      },
+    ],
+    stats: [
+      { value: "฿5,200", label: "Spent and claimed back" },
+      { value: "3", label: "Teams coordinated" },
+      { value: "30th", label: "Faculty anniversary" },
+    ],
+    caseStudy: [
+      { id: "context", title: "The brief", body: "Each program ran a booth at SIT Festival. With limited time and a limited budget, our whole class had to design, build and run one." },
+      { id: "approach", title: "How I ran it", items: ["Split the class into 3 teams: design (photo frames and giveaways), booth build, and the event-day crew.", "Wrote the design brief (size, quantity, style and deadline for each item) and set the order of work so each team could hand over in time.", "Followed up with every team and joined meetings with lecturers and the other programs' leads.", "As treasurer: costed 21 items in a cost sheet, chose the materials, found the print shops, and paid the shops as items came in.", "Went shopping with each team so every receipt would be valid, then collected all receipts and documents and claimed back ฿5,200."] },
+      { id: "problem", title: "A delay", body: "The design team delivered later than planned, but I had built buffer time into the schedule, so the print shop still finished just in time, with no extra cost." },
+      { id: "outcomes", title: "Result", body: "The booth ran on the day without problems. When we were short of people, I joined in and drew portraits too." },
+    ],
+  },
+  {
+    // Owner, 2026-12-15: teaching-assistant experience at SIT Camp 2026 (her own words in chat).
+    // Photos: owner-supplied camp photos (2026-12-15), used uncropped at her request. TODO(owner): camp month/dates.
+    slug: "sit-camp-ta",
+    title: "SIT Camp 2026 Teaching Assistant",
+    where: "SIT Camp 2026 · KMUTT",
+    kind: "Experience",
+    categories: ["Experience", "Teaching & Mentoring"],
+    role: "Teaching Assistant",
+    organization: "School of Information Technology, KMUTT",
+    date: "2026",
+    summary: "Teaching assistant at a 3-day coding camp where high-school students (Grades 10–12) learn to design and build a website, after about a month of preparation with the team.",
+    tags: ["Mentoring", "UX/UI Basics", "Figma", "HTML & CSS", "JavaScript", "GitHub & Vercel", "Teamwork"],
+    tier: 2,
+    thumbnail: { src: "/images/projects/sit-camp-ta/helping.webp", width: 1567, height: 1045, alt: "A teaching assistant leans over a desk to help a camper at a computer, with other campers working in the background." },
+    photoSets: [
+      {
+        id: "camp",
+        title: "At the camp",
+        context: "SIT Camp 2026",
+        layout: "diagrams",
+        images: [
+          { src: "/images/projects/sit-camp-ta/session.webp", width: 1567, height: 1045, alt: "A teaching assistant in a white shirt and red lanyard stands at the side of the room during a session, with a camper seated in front." },
+        ],
+      },
+    ],
+    stats: [
+      { value: "3", label: "Camp days" },
+      { value: "~1 month", label: "Preparation" },
+    ],
+    caseStudy: [
+      { id: "context", title: "The camp", body: "SIT Camp 2026 teaches high-school students (Grades 10–12) to design and build their own website in three days." },
+      { id: "approach", title: "Preparation", items: ["About a month of team meetings before the camp.", "Re-studied everything the students would learn: UX/UI design basics, Figma, HTML, CSS, JavaScript, GitHub and Vercel."] },
+      { id: "contribution", title: "My role", items: ["Stayed in every session to help students who fell behind or got stuck.", "Answered questions so everyone could keep up, learn and enjoy the camp."] },
+      { id: "learnings", title: "Daily feedback", body: "After each day the team reviewed what went well and what didn't, and changed the plan so the next day ran better." },
     ],
   },
   {
@@ -2433,9 +2598,9 @@ const projectList: Project[] = [
         title: "The app",
         context: "tangmod.vercel.app",
         images: [
-          { src: "/images/projects/tangmod/dorm-answer.webp", alt: "Chat answer about dorms near campus, with three source links marked unofficial.", position: "50% 0%" },
-          { src: "/images/projects/tangmod/phone.webp", alt: "Phone view: the answer lists the two on-campus dorms and their monthly price range, with map pins and a contact card.", tall: true, position: "50% 0%" },
-          { src: "/images/projects/tangmod/map.webp", alt: "Asking where room CB2301 is: the answer names the building and floor, and the campus map marks the building.", position: "50% 0%" },
+          { src: "/images/projects/tangmod/dorm-answer.webp", width: 1440, height: 900, alt: "Chat answer about dorms near campus, with three source links marked unofficial.", position: "50% 0%" },
+          { src: "/images/projects/tangmod/phone.webp", width: 780, height: 1688, alt: "Phone view: the answer lists the two on-campus dorms and their monthly price range, with map pins and a contact card.", tall: true, position: "50% 0%" },
+          { src: "/images/projects/tangmod/map.webp", width: 1440, height: 900, alt: "Asking where room CB2301 is: the answer names the building and floor, and the campus map marks the building.", position: "50% 0%" },
         ],
       },
     ],
@@ -2501,7 +2666,7 @@ const projectList: Project[] = [
     where: "National ITMX Fintech Bootcamp 2026 · Final round",
     kind: "Hackathon",
     categories: ["Hackathon", "Fintech"],
-    role: "Financial Strategy",
+    role: "Financial Strategy & Main Pitcher",
     achievement: "Top 15 out of 122 teams", // owner, 2026-12-14
     event: "National ITMX Fintech Bootcamp 2026",
     period: "September – October 2026",
@@ -2516,20 +2681,12 @@ const projectList: Project[] = [
         id: "event",
         title: "At the bootcamp",
         context: "National ITMX Fintech Bootcamp 2026",
-        // Owner, 2026-12-14: one team photo only (it is the cover, so it is not repeated here), no registration photo,
-        // certificate in its own set. 2 wide = 1 full row on lg, 2 rows on phones.
+        // Owner, 2026-12-14: one team photo only (it is the cover, so it is not repeated here), no registration photo.
+        // Owner, 2026-12-15: certificate sits in this row (its own centred set looked out of place).
         images: [
-          { src: "/images/projects/https-trust/workshop.webp", alt: "A bootcamp workshop: two speakers with microphones and rows of participants at long tables.", span: "wide", position: "50% 45%" },
-          { src: "/images/projects/https-trust/site-visit.webp", alt: "Participants in bootcamp T-shirts facing a big screen that reads Welcome to Krungsri, site visit.", span: "wide", position: "50% 42%" },
-        ],
-      },
-      {
-        id: "certificate",
-        title: "Certificate",
-        context: "National ITMX Fintech Bootcamp 2026",
-        layout: "print",
-        images: [
-          { src: "/images/projects/https-trust/certificate.webp", alt: "Certificate of participation in NITMX Fintech Bootcamp 2026: Unlocking the Future of Fintech, team HTTPS, dated 9 October 2026." },
+          { src: "/images/projects/https-trust/workshop.webp", width: 1566, height: 1044, alt: "A bootcamp workshop: two speakers with microphones and rows of participants at long tables." },
+          { src: "/images/projects/https-trust/site-visit.webp", width: 1108, height: 1477, alt: "Participants in bootcamp T-shirts facing a big screen that reads Welcome to Krungsri, site visit." },
+          { src: "/images/projects/https-trust/certificate.webp", width: 1522, height: 1076, alt: "Certificate of participation in NITMX Fintech Bootcamp 2026: Unlocking the Future of Fintech, team HTTPS, dated 9 October 2026." },
         ],
       },
     ],
@@ -2538,7 +2695,7 @@ const projectList: Project[] = [
       { id: "problem", title: "Problem", body: "Online investment scams cost Thais ฿17,935 million in under 3 years. In 191 reported cases we studied, victims first send small amounts, get small “profits”, and then send much more; banks only see each transfer on its own." },
       { id: "solution", title: "Solution", items: ["Trust Provenance looks at how trust between two accounts was built, not just one risky transfer.", "Warns the customer when they receive “bait” money.", "A 30-second pause to think before a large transfer, without blocking the payment system.", "Suspicious accounts are reported to the central fraud registry."] },
       { id: "business", title: "Business model", items: ["B2B subscription for banks through the national payment network: ฿50,000–500,000 a month by bank size.", "About ฿0.0016 per transaction.", "Planned rollout to 20 banks; break-even in about 3.3 years."] },
-      { id: "contribution", title: "My part", body: "As Financial Strategy, I built the team's 60-month financial model in Excel (11 sheets):", items: ["Bottom-up costs: staffing plan by role, infrastructure and roadmap; ฿70.1M expected cost plus a ฿6.36M reserve.", "Revenue from tiered bank pricing: 5 large, 5 medium and 10 small banks = ฿4M a month by month 60.", "Monthly cash flow with a 2-month collection lag: billing break-even in month 40, cash break-even in month 44.", "Three scenarios: 5-year billing of ฿80.1M (downside), ฿118.2M (base) and ฿130.2M (upside).", "A source register and 15 automatic checks so every total reconciles."] },
+      { id: "contribution", title: "My part", body: "I was the team's main pitcher. As Financial Strategy, I also built the team's 60-month financial model in Excel (11 sheets):", items: ["Bottom-up costs: staffing plan by role, infrastructure and roadmap; ฿70.1M expected cost plus a ฿6.36M reserve.", "Revenue from tiered bank pricing: 5 large, 5 medium and 10 small banks = ฿4M a month by month 60.", "Monthly cash flow with a 2-month collection lag: billing break-even in month 40, cash break-even in month 44.", "Three scenarios: 5-year billing of ฿80.1M (downside), ฿118.2M (base) and ฿130.2M (upside).", "A source register and 15 automatic checks so every total reconciles."] },
     ],
   },
   {
@@ -2629,9 +2786,9 @@ const projectList: Project[] = [
         title: "Desktop and phone",
         context: "Mock data from the assignment",
         images: [
-          { src: "/images/projects/cafe-dashboard/desktop.webp", alt: "Desktop view of the whole dashboard on one screen.", span: "feature" },
-          { src: "/images/projects/cafe-dashboard/phone-overview.webp", alt: "Phone view: the café name, then cards for revenue, orders and customers.", span: "tall", position: "50% 0%" },
-          { src: "/images/projects/cafe-dashboard/phone-products.webp", alt: "Phone view: top 5 products with bars, then the latest orders with paid or pending status.", span: "tall", position: "50% 0%" },
+          { src: "/images/projects/cafe-dashboard/desktop.webp", width: 1440, height: 900, alt: "Desktop view of the whole dashboard on one screen.", span: "feature" },
+          { src: "/images/projects/cafe-dashboard/phone-overview.webp", width: 780, height: 1688, alt: "Phone view: the café name, then cards for revenue, orders and customers.", span: "tall", position: "50% 0%" },
+          { src: "/images/projects/cafe-dashboard/phone-products.webp", width: 780, height: 1688, alt: "Phone view: top 5 products with bars, then the latest orders with paid or pending status.", span: "tall", position: "50% 0%" },
         ],
       },
     ],
@@ -2947,7 +3104,7 @@ const projectList: Project[] = [
     period: "2026",
     date: "2026",
     summary: "If Bangkok floods for good, who can still travel? A future transport concept for 2100: a hanging bus line linked to boat piers and skywalks, so everyone can still reach a hospital or work.",
-    tags: ["Future Scenario", "Inclusive Design", "Feasibility", "Stakeholder Analysis"],
+    tags: ["Future Scenario", "Inclusive Design", "Feasibility", "Stakeholder Analysis", "English Pitching"],
     tier: 2,
     thumbnail: { src: "/images/projects/skybus/cover.webp", alt: "Slide introducing SKYBUS, a hanging bus line above a flooded Bangkok street." },
     deck: { title: "Presentation slides", context: "KMUTT", slides: skybusDeck },
@@ -2955,6 +3112,7 @@ const projectList: Project[] = [
       { id: "problem", title: "Problem", body: "Bangkok is sinking, the sea is rising and big floods keep coming. In 2100 the city may be divided: people who can afford high, dry homes and cars, and people who cannot, including older adults and people with disabilities." },
       { id: "solution", title: "Solution", body: "SKYBUS, inspired by Germany's hanging railway, on three levels:", items: ["Level 1: community boat piers.", "Level 2: SKYBUS stations with suspended buses.", "Level 3: skywalks for people on foot."] },
       { id: "go-to-market", title: "From concept to plan", items: ["Pilot in Nong Chok, a large district hit by floods.", "Cost estimate of 6,760–7,530 million baht, benchmarked on elevated rail.", "Stakeholders, and fixes for privacy, inequality and safety."] },
+      { id: "contribution", title: "My part", body: "I pitched the concept in English in class." },
     ],
   },
   {
@@ -2968,7 +3126,7 @@ const projectList: Project[] = [
     period: "2026",
     date: "2026",
     summary: "A survey of how PM2.5 harms children and older adults in Mueang Chiang Mai, and an innovation concept: solar-powered towers that clean the air, find the source and warn people.",
-    tags: ["Problem Tree", "SDGs", "SWOT", "Innovation Concept"],
+    tags: ["Problem Tree", "SDGs", "SWOT", "Innovation Concept", "English Pitching"],
     tier: 2,
     thumbnail: { src: "/images/projects/pm25/cover.webp", alt: "Solution slide: a tree-shaped air purifier tower and a coverage map of the area." },
     deck: { title: "Presentation slides", context: "KMUTT", slides: pm25Deck },
@@ -2976,11 +3134,12 @@ const projectList: Project[] = [
       { id: "problem", title: "Problem", body: "On 31 March 2026, PM2.5 in Chang Phueak reached 104.2 µg/m³, almost three times the Thai standard of 37.5. Children's lungs are still developing, and older adults often have chronic illness." },
       { id: "solution", title: "Air Guardian Network", items: ["Solar-powered towers with HEPA, carbon and PECO filters clean the air within 1–2 km.", "Sensors, wind data and AI suggest where the pollution comes from.", "Alerts on screens, loudspeakers in 3 languages, an app and QR guides."] },
       { id: "learnings", title: "Recommendations", body: "The towers protect people in the short term; the lasting fix is at the source, such as helping farmers stop burning." },
+      { id: "contribution", title: "My part", body: "I pitched the concept in English in class." },
     ],
   },
 ];
 
-const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon: 2, Academic: 3, Personal: 4 };
+const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Experience: 2, Hackathon: 3, Academic: 4, Personal: 5 };
 
 /**
  * Owner (2026-12-13): group by type (Startup → Internship → Hackathon → Academic). Inside a type, newest
@@ -2993,17 +3152,18 @@ const kindOrder: Record<string, number> = { Startup: 0, Internship: 1, Hackathon
  */
 const hiddenSlugs = new Set<string>([
   "internet-for-learning", "mai-bin-karaoke", "opportunity-list", "kepa-karaoke", "song-wat-tourism-research",
-  "pm25-air-guardian", "skybus-bangkok-2100", "inthanin", "ujm-fruit-market", "humanica-gen-z-hr",
+  "inthanin", "ujm-fruit-market", "humanica-gen-z-hr",
   "tech-trends-2026-report", "water-order-bpmn", "buildit-rental-bpmn",
 ]);
 
 const fieldsBySlug: Record<string, ProjectField | ProjectField[]> = {
+  "skybus-bangkok-2100": "Product & UX", "pm25-air-guardian": "Business & Strategy",
   "cosaki": ["Business & Strategy", "Finance & Banking"], "brownie-business": ["Business & Strategy", "Finance & Banking"], "thailand-post-transformation": "Business & Strategy",
   "blockbuster-vs-netflix": "Business & Strategy", "ai-agriculture-report": "Business & Strategy", "noodle-plus": ["Business & Strategy", "Finance & Banking"],
   "sit-sticker-line": "Business & Strategy", "smart-adviser": "Business & Strategy",
   "sun-sola": "Product & UX", "paw-guardian": "Product & UX", "hello-world-hippo": "Product & UX", "https-trust-provenance": ["Finance & Banking", "Product & UX"],
   "suan-thonburi-rom-park-safety": "Product & UX", "focus-room": "Product & UX", "ujm-healthy-food-app": "Product & UX",
-  "ujm-travel-booking": "Product & UX", "my-bubble-tea-journey": "Product & UX", "unicost-thailand": ["Finance & Banking", "Product & UX"], "project-signal": "Product & UX", "reborn-as-foi-thong": "Product & UX",
+  "ujm-travel-booking": "Product & UX", "my-bubble-tea-journey": "Product & UX", "unicost-thailand": ["Finance & Banking", "Product & UX"], "project-signal": "Product & UX", "sit-camp-ta": "Product & UX", "sit-festival-booth": ["Business & Strategy", "Finance & Banking"], "reborn-as-foi-thong": "Product & UX",
   "smartprocure": "Systems & Process", "tsb-go-plus": "Systems & Process", "requisio": "Systems & Process",
   "getaway-leave-app": "Systems & Process", "sitsum": "Systems & Process",
   "tham-fun-clinic-hr": "Systems & Process",

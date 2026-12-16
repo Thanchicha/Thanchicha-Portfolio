@@ -217,7 +217,7 @@ function boardingPass(r, link = true, slam = false) {
 </div><div class="pass-stub"><small>เลขที่ใบลา</small><b class="mono">${code}</b><span class="stub-days">${r.leave_days}<small>วัน</small></span>${barcode(code)}</div>
 ${stampTxt ? `<div class="pass-stamp ${stampTxt[0]}${slam ? ' slam' : ''}">${stampTxt[1]}<small>${code}</small></div>` : ''}</${link ? 'a' : 'div'}>`;
 }
-const COLORS = ['#0E8A9A', '#FF7A59', '#E2A400', '#6C5CE7', '#2E9E6A', '#D6336C', '#1971C2'];
+const COLORS = ['#2B6A86', '#B7822B', '#3B7D5F', '#7A5C8A', '#B24A40', '#5B7A99', '#6B7280'];
 const personColor = (id) => COLORS[id % COLORS.length];
 function teamCalendar(ym, focus = null, nav = true) {
   const first = parse(ym + '-01');

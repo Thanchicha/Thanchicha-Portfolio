@@ -1,34 +1,37 @@
 /* =========================================================
-   Getaway — ธีมพักร้อน / ท่องเที่ยว
-   ทะเล · ทราย · พระอาทิตย์ · ใบลาแบบ boarding pass
+   Getaway — โทนเรียบ: ขาวสะอาด + สีเน้นสีเดียว (น้ำเงินทะเลหม่น)
+   สีอื่นใช้เฉพาะบอกสถานะ (รออนุมัติ / อนุมัติ / ไม่อนุมัติ) · ใบลายังเป็น boarding pass
    ========================================================= */
 :root {
-  --sand:     #FBF6EC;
-  --sand-2:   #F4EAD7;
-  --paper:    #FFFDF8;
-  --ink:      #17323D;
-  --ink-2:    #4B6470;
-  --ink-3:    #8BA0A8;
-  --line:     #E9DEC9;
-  --line-2:   #DCCDB2;
+  --sand:     #F6F7F9;   /* พื้นหลังหน้า */
+  --sand-2:   #ECEFF3;
+  --paper:    #FFFFFF;   /* การ์ด */
+  --ink:      #1B2430;
+  --ink-2:    #5B6573;
+  --ink-3:    #97A1AD;
+  --line:     #E4E7EC;
+  --line-2:   #D2D7DE;
 
-  --sea:      #0E8A9A;
-  --sea-dk:   #0A6A77;
-  --sea-lt:   #D6F1F2;
-  --deep:     #0B4F63;
-  --coral:    #FF7A59;
-  --coral-dk: #E85C3A;
-  --coral-lt: #FFE6DD;
-  --sun:      #FFB347;
-  --sun-lt:   #FFF1D6;
-  --palm:     #2E9E6A;
-  --palm-lt:  #DDF3E7;
-  --red:      #D9483B;
-  --red-lt:   #FCE3DF;
+  /* สีเน้นสีเดียว */
+  --sea:      #2B6A86;
+  --sea-dk:   #20556D;
+  --sea-lt:   #EAF1F5;
+  --deep:     #20556D;
+  --coral:    #2B6A86;   /* เดิมเป็นส้มปะการัง → ใช้สีเน้นเดียวกัน */
+  --coral-dk: #20556D;
+  --coral-lt: #EAF1F5;
 
-  --r: 16px;
-  --r-s: 10px;
-  --shadow: 0 1px 0 rgb(23 50 61 / .04), 0 8px 24px -14px rgb(23 50 61 / .25);
+  /* สีสถานะ (หม่น) */
+  --sun:      #B7822B;
+  --sun-lt:   #F7F0E3;
+  --palm:     #3B7D5F;
+  --palm-lt:  #E7F2EC;
+  --red:      #B24A40;
+  --red-lt:   #F7E9E7;
+
+  --r: 12px;
+  --r-s: 8px;
+  --shadow: 0 1px 2px rgb(16 24 40 / .05);
   --head: "Kanit", "Sarabun", system-ui, sans-serif;
   --body: "Sarabun", "Leelawadee UI", system-ui, sans-serif;
   --mono: "Space Mono", ui-monospace, Consolas, monospace;
@@ -391,3 +394,92 @@ a.pass:hover .flight-plane { animation: fly .9s var(--ease); }
   .pass-stamp { right: 20px; }
   .port b { font-size: 30px; }
 }
+
+@media (max-width: 960px) { .nav a { flex: none; white-space: nowrap; } }
+
+/* =========================================================
+   โทนเรียบ (2026-12-16) — ทับส่วนที่สีจัดของธีมเดิม
+   ========================================================= */
+/* แถบบน: ขาว + เส้นขอบ แทนไล่สีทะเล + คลื่น */
+.top { background: var(--paper); color: var(--ink); border-bottom: 1px solid var(--line); }
+.top-inner { padding: 12px 24px; }
+.waves { display: none; }
+.brand-sun { width: 30px; height: 30px; color: #fff; background: var(--sea); box-shadow: none; }
+.brand-word { color: var(--ink); }
+.nav a { color: var(--ink-2); }
+.nav a:hover { background: var(--sand); color: var(--ink); }
+.nav a.on { background: var(--sea-lt); color: var(--sea-dk); }
+.dot-count { background: var(--sea); }
+.who-avatar, .is-manager .who-avatar { background: var(--sea-lt); color: var(--sea-dk); }
+.who-text small { opacity: 1; color: var(--ink-3); }
+.top .ghost-btn { border-color: var(--line-2); color: var(--ink-2); }
+.top .ghost-btn:hover { background: var(--sand); }
+.page-head h1 { font-size: 28px; }
+.kicker { color: var(--ink-3); }
+
+/* ปุ่ม */
+.btn { border-width: 1px; box-shadow: none; }
+.btn:hover { transform: none; box-shadow: none; background: var(--sand); }
+.btn-sea:hover, .btn-coral:hover { background: var(--sea-dk); }
+.btn-palm:hover { background: #326B51; }
+.btn-red:hover { background: var(--red-lt); }
+
+/* การ์ดตัวเลขของผู้จัดการ: ขาว ไม่มีไล่สี */
+.stat, .stat-sea, .stat-sun, .stat-coral { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.stat::after { display: none; }
+.stat small { color: var(--ink-2); opacity: 1; }
+.stat b { color: var(--sea-dk); font-weight: 500; }
+.stat span { color: var(--ink-3); opacity: 1; }
+
+/* วงแหวน + การ์ดวางแผน */
+.ring-bar { stroke: var(--sea); }
+.ring-track { stroke: var(--sand-2); }
+.ring-pend { stroke: #A9C6D3; stroke-width: 15; }   /* ส่วนที่รออนุมัติ = สีเน้นอ่อน */
+.ring-num, .ring.drop .ring-num { color: var(--ink); font-weight: 500; }
+.lg-left { background: var(--sea); }
+.lg-pend { background: #A9C6D3; border: 0; }
+.plan-card { background: var(--paper); }
+.plan-card h2 { font-size: 23px; }
+.empty-ic { background: var(--sand); color: var(--ink-2); }
+
+/* boarding pass: สีเดียว เหลือแถบสถานะบางๆ */
+.pass::before { width: 3px; background: var(--sun); }
+.airline { color: var(--ink-2); letter-spacing: .06em; }
+.port b { color: var(--ink); font-weight: 500; }
+.flight-plane { color: var(--ink-3); }
+.pass-stub { background: var(--sand); }
+.stub-days { color: var(--ink); font-weight: 500; }
+a.pass:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -14px rgb(16 24 40 / .35); }
+.pass-stamp { opacity: .7; border-width: 2px; }
+
+/* ปฏิทินเลือกวัน */
+.cal-dow.we, .cal-day.we { color: var(--ink-3); }
+.cal-day.today::after { background: var(--sea); }
+.cal-day.edge { box-shadow: none; transform: none; }
+.cal-day.edge.we { background: #6E97AB; }
+
+/* ปฏิทินทีม: ชิปพื้นอ่อน + จุดสีประจำคน (แทนแถบสีเต็ม) */
+.tc-chip { background: var(--sea-lt); color: var(--ink); box-shadow: inset 3px 0 0 var(--c); padding-left: 8px; }
+.tc-chip.pend { background: repeating-linear-gradient(135deg, var(--sea-lt) 0 4px, #fff 4px 8px); color: var(--ink-2); box-shadow: inset 3px 0 0 var(--c), inset 0 0 0 1px var(--line); }
+.tc-day.today { border-color: var(--sea); box-shadow: inset 0 0 0 1px var(--sea); }
+
+/* BPMN: lane สีเทาอ่อน ทางที่เดินผ่านใช้สีเน้น */
+.bp-lane-0, .bp-lane-2 { fill: #FAFBFC; }
+.bp-lane-1 { fill: #fff; }
+.bp-lane-head-0, .bp-lane-head-1, .bp-lane-head-2 { fill: var(--sand); }
+.bp-flow[data-state="done"] path { stroke: var(--sea); }
+.bp-flow[data-state="done"] .bp-flow-label { fill: var(--sea-dk); }
+.bp-node[data-state="done"].bp-task rect, .bp-node[data-state="done"].bp-gw > path:first-child { stroke: var(--sea); fill: var(--sea-lt); }
+.bp-node[data-state="done"] .bp-ic *, .bp-node[data-state="done"] .bp-mark { stroke: var(--sea-dk); }
+.bp-legend .lg-done { background: var(--sea); }
+
+/* หน้า login: พื้นเรียบ ไม่มีพระอาทิตย์ตก/คลื่น */
+.login-body { background: var(--sand); }
+.sky { display: none; }
+.login-ticket { border: 1px solid var(--line); box-shadow: 0 12px 32px -20px rgb(16 24 40 / .3); animation: none; }
+.lt-stub::before, .lt-stub::after, .lt-stub::before { background: var(--sand); border: 1px solid var(--line); }
+.lt-stub-title { color: var(--ink-2); }
+.brand-lg { color: var(--ink); }
+.dp-ic, .demo-pass[value="manager1"] .dp-ic { background: var(--sea-lt); color: var(--sea-dk); }
+.demo-pass:hover { transform: none; box-shadow: none; border-color: var(--sea); }
+.login-foot { color: var(--ink-3); }

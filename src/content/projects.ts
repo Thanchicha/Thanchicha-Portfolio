@@ -2830,7 +2830,7 @@ const projectList: Project[] = [
     liveUrl: "https://thanchicha-portfolio.vercel.app/demos/getaway/",
     tags: ["AI-assisted build", "BPMN", "ER Diagram", "PHP", "MySQL"],
     tier: 2,
-    thumbnail: { src: "/images/projects/getaway-leave-app/cover.webp", width: 1440, height: 900, alt: "Getaway sign-in page: a sunset over the sea, with the log-in card styled as a boarding pass." },
+    thumbnail: { src: "/images/projects/getaway-leave-app/cover.webp", width: 1440, height: 900, alt: "Getaway sign-in page: a plain white log-in card styled as a boarding pass, with demo buttons for each role." },
     photoSets: [
       {
         id: "app",
@@ -2838,7 +2838,7 @@ const projectList: Project[] = [
         context: "Screens",
         layout: "diagrams",
         images: [
-          { src: "/images/projects/getaway-leave-app/app-home.webp", width: 1440, height: 860, caption: "Employee home: a ring of leave days left, and each request shown as a boarding pass.", alt: "Getaway home with a ring showing 7 days left and two boarding-pass style leave requests." },
+          { src: "/images/projects/getaway-leave-app/app-home.webp", width: 1440, height: 860, caption: "Employee home: a ring of leave days left (pending days in a lighter shade), and each request shown as a boarding pass.", alt: "Getaway home with a ring showing 7 days left and two boarding-pass style leave requests." },
           { src: "/images/projects/getaway-leave-app/app-leave.webp", width: 1440, height: 880, caption: "An approved request: the BPMN from the slides lights up along the path it took.", alt: "A leave request page with an approved stamp, a BPMN map highlighting the approval path and the days-left ring." },
           { src: "/images/projects/getaway-leave-app/app-manager.webp", width: 1440, height: 880, caption: "Manager home: requests waiting and a team calendar of who is away.", alt: "Manager page with three number cards, two pending leave passes and a month calendar with team members' leave." },
         ],

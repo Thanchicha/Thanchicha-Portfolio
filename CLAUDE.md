@@ -62,5 +62,5 @@ Black × purple accents (`--bg #09090D`, `--purple #7544D8`, `--violet #9B6DFF`,
 - Roles: Kepa Karaoke (also team/individual, year, course code), Humanica (her part, month), Tham Fun Clinic (her part, period, may the workforce video be linked?).
 - Months: Mai Bin, Opportunity List, Suan Thonburi.
 - New 2026-12-14 projects (SITSUM, Song Wat, Inthanin, Foi Thong): her part, period, course (Inthanin), Foi Thong period; Focus Room her part + period; Sticker Line period/year + course code. Third batch: Digital Art course code; her part + period for Starbucks, road accidents; period + course for SKYBUS and PM2.5 (her part = English pitch). LNG220 "My part" = topic intro (her name on slide 2) — confirm.
-- Requisio + Getaway screenshots (apps are campus-network only); approve Thai copy (`th.ts`) and `DRAFT(owner-review)` texts; confirm where each tool skill was used.
+- Requisio + Getaway: review the new demo captions + statusNotes (2026-12-16); approve Thai copy (`th.ts`) and `DRAFT(owner-review)` texts; confirm where each tool skill was used.
 - SIT Camp TA: camp month. SIT Festival booth: month/year (brief deadlines say 17-18 Feb). UniCost + Project SIGNAL: confirm role wording (solo, AI-assisted). "Open to internship" wording? Paw Guardian spelling? Show "RealS Management" for SmartProcure?

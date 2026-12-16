@@ -2539,8 +2539,10 @@ const projectList: Project[] = [
   },
   {
     // Owner, 2026-12-14: DSI111 term project "Requisio" (was the "Office Supplies Process" BPMN entry). Folder DSI111/ (README, spec.md, bpmn/).
-    // Process designed by her, AI helped draw the BPMN; she built the app from the brief. Live app is on the KMUTT server
-    // (campus network / VPN only), so no liveUrl. TODO(owner): app screenshots. DRAFT(owner-review): "AI-assisted" wording.
+    // Process designed by her, AI helped draw the BPMN; she built the app from the brief. The real app is on the KMUTT server
+    // (campus network / VPN only). Owner, 2026-12-16: put a working version in the portfolio → browser-only demo
+    // (public/demos/requisio, same rules + screens, sample data in localStorage); screenshots taken from it.
+    // DRAFT(owner-review): "AI-assisted" wording, statusNote.
     slug: "requisio",
     title: "Requisio: Office Supplies System",
     where: "DSI111 Digital Transformation · KMUTT",
@@ -2551,11 +2553,23 @@ const projectList: Project[] = [
     period: "September – November 2026",
     date: "2026-11",
     summary: "A working business-process web app for requesting and restocking office supplies: two BPMN 2.0 processes, three roles, automatic stock checks, manager approval and notifications.",
-    statusNote: "Class project. Runs on the university server, so it opens only on the KMUTT network.",
+    statusNote: "Class project. The original runs on the KMUTT server; the live demo runs in your browser with sample data.",
+    liveUrl: "https://thanchicha-portfolio.vercel.app/demos/requisio/",
     tags: ["BPMN 2.0", "Business Rules", "PHP", "MySQL", "AI-assisted build"],
     tier: 2,
     thumbnail: { src: "/images/projects/requisio/cover.webp", alt: "BPMN diagram of the office supplies requisition, with lanes for employee, system and manager." },
     photoSets: [
+      {
+        id: "app",
+        title: "The working app",
+        context: "Screens",
+        layout: "diagrams",
+        images: [
+          { src: "/images/projects/requisio/app-dashboard.webp", width: 1440, height: 820, caption: "Manager dashboard: requests waiting, stock levels against their low-stock line, and requests over the last 7 days.", alt: "Requisio dashboard with four number cards, a bar chart of stock per item and a line chart of requests per day." },
+          { src: "/images/projects/requisio/app-request.webp", width: 1440, height: 700, caption: "An approved request: its BPMN path lights up and an “approved” stamp lands on it.", alt: "A requisition page with a BPMN map highlighting the approved path and a green approved stamp over the item list." },
+          { src: "/images/projects/requisio/app-form.webp", width: 1440, height: 900, caption: "Employee request form: stock shown per item; asking for more than is in stock is flagged before sending.", alt: "Request form listing office supplies with current stock and plus/minus quantity steppers." },
+        ],
+      },
       {
         id: "bpmn",
         title: "The two processes",
@@ -2799,7 +2813,9 @@ const projectList: Project[] = [
   },
   {
     // Owner, 2026-12-14: DSI111 lab "Basic Software Development with Claude", scenario Vacation Leave Request. Folder leave_request_app/.
-    // Live app on the KMUTT server (campus network / VPN only), so no liveUrl. TODO(owner): screenshots.
+    // Real app on the KMUTT server (campus network / VPN only). Owner, 2026-12-16: working version in the portfolio →
+    // browser-only demo (public/demos/getaway, same rules + screens, sample data); cover + screens taken from it.
+    // DRAFT(owner-review): statusNote, captions.
     slug: "getaway-leave-app",
     title: "Getaway: Leave Request App",
     where: "DSI111 Digital Transformation · KMUTT",
@@ -2810,9 +2826,24 @@ const projectList: Project[] = [
     period: "September – November 2026",
     date: "2026-11",
     summary: "A lab where I built a vacation-leave web app with Claude, following the BPMN and ER diagram from the slides: request leave, auto-reject when days run out, manager approval and a team calendar.",
-    statusNote: "Class lab. Runs on the university server, so it opens only on the KMUTT network.",
+    statusNote: "Class lab. The original runs on the KMUTT server; the live demo runs in your browser with sample data.",
+    liveUrl: "https://thanchicha-portfolio.vercel.app/demos/getaway/",
     tags: ["AI-assisted build", "BPMN", "ER Diagram", "PHP", "MySQL"],
     tier: 2,
+    thumbnail: { src: "/images/projects/getaway-leave-app/cover.webp", width: 1440, height: 900, alt: "Getaway sign-in page: a sunset over the sea, with the log-in card styled as a boarding pass." },
+    photoSets: [
+      {
+        id: "app",
+        title: "The working app",
+        context: "Screens",
+        layout: "diagrams",
+        images: [
+          { src: "/images/projects/getaway-leave-app/app-home.webp", width: 1440, height: 860, caption: "Employee home: a ring of leave days left, and each request shown as a boarding pass.", alt: "Getaway home with a ring showing 7 days left and two boarding-pass style leave requests." },
+          { src: "/images/projects/getaway-leave-app/app-leave.webp", width: 1440, height: 880, caption: "An approved request: the BPMN from the slides lights up along the path it took.", alt: "A leave request page with an approved stamp, a BPMN map highlighting the approval path and the days-left ring." },
+          { src: "/images/projects/getaway-leave-app/app-manager.webp", width: 1440, height: 880, caption: "Manager home: requests waiting and a team calendar of who is away.", alt: "Manager page with three number cards, two pending leave passes and a month calendar with team members' leave." },
+        ],
+      },
+    ],
     caseStudy: [
       { id: "context", title: "Brief", body: "Build the leave-request process from the slides as a working web app, with three tables from the given ER diagram: employee, leave request and leave register." },
       { id: "how-it-works", title: "How it works", items: ["Not enough days left: the request is rejected automatically.", "Otherwise it goes to the manager, who approves or rejects with a reason.", "Approval deducts the days and creates a leave record with a payroll code.", "Only weekdays count; a drag-to-select calendar shows the days left as you choose."] },

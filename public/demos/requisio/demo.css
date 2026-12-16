@@ -1,0 +1,15 @@
+/* ส่วนเสริมเฉพาะเวอร์ชันเดโม (ไม่มีในตัวจริง) */
+.demo-pill {
+  position: fixed; right: 16px; bottom: 16px; z-index: 50;
+  display: flex; align-items: center; gap: 10px; padding: 8px 10px 8px 14px; border-radius: 99px;
+  background: var(--text); color: #fff; font-size: 12.5px; box-shadow: 0 10px 30px -10px rgb(16 20 40 / .45);
+}
+.demo-pill b { font-weight: 600; }
+.demo-pill button {
+  border: 0; border-radius: 99px; padding: 5px 12px; cursor: pointer;
+  background: rgb(255 255 255 / .16); color: #fff; font: 500 12px var(--font);
+}
+.demo-pill button:hover { background: rgb(255 255 255 / .28); }
+.demo-note { margin: 0; text-align: center; font-size: 12.5px; color: var(--muted); }
+.demo-note a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) { .demo-pill span { display: none; } }

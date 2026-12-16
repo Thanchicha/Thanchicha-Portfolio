@@ -2557,7 +2557,7 @@ const projectList: Project[] = [
     liveUrl: "https://thanchicha-portfolio.vercel.app/demos/requisio/",
     tags: ["BPMN 2.0", "Business Rules", "PHP", "MySQL", "AI-assisted build"],
     tier: 2,
-    thumbnail: { src: "/images/projects/requisio/cover.webp", alt: "BPMN diagram of the office supplies requisition, with lanes for employee, system and manager." },
+    thumbnail: { src: "/images/projects/requisio/cover.webp", alt: "Requisio sign-in page: a white card with the app name and three demo roles to pick, employee, manager and inventory officer." },
     photoSets: [
       {
         id: "app",

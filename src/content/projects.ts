@@ -2096,10 +2096,10 @@ const projectList: Project[] = [
     statusNote: "A class project. Tham Fun Clinic is not a real clinic.",
     tags: ["Workforce Planning", "Recruitment", "Talent Management", "OKR & KPI", "HR Development"],
     tier: 2,
+    // Owner-supplied AI illustration (2026-12-16).
     thumbnail: {
       src: "/images/projects/tham-fun-clinic/cover.webp",
-      alt: "The Tham Fun Clinic header: a tooth with a stethoscope next to the clinic name in Thai.",
-      position: "50% 20%",
+      alt: "Illustration: a dental clinic building with a tooth logo, a staff team looking at a tablet, and floating icons for hiring, training, scheduling and performance.",
     },
     deck: {
       title: "Assignment pages",

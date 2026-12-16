@@ -886,7 +886,7 @@ export const projectsTh: Partial<Record<ProjectSlug, ProjectTh>> = {
   "tham-fun-clinic-hr": {
     summary: "คลินิกทันตกรรมสมมติใกล้ มจธ. กับระบบ HR ที่กลุ่มเราออกแบบให้ ทั้งการสรรหา talent management แผนพัฒนาบุคลากร และ OKR กับ KPI",
     statusNote: "งานในชั้นเรียน ทำฝันคลินิกไม่ใช่คลินิกจริง",
-    thumbnailAlt: "ส่วนหัวของทำฝันคลินิก: ฟันกับหูฟังแพทย์ คู่กับชื่อคลินิก",
+    thumbnailAlt: "ภาพประกอบ: อาคารคลินิกทันตกรรมที่มีโลโก้ฟัน ทีมพนักงานดูแท็บเล็ตด้วยกัน และไอคอนลอยอยู่รอบ ๆ เรื่องการสรรหา การฝึกอบรม ตารางงาน และผลงาน",
     deck: {
       slideTitles: [
         "Talent management ขั้นที่ 1: การสรรหา (Sourcing)",
